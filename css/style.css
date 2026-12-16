@@ -1,0 +1,12 @@
+:root{--bg:#f3f6f5;--card:#fff;--tx:#172321;--mut:#5d6d69;--line:#d5dfdc;--ac:#17695f;--ok:#dcf3e2;--okb:#24824a;--no:#fce3e1;--nob:#c23d36;color-scheme:light}
+:root[data-t=dark]{--bg:#111918;--card:#1a2523;--tx:#e6eeec;--mut:#9db0ab;--line:#304340;--ac:#5cc4b4;--ok:#173b27;--okb:#5ccc84;--no:#4a2422;--nob:#f0857e;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 system-ui,"Segoe UI",Roboto,sans-serif;overflow-wrap:anywhere;padding-bottom:env(safe-area-inset-bottom)}
+header,main{max-width:780px;margin:auto;padding:12px 16px}header{display:flex;justify-content:space-between;align-items:center;padding-top:calc(12px + env(safe-area-inset-top))}header a{font-weight:700;font-size:1.3rem;color:var(--ac);text-decoration:none}
+button,.btn{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}.pri{background:var(--ac);color:var(--bg)}
+.card,.opt{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}
+.opt{display:block;width:100%;text-align:left}.opt:disabled{cursor:default;color:var(--tx)}.ok{background:var(--ok);border-color:var(--okb)}.no{background:var(--no);border-color:var(--nob)}
+.ex{display:block;border-top:1px solid var(--line);margin-top:10px;padding-top:10px;font-size:.95em;animation:in .25s}@keyframes in{from{opacity:0;transform:translateY(-4px)}}
+.pre{white-space:pre-wrap}.mut{color:var(--mut)}progress{width:100%;accent-color:var(--ac)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.grid button{width:46px;padding:0}.cur{outline:3px solid var(--ac)}
+.nav{position:sticky;bottom:env(safe-area-inset-bottom);background:var(--bg);padding:8px 0}.nav button{flex:1}
+input,textarea{width:100%;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;margin:4px 0}textarea{min-height:70px}#raw{min-height:280px}
