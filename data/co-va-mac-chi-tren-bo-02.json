@@ -1,0 +1,957 @@
+{
+ "title": "Cơ và mạc chi trên - Bộ 02",
+ "description": "50 câu: 30 câu giải phẫu (1-30), 20 câu lâm sàng (31-50)",
+ "subject": "Giải phẫu học",
+ "questions": [
+  {
+   "q": "Xét cách phân loại 16 cơ vùng vai và nách dựa trên nguyên ủy, bám tận và đoạn chi được vận động, nhận định nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Cả 9 cơ ngoại lai đều bám tận trực tiếp vào xương cánh tay nên đều trực tiếp gây cử động tại khớp vai.",
+    "B": "Các cơ vận động đai ngực có vai trò làm giảm tầm cử động của cánh tay nhằm bảo vệ bao khớp vai.",
+    "C": "Cơ ngực bé và cơ dưới đòn thuộc nhóm cơ nội tại vì cả hai đều bám vào xương vai hoặc xương đòn.",
+    "D": "Trong 9 cơ ngoại lai có 7 cơ bám vào đai ngực để vận động đai ngực và 2 cơ bám tận vào xương cánh tay để vận động cánh tay."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. 7 trong 9 cơ ngoại lai bám tận vào xương vai hoặc xương đòn để vận động đai ngực, chỉ có cơ ngực lớn và cơ lưng rộng bám vào xương cánh tay.",
+    "B": "Sai. Theo mục 1 (trang 1), các cơ vận động đai ngực có vai trò cố định nguyên ủy của các cơ vận động cánh tay hoặc làm TĂNG tầm cử động của cánh tay.",
+    "C": "Sai. Cơ ngực bé (từ xương sườn III–V) và cơ dưới đòn (từ xương sườn I) có nguyên ủy bám vào xương trục (lồng ngực) nên thuộc nhóm cơ ngoại lai.",
+    "D": "Đúng hoàn toàn theo mục 1 và bảng tổng hợp các cơ vùng vai và nách."
+   },
+   "general": "Theo mục 1 (trang 1) và bảng các cơ ở vai và nách (trang 8–13): vùng vai và nách có 16 cơ gồm 7 cơ nội tại (đi từ đai ngực tới xương cánh tay, vận động cánh tay) và 9 cơ ngoại lai (đi từ cột sống hoặc lồng ngực tới đai ngực hoặc xương cánh tay). Trong 9 cơ ngoại lai có 7 cơ bám tận vào đai ngực để vận động đai ngực (ngực bé, dưới đòn, răng trước, thang, nâng vai, trám lớn, trám bé) và 2 cơ bám tận vào xương cánh tay để vận động cánh tay (ngực lớn, lưng rộng).",
+   "key": "16 cơ vai-nách chia thành: 7 cơ nội tại (đai ngực → xương cánh tay) và 9 cơ ngoại lai (xương trục → 7 cơ bám đai ngực + 2 cơ bám xương cánh tay là ngực lớn và lưng rộng).",
+   "note": "Mục 1. Các cơ và mạc ở vai và nách (trang 1, 8–13)."
+  },
+  {
+   "q": "Khi mô tả về mạc vùng lưng, phát biểu nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Mạc vùng lưng bám ở đường giữa vào đường gáy trên, dây chằng gáy và mỏm gai tất cả các đốt sống dưới đốt cổ bảy.",
+    "B": "Mạc vùng lưng nằm ngay trên tấm dưới da, che phủ bề mặt lớp mỡ dưới da vùng lưng.",
+    "C": "Ở phía ngoài, mạc vùng lưng gắn vào gai vai và mỏm cùng vai rồi tiếp tục ở trên cơ delta xuống cánh tay.",
+    "D": "Mạc vùng lưng liên tiếp với mạc nách và mạc cơ ngực lớn ở ngực, liên tiếp với mạc phủ các cơ bụng và dính ở dưới với mào chậu."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Đúng theo mục 1.2 (trang 7).",
+    "B": "Sai và là đáp án cần chọn. Mạc vùng lưng là một màng sợi mỏng nằm DƯỚI tấm dưới da dày chứa nhiều mỡ.",
+    "C": "Đúng theo mục 1.2 (trang 7).",
+    "D": "Đúng theo mục 1.2 (trang 7)."
+   },
+   "general": "Theo mục 1.2 (trang 7), mạc vùng lưng nằm DƯỚI tấm dưới da dày chứa nhiều mỡ (không phải nằm nông trên tấm dưới da).",
+   "key": "Mạc vùng lưng nằm dưới lớp mỡ dưới da, bám đường gáy trên, dây chằng gáy, mỏm gai dưới C7; gắn gai vai – mỏm cùng vai nối xuống mạc cơ delta và dính mào chậu ở dưới.",
+   "note": "Mục 1.2. Các cơ và mạc của các vùng bả vai và lưng (trang 7)."
+  },
+  {
+   "q": "Đối chiếu đặc điểm nguyên ủy và tác dụng phụ trợ hô hấp của các cơ vùng ngực, nhận định nào sau đây là CHÍNH XÁC?",
+   "options": {
+    "A": "Phần ức sườn của cơ ngực lớn bám vào xương ức và các sụn sườn I đến VIII, còn phần bụng bám trực tiếp vào mào chậu.",
+    "B": "Cơ ngực lớn gồm ba phần nguyên ủy: phần đòn bám hai phần ba trong xương đòn, phần ức sườn bám xương ức cùng các sụn sườn I đến VI, và phần bụng bám bao cơ thẳng bụng.",
+    "C": "Chỉ có cơ răng trước có tác dụng nâng các xương sườn khi xương vai được cố định, còn cơ ngực bé không tham gia cử động xương sườn.",
+    "D": "Cơ dưới đòn có tác dụng nâng xương sườn thứ nhất lên cao và kéo xương đòn ra sau."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Phần ức sườn bám đến sụn sườn VI (không phải VIII) và phần bụng bám vào bao cơ thẳng bụng (không phải mào chậu).",
+    "B": "Đúng hoàn toàn theo bảng các cơ ở vai và nách (trang 8).",
+    "C": "Sai. Theo bảng trang 9, cơ ngực bé cũng có tác dụng nâng các xương sườn lúc hít vào hết sức khi xương vai được cố định.",
+    "D": "Sai. Cơ dưới đòn có tác dụng HẠ và ĐƯA xương đòn RA TRƯỚC, cố định đai ngực."
+   },
+   "general": "Theo bảng các cơ ở vai và nách (trang 8–9), cơ ngực lớn gồm 3 phần nguyên ủy: phần đòn (2/3 trong xương đòn), phần ức sườn (xương ức và các sụn sườn I–VI) và phần bụng (bao cơ thẳng bụng). Cả cơ ngực bé và cơ răng trước đều nâng các xương sườn khi xương vai được cố định.",
+   "key": "Ba phần nguyên ủy cơ ngực lớn: 2/3 trong xương đòn + xương ức và sụn sườn I–VI + bao cơ thẳng bụng. Hai cơ vùng ngực nâng xương sườn khi xương vai cố định: cơ ngực bé và cơ răng trước.",
+   "note": "Bảng các cơ ở vai và nách (trang 8–9)."
+  },
+  {
+   "q": "So sánh diện bám nguyên ủy ở cột sống và khung chậu giữa cơ thang và cơ lưng rộng, phát biểu nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Cơ thang bám nguyên ủy vào đường gáy trên xương chẩm và mỏm gai của tất cả các đốt sống cổ và ngực.",
+    "B": "Cơ lưng rộng bám nguyên ủy vào mỏm gai các đốt sống từ ngực I đến thắt lưng V và toàn bộ mào chậu.",
+    "C": "Cơ thang bám tận vào toàn bộ chiều dài bờ sau xương đòn, mỏm quạ và gai vai.",
+    "D": "Cơ lưng rộng không có chỗ bám nguyên ủy nào vào các xương sườn."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo bảng các cơ ở vai và nách (trang 9).",
+    "B": "Sai. Cơ lưng rộng bám từ mỏm gai đốt sống NGỰC VI (không phải ngực I) tới thắt lưng V, mào cùng, 1/3 SAU mào chậu và 4 xương sườn cuối.",
+    "C": "Sai. Cơ thang bám tận vào 1/3 NGOÀI bờ sau xương đòn, mỏm CÙNG VAI (không phải mỏm quạ) và gai vai.",
+    "D": "Sai. Cơ lưng rộng có nguyên ủy bám vào 4 xương sườn cuối."
+   },
+   "general": "Theo bảng các cơ ở vai và nách (trang 9–10): cơ thang bám nguyên ủy vào đường gáy trên của xương chẩm và mỏm gai của tất cả các đốt sống cổ và ngực; bám tận vào 1/3 ngoài bờ sau xương đòn, mỏm cùng vai và gai vai.",
+   "key": "Cơ thang: đường gáy trên + mỏm gai tất cả đốt sống cổ và ngực. Cơ lưng rộng: mỏm gai N VI – TL V + mào cùng + 1/3 sau mào chậu + 4 xương sườn cuối.",
+   "note": "Bảng các cơ ở vai và nách (trang 9–10)."
+  },
+  {
+   "q": "Đối chiếu vị trí bám trên bờ ngoài và góc dưới xương vai của các cơ nội tại và ngoại lai vùng bả vai, cặp ghép nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Cơ tròn bé bám nguyên ủy vào phần dưới bờ ngoài xương vai, còn cơ tròn lớn bám nguyên ủy vào góc dưới xương vai.",
+    "B": "Cơ răng trước bám tận vào bờ trong và góc dưới xương vai.",
+    "C": "Cơ tròn bé bám nguyên ủy vào phần trên bờ ngoài xương vai, còn cơ tròn lớn bám vào phần dưới bờ ngoài xương vai.",
+    "D": "Cơ dưới vai bám nguyên ủy vào hố dưới vai và bám tận vào củ bé xương cánh tay."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Đúng hoàn toàn theo bảng các cơ ở vai và nách (trang 12).",
+    "B": "Đúng theo bảng các cơ ở vai và nách (trang 9).",
+    "C": "Sai và là đáp án cần chọn. Đã đẩy cao vị trí nguyên ủy của cả hai cơ tròn lên bờ ngoài xương vai.",
+    "D": "Đúng theo bảng các cơ ở vai và nách (trang 11)."
+   },
+   "general": "Theo bảng các cơ ở vai và nách (trang 12): cơ tròn bé bám nguyên ủy ở PHẦN DƯỚI BỜ NGOÀI xương vai (còn phần trên bờ ngoài là nơi bám đầu dài cơ tam đầu ở củ dưới ổ chảo), và cơ tròn lớn bám nguyên ủy ở GÓC DƯỚI xương vai.",
+   "key": "Nguyên ủy hai cơ tròn trên xương vai: Cơ tròn bé → phần dưới bờ ngoài xương vai; Cơ tròn lớn → góc dưới xương vai (cùng nơi bám tận của cơ răng trước ở mặt trước).",
+   "note": "Bảng các cơ ở vai và nách (trang 9, 11–12)."
+  },
+  {
+   "q": "Nhận định nào sau đây là CHÍNH XÁC khi mô tả về cơ quạ - cánh tay?",
+   "options": {
+    "A": "Cơ quạ - cánh tay bám nguyên ủy vào mỏm quạ xương vai và bám tận vào chỗ nối một phần ba trên với một phần ba giữa mặt trong thân xương cánh tay.",
+    "B": "Cơ quạ - cánh tay là cơ ngoại lai của chi trên vì nguyên ủy bám vào mỏm quạ.",
+    "C": "Cơ quạ - cánh tay có tác dụng duỗi và giạng cánh tay tại khớp vai.",
+    "D": "Cơ quạ - cánh tay nằm ở ngăn sau cánh tay và do thần kinh quay chi phối."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo bảng các cơ ở vai và nách (trang 13).",
+    "B": "Sai. Mỏm quạ thuộc xương vai (đai ngực) nên cơ quạ - cánh tay thuộc nhóm 7 cơ NỘI TẠI của chi trên.",
+    "C": "Sai. Cơ quạ - cánh tay có tác dụng GẤP và KHÉP cánh tay tại khớp vai.",
+    "D": "Sai. Cơ quạ - cánh tay nằm trong ngăn TRƯỚC cánh tay và do thần kinh CƠ BÌ chi phối."
+   },
+   "general": "Theo mục 1.2 (trang 6), mục 2 (trang 14) và bảng trang 13: cơ quạ - cánh tay là cơ nội tại chi trên, bám nguyên ủy tại mỏm quạ xương vai, bám tận tại chỗ nối 1/3 trên và 1/3 giữa mặt trong thân xương cánh tay, có tác dụng gấp và khép cánh tay tại khớp vai, nằm trong ngăn trước cánh tay và do thần kinh cơ bì chi phối.",
+   "key": "Cơ quạ - cánh tay: mỏm quạ → chỗ nối 1/3 trên và 1/3 giữa mặt trong thân xương cánh tay → gấp và khép cánh tay; do thần kinh cơ bì xuyên qua và chi phối.",
+   "note": "Mục 1.2, Mục 2 và Bảng các cơ ở vai và nách (trang 6, 13–14)."
+  },
+  {
+   "q": "Quan sát các hình phẫu tích khớp vai nhìn trước, nhìn sau và nhìn trên (trang 6–7), nhận định nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Gân đầu dài cơ nhị đầu cánh tay đi ở mặt sau xương vai dưới cơ dưới gai.",
+    "B": "Dây chằng ngang vai trên bắc qua khuyết vai nằm ở bờ dưới của xương vai.",
+    "C": "Mỏm cùng vai nằm ở phía trước - trong so với mỏm quạ của xương vai.",
+    "D": "Dây chằng quạ - đòn gồm hai phần là dây chằng thang và dây chằng nón, nối mỏm quạ với xương đòn."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Trên hình nhìn trước (trang 6), gân đầu dài cơ nhị đầu cánh tay đi ở mặt TRƯỚC khớp vai (trong rãnh gian củ, ngay dưới gân cơ trên gai và bờ ngoài cơ dưới vai).",
+    "B": "Sai. Khuyết vai và dây chằng ngang vai trên nằm ở bờ TRÊN của xương vai (phía trong mỏm quạ).",
+    "C": "Sai. Mỏm cùng vai nằm ở phía SAU - NGOÀI, còn mỏm quạ hướng ra TRƯỚC - NGOÀI.",
+    "D": "Đúng hoàn toàn theo hình giải phẫu trang 7."
+   },
+   "general": "Trên hình khớp vai nhìn trên (trang 7), chú thích ghi rõ 'Dây chằng quạ đòn' gồm hai thành phần là 'Dây chằng thang' và 'Dây chằng nón' nối mỏm quạ với xương đòn.",
+   "key": "Dây chằng quạ - đòn = dây chằng thang + dây chằng nón. Dây chằng quạ - mỏm cùng vai tạo vòm che trên gân cơ trên gai.",
+   "note": "Hình giải phẫu vùng vai nhìn trước, nhìn sau và nhìn trên (trang 6–7)."
+  },
+  {
+   "q": "Theo mô tả trong mục 2 về các cấu trúc đi qua ngăn mạc trước và ngăn mạc sau của cánh tay, phát biểu nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Các cấu trúc đi qua ngăn trước cánh tay bao gồm: các thần kinh cơ bì, giữa và trụ; động mạch cánh tay và tĩnh mạch nền.",
+    "B": "Các cấu trúc đi qua ngăn sau cánh tay bao gồm: thần kinh quay và thần kinh trụ.",
+    "C": "Tĩnh mạch đầu là tĩnh mạch nằm sâu bên trong ống cánh tay cùng với động mạch cánh tay và thần kinh giữa.",
+    "D": "Ba cơ trong ngăn trước cánh tay đều được động mạch cánh tay cấp máu và được chi phối bởi thần kinh cơ bì."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Đúng theo mục 2 (trang 14).",
+    "B": "Đúng theo mục 2 (trang 14).",
+    "C": "Sai và là đáp án cần chọn. Tĩnh mạch đi trong ngăn trước cánh tay là tĩnh mạch nền; tĩnh mạch đầu chạy nông ở phía ngoài.",
+    "D": "Đúng theo mục 2 (trang 14)."
+   },
+   "general": "Theo mục 2 (trang 14) và thiết đồ ngang cánh tay (hình 435 trang 21), tĩnh mạch đi trong ngăn trước cánh tay là TĨNH MẠCH NỀN (nằm ở mặt trong cánh tay); còn tĩnh mạch đầu nằm nông trong lớp mỡ dưới da ở mặt trước - ngoài cánh tay.",
+   "key": "Ngăn trước cánh tay chứa 3 cơ (nhị đầu, cánh tay, quạ - cánh tay), 3 thần kinh (cơ bì, giữa, trụ ở đoạn trên), động mạch cánh tay và tĩnh mạch nền.",
+   "note": "Mục 2 và Hình 435: Cánh tay - Các thiết đồ ngang hàng loạt (trang 14, 21)."
+  },
+  {
+   "q": "Quan sát các thiết đồ cắt ngang hàng loạt của cánh tay từ trên xuống dưới (Hình 435, trang 21), nhận định nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Ở thiết đồ ngang phần trên cánh tay, có thể thấy đồng thời ba đầu của cơ tam đầu cánh tay cùng gân cơ lưng rộng và cơ tròn lớn.",
+    "B": "Ở thiết đồ ngang phần dưới cánh tay (gần khuỷu), thần kinh quay đã đi ra ngăn trước nằm giữa cơ cánh tay và cơ cánh tay quay.",
+    "C": "Ở mọi mức cắt ngang thân cánh tay, thần kinh trụ luôn nằm ở phía trước vách gian cơ trong cùng khoang với thần kinh giữa.",
+    "D": "Động mạch bên quay và động mạch bên giữa đi cùng thần kinh giữa ở phía trong vách gian cơ trong."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Trên thiết đồ cao nhất của Hình 435, chỉ thấy đầu dài và đầu ngoài cơ tam đầu cánh tay (đầu trong xuất hiện ở mức thấp hơn).",
+    "B": "Đúng hoàn toàn theo thiết đồ ngang mức dưới cùng của Hình 435 (trang 21).",
+    "C": "Sai. Ở thiết đồ giữa và dưới của Hình 435, thần kinh trụ đã xuyên qua vách gian cơ trong để nằm ở phía SAU vách gian cơ trong cùng động mạch bên trụ trên.",
+    "D": "Sai. Động mạch bên quay và động mạch bên giữa đi cùng thần kinh QUAY ở vùng vách gian cơ ngoài."
+   },
+   "general": "Quan sát thiết đồ ngang thấp nhất (gần khuỷu) trên Hình 435 (trang 21): sau khi xuyên qua vách gian cơ ngoài từ ngăn sau ra ngăn trước, thần kinh quay nằm ở ngăn trước trong rãnh giữa cơ cánh tay ở trong và cơ cánh tay quay ở ngoài.",
+   "key": "Trên thiết đồ ngang cánh tay từ trên xuống: thần kinh quay đi từ ngăn sau xuyên vách gian cơ ngoài ra nằm giữa cơ cánh tay và cơ cánh tay quay; thần kinh trụ đi từ ngăn trước xuyên vách gian cơ trong ra sau vách.",
+   "note": "Hình 435: Cánh tay - Các thiết đồ ngang hàng loạt (trang 21)."
+  },
+  {
+   "q": "Quan sát hình phẫu tích mặt trước cánh tay và lớp nông cẳng tay trước (Hình 431 trang 16 và Hình 446 trang 32), nhận định nào sau đây về chỗ bám tận của cơ nhị đầu cánh tay là CHÍNH XÁC?",
+   "options": {
+    "A": "Gân chính của cơ nhị đầu cánh tay bám vào mỏm vẹt xương trụ, còn chẽ cân phụ bám vào lồi củ xương quay.",
+    "B": "Chẽ cân cơ nhị đầu chạy ra phía ngoài bám vào mỏm trên lồi cầu ngoài xương cánh tay.",
+    "C": "Cơ nhị đầu cánh tay bám tận vào mặt trước khớp khuỷu thông qua xương bánh chè.",
+    "D": "Ngoài gân chính bám vào lồi củ xương quay, cơ nhị đầu cánh tay còn có chẽ cân phụ hòa vào mạc cẳng tay ở phía trong, bắt chéo phía trước động mạch cánh tay và thần kinh giữa."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Mỏm vẹt xương trụ là chỗ bám tận của cơ CÁNH TAY.",
+    "B": "Sai. Chẽ cân cơ nhị đầu tỏa vào phía TRONG mạc cẳng tay che phủ các cơ gấp nông cẳng tay.",
+    "C": "Sai. Không có xương bánh chè ở khớp khuỷu.",
+    "D": "Đúng hoàn toàn theo bảng trang 19 và Hình 446 trang 32."
+   },
+   "general": "Theo bảng trang 19, cơ nhị đầu cánh tay bám tận bằng gân chính vào lồi củ xương quay và chẽ cân phụ vào mạc cẳng tay. Trên Hình 446 (trang 32), trẻ (chẽ) cân cơ nhị đầu tỏa xuống dưới và vào trong hòa vào mạc cẳng tay, bắt chéo ngay phía nông của động mạch cánh tay và thần kinh giữa.",
+   "key": "Gân chính cơ nhị đầu bám lồi củ xương quay; chẽ cân cơ nhị đầu tỏa vào trong mạc cẳng tay, nằm ngay trước động mạch cánh tay và thần kinh giữa.",
+   "note": "Bảng các cơ của cánh tay (trang 19) và Hình 446 (trang 32)."
+  },
+  {
+   "q": "Tổng hợp tất cả các cơ vùng vai và nách tác động lên khớp vai, tập hợp nào sau đây chỉ gồm các cơ có tác dụng XOAY NGOÀI cánh tay?",
+   "options": {
+    "A": "Cơ dưới gai, cơ tròn bé và các sợi sau của cơ delta.",
+    "B": "Cơ dưới gai, cơ tròn lớn và các sợi sau của cơ delta.",
+    "C": "Cơ trên gai, cơ dưới gai và cơ tròn bé.",
+    "D": "Cơ dưới vai, cơ tròn bé và các sợi trước của cơ delta."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng và đầy đủ cả ba thành phần gây xoay ngoài cánh tay.",
+    "B": "Sai. Cơ tròn lớn gây xoay TRONG cánh tay (cùng với ngực lớn, lưng rộng, dưới vai và sợi trước cơ delta).",
+    "C": "Sai. Cơ trên gai gây giạng cánh tay, không xoay ngoài cánh tay.",
+    "D": "Sai. Cơ dưới vai và các sợi trước cơ delta đều gây xoay TRONG cánh tay."
+   },
+   "general": "Theo bảng các cơ ở vai và nách (trang 8–13): chỉ có 3 thành phần cơ gây xoay ngoài cánh tay tại khớp vai là cơ dưới gai (trang 12), cơ tròn bé (trang 12) và các sợi sau của cơ delta (trang 13).",
+   "key": "Xoay NGOÀI cánh tay chỉ có 3 thành phần: cơ dưới gai, cơ tròn bé, sợi sau cơ delta. Xoay TRONG cánh tay có 5 thành phần: ngực lớn, lưng rộng, dưới vai, tròn lớn, sợi trước cơ delta.",
+   "note": "Bảng các cơ ở vai và nách (trang 8–13)."
+  },
+  {
+   "q": "Quan sát thiết đồ cắt ngang cẳng tay (trang 22) và mô tả trong mục 4.1, nhận định nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Vách sợi gian cơ ngăn cách hai ngăn cẳng tay nằm giữa cơ gấp cổ tay quay ở ngoài và cơ cánh tay quay ở trong.",
+    "B": "Cơ cánh tay quay thuộc ngăn mạc trước của cẳng tay cùng với cơ sấp tròn.",
+    "C": "Bao mạc của cẳng tay dính chặt vào bờ sau của xương trụ, cùng màng gian cốt và vách sợi gian cơ chia cẳng tay thành hai ngăn mạc trước và sau.",
+    "D": "Màng gian cốt nối trực tiếp giữa xương cánh tay và xương quay ở vùng khuỷu."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Cơ cánh tay quay nằm ở NGOÀI, còn cơ sấp tròn và cơ gấp cổ tay quay nằm ở TRONG vách sợi gian cơ.",
+    "B": "Sai. Theo thiết đồ trang 22 và mục 4.4, cơ cánh tay quay nằm trong ngăn mạc SAU (ngăn cơ duỗi).",
+    "C": "Đúng hoàn toàn theo mục 4.1 và thiết đồ trang 22.",
+    "D": "Sai. Màng gian cốt nằm giữa xương quay và xương trụ."
+   },
+   "general": "Theo mục 4.1 (trang 22): cẳng tay được bao bọc trong một bao mạc gần (dính) với bờ sau của xương trụ; mạc cẳng tay cùng với màng gian cốt (giữa xương quay và xương trụ) và vách sợi gian cơ (giữa cơ cánh tay quay ở ngoài, cơ sấp tròn và cơ gấp cổ tay quay ở trong) chia cẳng tay thành hai ngăn mạc trước và sau.",
+   "key": "Bờ sau xương trụ là nơi mạc cẳng tay bám chặt (nằm ngay dưới da); vách sợi gian cơ tách cơ cánh tay quay (ngăn sau) khỏi cơ sấp tròn và cơ gấp cổ tay quay (ngăn trước).",
+   "note": "Mục 4.1. Các ngăn mạc của cẳng tay (trang 22)."
+  },
+  {
+   "q": "Quan sát các hình phẫu tích mặt trước cổ tay và gan tay (Hình 446, 447 và 460, trang 32–33, 47), cấu trúc nào sau đây KHÔNG đi bên trong ống cổ tay (dưới hãm gân gấp) mà đi ở phía TRƯỚC (nông hơn) hãm gân gấp?",
+   "options": {
+    "A": "Thần kinh giữa và gân cơ gấp ngón tay cái dài.",
+    "B": "Bốn gân của cơ gấp các ngón tay nông.",
+    "C": "Động mạch trụ, thần kinh trụ và gân cơ gan tay dài.",
+    "D": "Bốn gân của cơ gấp các ngón tay sâu."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Thần kinh giữa và gân cơ gấp ngón cái dài (trong túi hoạt dịch quay) đi bên trong ống cổ tay dưới hãm gân gấp.",
+    "B": "Sai. Bốn gân gấp các ngón nông đi trong ống cổ tay dưới hãm gân gấp.",
+    "C": "Đúng hoàn toàn theo hình phẫu tích cổ tay – gan tay (trang 32–33, 47).",
+    "D": "Sai. Bốn gân gấp các ngón sâu đi trong ống cổ tay dưới hãm gân gấp."
+   },
+   "general": "Theo mục 4.2 (trang 22) và các hình phẫu tích 446, 447, 460 (trang 32–33, 47): ống cổ tay (nằm dưới hãm gân gấp) chỉ chứa thần kinh giữa và các gân gấp ngón tay (4 gân gấp nông, 4 gân gấp sâu và gân gấp ngón cái dài). Trong khi đó, động mạch trụ, thần kinh trụ (nằm sát bờ ngoài xương đậu), nhánh gan tay của thần kinh giữa và gân cơ gan tay dài đều đi ở phía TRƯỚC (nông hơn) hãm gân gấp.",
+   "key": "Bên trong ống cổ tay (dưới hãm gân gấp) có 9 gân (4 gấp nông + 4 gấp sâu + 1 gấp ngón cái dài) và 1 thần kinh (thần kinh giữa). Đi trước hãm gân gấp có động mạch trụ, thần kinh trụ, gân gan tay dài và nhánh gan tay của thần kinh giữa.",
+   "note": "Mục 4.2 và Hình 446, 447, 460 (trang 22, 32–33, 47)."
+  },
+  {
+   "q": "Xét toàn bộ 8 cơ trong ngăn mạc trước của cẳng tay, cơ nào sau đây có nguyên ủy bám vào XƯƠNG QUAY (hoặc có một đầu bám vào xương quay)?",
+   "options": {
+    "A": "Cơ gấp các ngón tay nông và cơ gấp ngón tay cái dài.",
+    "B": "Cơ sấp tròn và cơ gấp cổ tay quay.",
+    "C": "Cơ gấp các ngón tay sâu và cơ sấp vuông.",
+    "D": "Cơ gan tay dài và cơ gấp cổ tay trụ."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo bảng trang 29–30 và sơ đồ bám xương Hình 450 (trang 35).",
+    "B": "Sai. Cơ sấp tròn bám tận vào giữa mặt ngoài xương quay (nguyên ủy ở mỏm trên lồi cầu trong và mỏm vẹt xương trụ); cơ gấp cổ tay quay bám nguyên ủy ở mỏm trên lồi cầu trong.",
+    "C": "Sai. Cơ gấp các ngón sâu bám nguyên ủy ở mặt trước trong thân xương trụ; cơ sấp vuông bám nguyên ủy ở 1/4 dưới mặt trước xương trụ và bám tận vào 1/4 dưới mặt trước xương quay.",
+    "D": "Sai. Hai cơ này bám nguyên ủy vào mỏm trên lồi cầu trong xương cánh tay (cơ gấp cổ tay trụ thêm mỏm khuỷu xương trụ)."
+   },
+   "general": "Theo bảng các cơ trong ngăn mạc cẳng tay trước (trang 28–30): chỉ có hai cơ có nguyên ủy bám vào xương quay là cơ gấp các ngón tay nông (đầu quay bám vào bờ trước xương quay) và cơ gấp ngón tay cái dài (phần giữa mặt trước xương quay và màng gian cốt). Cơ sấp tròn và cơ sấp vuông chỉ BÁM TẬN vào xương quay.",
+   "key": "Ở ngăn trước cẳng tay, chỉ có 2 cơ có nguyên ủy trên xương quay (đầu quay cơ gấp các ngón nông và cơ gấp ngón cái dài) và 2 cơ có bám tận trên xương quay (cơ sấp tròn và cơ sấp vuông).",
+   "note": "Bảng các cơ ngăn mạc cẳng tay trước và Hình 450 (trang 28–30, 35)."
+  },
+  {
+   "q": "Khi so sánh chỗ bám tận của bốn cơ thuộc lớp thứ nhất (lớp nông) ngăn mạc trước cẳng tay, phát biểu nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Cơ gấp cổ tay quay bám tận vào nền xương đốt bàn tay II và III, còn cơ gấp cổ tay trụ bám tận vào xương đậu và nền xương đốt bàn tay IV.",
+    "B": "Cơ sấp tròn bám tận vào giữa mặt ngoài xương quay; cơ gấp cổ tay quay bám tận vào nền xương đốt bàn tay II; cơ gan tay dài bám tận vào hãm gân gấp và cân gan tay; cơ gấp cổ tay trụ bám tận vào xương đậu, xương móc và nền xương đốt bàn tay V.",
+    "C": "Cơ gan tay dài bám tận trực tiếp vào nền xương đốt bàn tay III và IV.",
+    "D": "Cơ sấp tròn bám tận vào một phần ba trên mặt ngoài xương quay, ngay trên chỗ bám của cơ ngửa."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Cơ gấp cổ tay quay chỉ bám nền đốt bàn II (bám nền đốt bàn II và III là hai cơ duỗi cổ tay quay dài và ngắn); cơ gấp cổ tay trụ bám xương đậu, xương móc và nền đốt bàn V.",
+    "B": "Đúng hoàn toàn cả bốn cơ theo bảng trang 28–29.",
+    "C": "Sai. Cơ gan tay dài bám tận vào hãm gân gấp và cân gan tay.",
+    "D": "Sai. Một phần ba trên mặt ngoài xương quay là chỗ bám tận của cơ NGỬA; cơ sấp tròn bám ở GIỮA mặt ngoài xương quay (thấp hơn cơ ngửa)."
+   },
+   "general": "Theo bảng các cơ trong ngăn mạc cẳng tay trước (trang 28–29): cơ sấp tròn bám tận giữa mặt ngoài xương quay; cơ gấp cổ tay quay bám tận nền xương đốt bàn tay II; cơ gan tay dài bám tận hãm gân gấp và cân gan tay; cơ gấp cổ tay trụ bám tận xương đậu, xương móc và nền xương đốt bàn tay V.",
+   "key": "Bốn bám tận lớp 1 cẳng tay trước từ ngoài vào trong: giữa mặt ngoài xương quay (sấp tròn) → nền đốt bàn II (gấp cổ tay quay) → hãm gân gấp và cân gan tay (gan tay dài) → xương đậu, xương móc, nền đốt bàn V (gấp cổ tay trụ).",
+   "note": "Bảng các cơ trong ngăn mạc cẳng tay trước (trang 28–29)."
+  },
+  {
+   "q": "Quan sát sơ đồ 'Các chỗ bám xương của cơ cẳng tay: nhìn sau' (Hình 451, trang 45), nhận định nào sau đây về sự chia chẽ bám tận của gân cơ duỗi các ngón tay là CHÍNH XÁC?",
+   "options": {
+    "A": "Gân cơ duỗi các ngón tay chỉ bám vào nền đốt gần của các ngón tay II đến V mà không vươn tới đốt giữa hay đốt xa.",
+    "B": "Cơ duỗi ngón út và cơ duỗi ngón tay trỏ đều bám tận vào nền xương đốt bàn tay tương ứng.",
+    "C": "Mỗi gân duỗi các ngón tay chia thành một dải trung tâm bám vào đốt giữa và các dải bên tiến xuống bám vào đốt xa của các ngón tay từ II đến V.",
+    "D": "Trên mặt sau xương trụ, cơ giạng ngón tay cái dài nằm ở phía dưới cơ duỗi ngón tay trỏ."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Bảng trang 39 nêu rõ cơ duỗi các ngón tay bám tận vào đốt xa và đốt giữa của các ngón II–V.",
+    "B": "Sai. Cơ duỗi ngón út và cơ duỗi ngón tay trỏ bám tận vào gân đi vào ngón út / ngón trỏ của cơ duỗi các ngón tay (trang 40, 42).",
+    "C": "Đúng hoàn toàn theo bảng trang 39 và Hình 451 trang 45.",
+    "D": "Sai. Trên Hình 451 (trang 45), từ trên xuống dưới trên mặt sau xương trụ lần lượt là: cơ giạng ngón cái dài → cơ duỗi ngón cái dài → cơ duỗi ngón trỏ (nằm thấp nhất)."
+   },
+   "general": "Theo bảng trang 39 (cơ duỗi các ngón tay bám tận đốt xa và đốt giữa của các ngón II–V) và hình minh họa bám xương Hình 451 (trang 45), gân cơ duỗi các ngón tách thành dải trung tâm bám vào nền đốt giữa và các dải bên hợp lại bám vào nền đốt xa.",
+   "key": "Gân cơ duỗi các ngón chia dải trung tâm (đốt giữa) và hai dải bên (đốt xa). Thứ tự từ trên xuống dưới trên mặt sau xương trụ: giạng ngón cái dài → duỗi ngón cái dài → duỗi ngón trỏ.",
+   "note": "Bảng các cơ ngăn mạc cẳng tay sau và Hình 451 (trang 39–42, 45)."
+  },
+  {
+   "q": "Trong 5 cơ lớp sâu của ngăn mạc sau cẳng tay, cặp cơ nào sau đây có nguyên ủy chỉ bám vào XƯƠNG TRỤ (hoặc xương trụ cùng màng gian cốt) mà KHÔNG bám vào xương quay?",
+   "options": {
+    "A": "Cơ giạng ngón tay cái dài và cơ duỗi ngón tay cái ngắn.",
+    "B": "Cơ duỗi ngón tay cái ngắn và cơ duỗi ngón tay trỏ.",
+    "C": "Cơ duỗi ngón cái dài và cơ duỗi ngón tay trỏ.",
+    "D": "Cơ ngửa và cơ giạng ngón tay cái dài."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Cơ giạng ngón cái dài bám cả xương quay và xương trụ; cơ duỗi ngón cái ngắn chỉ bám xương quay và màng gian cốt.",
+    "B": "Sai. Cơ duỗi ngón cái ngắn bám vào xương quay và màng gian cốt (không bám xương trụ).",
+    "C": "Đúng hoàn toàn theo bảng trang 41–42.",
+    "D": "Sai. Cơ giạng ngón cái dài bám cả xương quay và xương trụ; cơ ngửa bám mỏm trên lồi cầu ngoài xương cánh tay và mào cơ ngửa xương trụ."
+   },
+   "general": "Theo bảng các cơ trong ngăn mạc cẳng tay sau (trang 41–42): cơ duỗi ngón cái dài bám nguyên ủy ở giữa mặt sau xương trụ và màng gian cốt; cơ duỗi ngón tay trỏ bám nguyên ủy ở phần dưới mặt sau xương trụ. Cả hai cơ này không bám vào xương quay.",
+   "key": "Lớp sâu cẳng tay sau: bám cả 2 xương (giạng cái dài); chỉ bám xương quay (duỗi cái ngắn); chỉ bám xương trụ (duỗi cái dài và duỗi trỏ); bám cánh tay + trụ (ngửa).",
+   "note": "Bảng các cơ trong ngăn mạc cẳng tay sau (trang 41–42)."
+  },
+  {
+   "q": "Quan sát các hình phẫu tích mạch máu và cơ vùng khuỷu – cẳng tay (Hình 445, 447 và 448, trang 33–34, 44), nhận định nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Động mạch gian cốt sau đi cùng thần kinh gian cốt trước ở mặt trước cơ sấp vuông.",
+    "B": "Động mạch gian cốt chung tách ra hai nhánh là động mạch gian cốt trước và động mạch gian cốt sau.",
+    "C": "Ở mặt trước khuỷu, có động mạch quặt ngược quay ở phía ngoài và các động mạch quặt ngược trụ trước, sau ở phía trong.",
+    "D": "Động mạch gian cốt trước đi trên mặt trước màng gian cốt cùng thần kinh gian cốt trước rồi cho nhánh tận xuyên ra mặt sau cổ tay ở đầu dưới cẳng tay."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Sai và là đáp án cần chọn. Động mạch gian cốt sau nằm ở mặt SAU cẳng tay, không đi trước cơ sấp vuông.",
+    "B": "Đúng theo chú thích Hình 447 và 448 (trang 33–34).",
+    "C": "Đúng theo chú thích Hình 447 và 448 (trang 33–34).",
+    "D": "Đúng theo chú thích Hình 448 (trang 34) và Hình 445 (trang 44: 'Động mạch gian cốt trước - nhánh tận')."
+   },
+   "general": "Quan sát Hình 445 (trang 44) và Hình 448 (trang 34): động mạch gian cốt sau đi ở mặt SAU cẳng tay cùng thần kinh gian cốt sau (giữa lớp nông và lớp sâu ngăn sau), còn ở mặt trước cơ sấp vuông là động mạch gian cốt trước và thần kinh gian cốt trước.",
+   "key": "Trên hình giải phẫu cẳng tay: động mạch gian cốt chung chia gian cốt trước (đi trước màng gian cốt với thần kinh gian cốt trước) và gian cốt sau (đi sau màng gian cốt với thần kinh gian cốt sau).",
+   "note": "Hình 445, Hình 447 và Hình 448 (trang 33–34, 44)."
+  },
+  {
+   "q": "Quan sát hình giải phẫu vùng cổ tay – bàn tay nhìn sau (Hình 444 và Hình 445, trang 43–44), cấu trúc nào tạo nên bờ trong, bờ ngoài và đi qua đáy của hõm lào giải phẫu?",
+   "options": {
+    "A": "Bờ ngoài là gân cơ duỗi ngón cái dài; bờ trong là gân cơ duỗi ngón tay trỏ; đi trong đáy hõm lào là động mạch trụ.",
+    "B": "Bờ ngoài là gân cơ giạng ngón cái dài và gân cơ duỗi ngón cái ngắn; bờ trong là gân cơ duỗi ngón cái dài; đi trong đáy hõm lào là động mạch quay.",
+    "C": "Bờ ngoài là gân cơ duỗi cổ tay quay dài; bờ trong là gân cơ duỗi cổ tay quay ngắn; đi trong đáy hõm lào là thần kinh giữa.",
+    "D": "Bờ ngoài là gân cơ gấp ngón cái dài; bờ trong là gân cơ giạng ngón cái ngắn; đi trong đáy hõm lào là tĩnh mạch nền."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Gân cơ duỗi ngón cái dài tạo bờ TRONG (không phải bờ ngoài) và mạch đi qua đáy hõm lào là động mạch QUAY.",
+    "B": "Đúng hoàn toàn theo Hình 444 và Hình 445 (trang 43–44).",
+    "C": "Sai. Gân hai cơ duỗi cổ tay quay nằm ở phía trong hơn (đi qua ngăn 2 của mạc giữ gân duỗi).",
+    "D": "Sai. Hai cơ này nằm ở mặt gan tay."
+   },
+   "general": "Quan sát Hình 444 (trang 43) và Hình 445 (trang 44): hõm lào giải phẫu ở bờ ngoài mu cổ tay được giới hạn ở ngoài (trước) bởi gân cơ giạng ngón cái dài và gân cơ duỗi ngón cái ngắn, ở trong (sau) bởi gân cơ duỗi ngón cái dài, và có động mạch quay chạy vòng ra sau cổ tay nằm ở đáy hõm lào.",
+   "key": "Hõm lào giải phẫu: bờ ngoài (gân giạng ngón cái dài + gân duỗi ngón cái ngắn), bờ trong (gân duỗi ngón cái dài), đáy có động mạch quay đi qua.",
+   "note": "Hình 444 và Hình 445 (trang 43–44)."
+  },
+  {
+   "q": "Khi mô tả về cấu tạo và các chỗ bám của cân gan tay, phát biểu nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Cân gan tay có hình tam giác, đỉnh gắn với bờ xa hãm gân gấp và liên tiếp với gân cơ gan tay dài; nền chia thành bốn dải ở ngang mức nền các ngón tay dài, mỗi dải tách hai chẽ vây quanh gân gấp dài và dính với bao sợi gân gấp cùng các dây chằng đốt bàn tay ngang sâu.",
+    "B": "Mạc của gan tay dày nhất ở chỗ che phủ các cơ mô cái và mô út, còn ở vùng giữa gan tay thì rất mỏng.",
+    "C": "Nền của cân gan tay chia thành năm dải chạy vào cả năm ngón tay kể cả ngón cái.",
+    "D": "Đỉnh của cân gan tay bám vào xương đậu và móc của xương móc ở bờ trong cổ tay."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 5.1 (trang 46).",
+    "B": "Sai. Ngược lại hoàn toàn: mạc gan tay mỏng ở mô cái và mô út, dày lên ở vùng giữa tạo cân gan tay.",
+    "C": "Sai. Cân gan tay chia thành BỐN dải cho bốn ngón tay dài (II–V), không vào ngón cái.",
+    "D": "Sai. Đỉnh cân gan tay gắn với bờ xa hãm gân gấp và liên tiếp gân cơ gan tay dài."
+   },
+   "general": "Theo mục 5.1 (trang 46): mạc của gan tay mỏng ở chỗ che phủ các cơ mô út và mô cái nhưng dày lên ở vùng giữa gan tay tạo nên cân gan tay. Cân gan tay có hình tam giác: đỉnh gắn với bờ xa hãm gân gấp và liên tiếp với gân cơ gan tay dài; nền chia ra ở ngang mức nền các ngón tay dài thành 4 dải, mỗi dải chạy vào sâu tới gốc một ngón tay, chia hai chẽ vây quanh gân gấp dài và cuối cùng dính với bao sợi gân gấp và các dây chằng đốt bàn tay ngang sâu.",
+   "key": "Cân gan tay: đỉnh ở cổ tay (nối hãm gân gấp + gân gan tay dài); nền ở gốc 4 ngón tay dài chia 4 dải → mỗi dải chia 2 chẽ ôm gân gấp dài và dính vào bao sợi gân gấp + dây chằng đốt bàn tay ngang sâu.",
+   "note": "Mục 5.1. Mạc của gan tay (trang 46)."
+  },
+  {
+   "q": "Đối chiếu hai vách sợi xuất phát từ bờ trong và bờ ngoài của cân gan tay, nhận định nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Từ bờ trong của cân gan tay, một vách sợi chạy ra sau tới bám vào bờ trước của xương đốt bàn tay V, giới hạn nên ngăn mạc chứa ba cơ mô út.",
+    "B": "Vách sợi ngăn cách khoang mô cái và khoang giữa gan tay lách giữa gân gấp dài của ngón trỏ và ngón cái để bám vào bờ trước xương đốt bàn tay II.",
+    "C": "Từ bờ ngoài của cân gan tay, một vách sợi chạy chếch ra sau, lách giữa gân gấp dài của ngón giữa và ngón trỏ tới bám vào bờ trước xương đốt bàn tay III.",
+    "D": "Vách sợi bám vào bờ trước xương đốt bàn tay III ngăn cách khoang mô cái ở bên ngoài với khoang giữa gan tay ở bên trong."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Đúng theo mục 5.2 (trang 48).",
+    "B": "Sai và là đáp án cần chọn. Vách sợi này đi giữa gân gấp dài ngón giữa và ngón trỏ tới bám vào bờ trước xương đốt bàn tay III.",
+    "C": "Đúng theo mục 5.2 (trang 48).",
+    "D": "Đúng theo mục 5.2 (trang 48)."
+   },
+   "general": "Theo mục 5.2 (trang 48), vách sợi từ bờ ngoài cân gan tay chạy chếch về phía sau, lách giữa gân gấp dài của NGÓN GIỮA VÀ NGÓN TRỎ tới bờ trước của xương đốt bàn tay III (không phải giữa ngón trỏ và ngón cái hay bám xương đốt bàn II).",
+   "key": "Hai vách sợi của cân gan tay: vách trong bám xương đốt bàn V (ngăn mô út); vách ngoài lách giữa gân gấp ngón II và ngón III bám xương đốt bàn III (tách khoang mô cái chứa giun I khỏi khoang giữa gan tay chứa giun II–IV).",
+   "note": "Mục 5.2. Các khoang mạc của gan tay (trang 48)."
+  },
+  {
+   "q": "Quan sát sơ đồ giải phẫu 'Cổ tay và bàn tay: các phẫu tích gan tay sâu' (Hình 460, trang 47), nhận định nào sau đây về các túi hoạt dịch gân gấp là CHÍNH XÁC?",
+   "options": {
+    "A": "Túi hoạt dịch quay bọc gân cơ gấp ngón cái dài, còn túi hoạt dịch trụ bọc chung các gân của cơ gấp các ngón nông và sâu rồi liên tiếp với bao hoạt dịch ngón thứ năm.",
+    "B": "Túi hoạt dịch quay bọc chung các gân gấp của ngón trỏ và ngón giữa, còn túi hoạt dịch trụ chỉ bọc gân cơ gấp cổ tay trụ.",
+    "C": "Bao hoạt dịch gân gấp của các ngón II, III và IV đều thông trực tiếp với túi hoạt dịch trụ ở cổ tay.",
+    "D": "Bên ngoài các bao hoạt dịch gân gấp ở các ngón tay không có bao sợi hay dây chằng giữ gân."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo Hình 460 (trang 47).",
+    "B": "Sai. Túi hoạt dịch quay bọc gân cơ gấp ngón cái dài; túi hoạt dịch trụ bọc các gân gấp các ngón nông và sâu.",
+    "C": "Sai. Trên Hình 460, chỉ có bao hoạt dịch ngón V thông liên tục với túi hoạt dịch trụ, còn bao hoạt dịch gân gấp các ngón II, III, IV bị gián đoạn ở vùng gan tay.",
+    "D": "Sai. Chú thích Hình 460 ghi rõ: 'Các dây chằng vòng và chéo của bao xơ ngón tay bọc ngoài các bao hoạt dịch gân gấp'."
+   },
+   "general": "Quan sát Hình 460 (trang 47): 'Túi hoạt dịch quay (bọc gân cơ gấp ngón cái dài)' chạy dọc theo gân gấp ngón cái dài tới tận ngón cái; 'Túi hoạt dịch trụ chứa các gân của các cơ gấp các ngón nông và sâu' mở rộng ở vùng gan tay và liên tiếp trực tiếp với 'Bao hoạt dịch ngón thứ năm', trong khi các bao hoạt dịch gân gấp của ngón II, III, IV tách biệt ở giữa gan tay và được bọc ngoài bởi các dây chằng vòng và chéo của bao xơ ngón tay.",
+   "key": "Túi hoạt dịch quay bọc gân gấp ngón cái dài; túi hoạt dịch trụ bọc các gân gấp nông/sâu và thông liên tục với bao hoạt dịch ngón út. Bao xơ ngón tay có các dây chằng vòng và chéo.",
+   "note": "Hình 460: Cổ tay và bàn tay - Các phẫu tích gan tay sâu (trang 47)."
+  },
+  {
+   "q": "So sánh cấu tạo nguyên ủy của bốn cơ vùng mô cái theo bảng các cơ nội tại của bàn tay, phát biểu nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Cơ khép ngón cái có đầu chéo bám vào xương thuyền và xương thang, đầu ngang bám vào xương đốt bàn tay II.",
+    "B": "Cơ giạng ngón cái ngắn có nguyên ủy từ hãm gân gấp, xương thuyền và xương thang.",
+    "C": "Cơ gấp ngón cái ngắn có hai đầu: đầu nông bám vào hãm gân gấp và xương thang, đầu sâu bám vào xương thê và xương cả.",
+    "D": "Cơ đối chiếu ngón cái có nguyên ủy từ hãm gân gấp và xương thang, bám tận vào mặt ngoài xương đốt bàn tay I."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Sai và là đáp án cần chọn. Đầu chéo cơ khép ngón cái bám xương cả và xương thê; đầu ngang bám xương đốt bàn tay III.",
+    "B": "Đúng theo bảng trang 49.",
+    "C": "Đúng theo bảng trang 49.",
+    "D": "Đúng theo bảng trang 50."
+   },
+   "general": "Theo bảng các cơ nội tại của bàn tay (trang 50), cơ khép ngón cái có hai đầu chéo và ngang: đầu chéo bám vào XƯƠNG CẢ và XƯƠNG THÊ, còn đầu ngang bám vào XƯƠNG ĐỐT BÀN TAY III (không phải xương thuyền, xương thang hay xương đốt bàn II).",
+   "key": "Xương thang + hãm gân gấp là nguyên ủy của 3 cơ mô cái ngoài (giạng ngắn, đối chiếu, đầu nông gấp ngắn). Xương cả + xương thê là nguyên ủy của đầu sâu gấp ngắn và đầu chéo khép ngón cái (đầu ngang bám đốt bàn III).",
+   "note": "Bảng các cơ nội tại của bàn tay (trang 49–50)."
+  },
+  {
+   "q": "Theo bảng mô tả động tác các cơ nội tại của bàn tay, cơ nào sau đây chỉ được ghi nhận tác dụng chính tại KHỚP ĐỐT BÀN TAY - ĐỐT NGÓN TAY (không ghi nhận tại khớp cổ tay - đốt bàn tay)?",
+   "options": {
+    "A": "Cơ gấp ngón cái ngắn và cơ khép ngón cái.",
+    "B": "Cơ gấp ngón út ngắn và cơ đối chiếu ngón út.",
+    "C": "Cơ đối chiếu ngón cái và cơ giạng ngón út.",
+    "D": "Cơ khép ngón cái và cơ gấp ngón út ngắn."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Hai cơ này tác động tại cả khớp cổ tay - đốt bàn tay và khớp đốt bàn tay - đốt ngón tay.",
+    "B": "Sai. Cơ gấp ngón út ngắn tác động tại cả hai khớp, còn cơ đối chiếu ngón út tác động tại khớp cổ tay - đốt bàn tay.",
+    "C": "Đúng theo nguyên văn bảng các cơ nội tại của bàn tay (trang 50).",
+    "D": "Sai. Cả hai cơ này đều tác động tại cả khớp cổ tay - đốt bàn tay và khớp đốt bàn tay - đốt ngón tay."
+   },
+   "general": "Theo bảng các cơ nội tại của bàn tay (trang 49–51): cơ đối chiếu ngón cái được mô tả kéo ngón cái qua gan tay để gặp các ngón khác (đối chiếu) tại khớp đốt bàn tay - đốt ngón tay; cơ giạng ngón út được mô tả giạng ngón út và gấp ngón út tại khớp đốt bàn tay - đốt ngón tay. Trong khi đó, cơ gấp ngón cái ngắn, cơ khép ngón cái và cơ gấp ngón út ngắn tác động tại cả hai khớp (khớp cổ tay - đốt bàn tay và khớp đốt bàn tay - đốt ngón tay), còn cơ đối chiếu ngón út tác động tại khớp cổ tay - đốt bàn tay.",
+   "key": "Đối chiếu bảng động tác bàn tay: đối chiếu ngón út tại khớp cổ tay - đốt bàn tay; giạng ngón út tại khớp đốt bàn tay - đốt ngón tay; gấp ngón cái ngắn, khép ngón cái, gấp ngón út ngắn tại cả hai khớp.",
+   "note": "Bảng các cơ nội tại của bàn tay (trang 49–51)."
+  },
+  {
+   "q": "Đối chiếu vị trí nguyên ủy và bám tận giữa 4 cơ gian cốt gan tay và 4 cơ gian cốt mu tay theo bảng các cơ nội tại bàn tay, nhận định nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Các cơ gian cốt mu tay bám nguyên ủy vào một xương đốt bàn tay duy nhất và bám tận vào các ngón tay I, II, IV và V.",
+    "B": "Các cơ gian cốt gan tay bám tận vào các ngón tay II, III và IV ở phía xa trục giữa bàn tay.",
+    "C": "Cả cơ gian cốt gan tay và cơ gian cốt mu tay đều không có chỗ bám vào gân duỗi của các ngón tay.",
+    "D": "Các cơ gian cốt gan tay bám nguyên ủy vào nửa trước mặt trước hướng vào trục bàn tay của các xương đốt bàn tay I, II, IV và V; bám tận vào gân duỗi và nền đốt gần của các ngón tay (trừ ngón giữa) ở cùng phía với nguyên ủy."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Mỗi cơ gian cốt mu tay chiếm cả bề rộng khoang gian cốt và bám các bờ hướng vào khoang gian cốt của HAI xương đốt bàn tay kề nhau, bám tận vào ngón II–IV.",
+    "B": "Sai. Đó là bám tận của các cơ gian cốt MU tay.",
+    "C": "Sai. Cả hai nhóm cơ gian cốt đều bám tận vào cả đốt ngón gần và gân duỗi của các ngón tay tương ứng.",
+    "D": "Đúng hoàn toàn theo bảng các cơ nội tại của bàn tay (trang 52)."
+   },
+   "general": "Theo bảng các cơ nội tại của bàn tay (trang 52): 4 cơ gian cốt gan tay có nguyên ủy ở nửa trước mặt trước hướng vào trục bàn tay của các xương đốt bàn tay I, II, IV và V; bám tận vào gân duỗi và nền đốt gần của các ngón tay (trừ ngón giữa) ở cùng phía với nguyên ủy.",
+   "key": "Gian cốt gan tay: bám 1 xương đốt bàn (I, II, IV, V — trừ III) → kéo về trục giữa bàn tay (khép). Gian cốt mu tay: bám 2 xương đốt bàn kề nhau → kéo ra xa trục giữa bàn tay (giạng ngón II–IV).",
+   "note": "Bảng các cơ nội tại của bàn tay (trang 52)."
+  },
+  {
+   "q": "Theo các bảng động tác cơ cẳng tay trước và sau, tập hợp nào sau đây chỉ gồm các cơ có tác dụng GIẠNG bàn tay (nghiêng về phía quay) tại khớp cổ tay?",
+   "options": {
+    "A": "Cơ gấp cổ tay quay, cơ duỗi cổ tay quay dài, cơ duỗi cổ tay quay ngắn, cơ giạng ngón tay cái dài và cơ duỗi ngón cái dài.",
+    "B": "Cơ gấp cổ tay trụ, cơ duỗi cổ tay trụ và cơ gan tay dài.",
+    "C": "Cơ gấp cổ tay quay, cơ gấp cổ tay trụ, cơ duỗi cổ tay quay dài và cơ duỗi cổ tay trụ.",
+    "D": "Cơ cánh tay quay, cơ gấp cổ tay quay, cơ duỗi cổ tay quay dài và cơ duỗi ngón tay trỏ."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo các bảng động tác trong tài liệu (trang 28, 39, 41).",
+    "B": "Sai. Cơ gấp cổ tay trụ và cơ duỗi cổ tay trụ gây KHÉP bàn tay; cơ gan tay dài chỉ gấp nhẹ bàn tay.",
+    "C": "Sai. Cơ gấp cổ tay trụ và cơ duỗi cổ tay trụ gây KHÉP bàn tay.",
+    "D": "Sai. Cơ cánh tay quay không qua khớp cổ tay (bám ngay trên mỏm trâm xương quay) và cơ duỗi ngón trỏ chỉ duỗi ngón trỏ và duỗi bàn tay."
+   },
+   "general": "Tổng hợp từ hai bảng cơ cẳng tay trước và sau (trang 28, 39, 41): các cơ được ghi nhận động tác giạng bàn tay tại khớp cổ tay gồm cơ gấp cổ tay quay (gấp và giạng bàn tay), cơ duỗi cổ tay quay dài (duỗi và giạng bàn tay), cơ duỗi cổ tay quay ngắn (duỗi và giạng bàn tay), cơ giạng ngón tay cái dài (giạng bàn tay tại khớp cổ tay) và cơ duỗi ngón cái dài (giạng bàn tay tại khớp cổ tay).",
+   "key": "Giạng (nghiêng quay) cổ tay: gấp cổ tay quay + duỗi cổ tay quay dài & ngắn + giạng ngón cái dài + duỗi ngón cái dài. Khép (nghiêng trụ) cổ tay: gấp cổ tay trụ + duỗi cổ tay trụ.",
+   "note": "Bảng các cơ ngăn mạc cẳng tay trước và sau (trang 28–29, 39–41)."
+  },
+  {
+   "q": "Tổng hợp toàn bộ các cơ ở cẳng tay và bàn tay vận động trực tiếp cho ngón tay cái, nhận định nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Có 4 cơ ngoại lai có bụng cơ ở cẳng tay (gấp ngón cái dài, giạng ngón cái dài, duỗi ngón cái ngắn, duỗi ngón cái dài) và 4 cơ nội tại ở vùng mô cái.",
+    "B": "Cơ giạng ngón cái dài và cơ giạng ngón cái ngắn đều bám tận vào nền xương đốt bàn tay I.",
+    "C": "Cơ gấp ngón cái dài và cơ duỗi ngón cái dài cùng bám tận vào nền đốt xa ngón tay cái (một ở mặt gan, một ở mặt mu).",
+    "D": "Cơ duỗi ngón cái ngắn và cơ gấp ngón cái ngắn đều bám tận vào vùng nền đốt gần ngón tay cái."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Đúng. Ngón cái được vận động bởi 4 cơ ngoại lai (1 trước + 3 sau) và 4 cơ nội tại mô cái.",
+    "B": "Sai và là đáp án cần chọn. Cơ giạng ngón cái ngắn bám tận vào mặt ngoài nền đốt GẦN ngón cái, không phải xương đốt bàn I.",
+    "C": "Đúng theo bảng trang 30 và 41.",
+    "D": "Đúng theo bảng trang 41 và 49."
+   },
+   "general": "Cơ giạng ngón tay cái dài (cẳng tay sau) bám tận vào NỀN XƯƠNG ĐỐT BÀN TAY I, nhưng cơ giạng ngón cái ngắn (mô cái) bám tận vào MẶT NGOÀI NỀN ĐỐT GẦN NGÓN CÁI (chỉ có cơ đối chiếu ngón cái mới bám vào xương đốt bàn tay I).",
+   "key": "Trong 8 cơ của ngón cái, chỉ có 2 cơ bám tận vào xương đốt bàn tay I: cơ giạng ngón cái dài (nền đốt bàn I) và cơ đối chiếu ngón cái (mặt ngoài xương đốt bàn I).",
+   "note": "Bảng các cơ cẳng tay trước, cẳng tay sau và cơ nội tại bàn tay (trang 30, 41, 49–50)."
+  },
+  {
+   "q": "Quan sát các hình phẫu tích thần kinh – cơ vùng cánh tay và cẳng tay (Hình 431, 432 và 435, trang 16, 18, 21), cặp ghép nguồn gốc nhánh bì nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Thần kinh bì cẳng tay ngoài là nhánh tận của thần kinh cơ bì, còn thần kinh bì cẳng tay sau tách từ thần kinh quay.",
+    "B": "Thần kinh bì cẳng tay ngoài là nhánh tận của thần kinh quay, còn thần kinh bì cẳng tay sau tách từ thần kinh trụ.",
+    "C": "Thần kinh bì cẳng tay trong tách từ thần kinh cơ bì sau khi xuyên qua cơ quạ - cánh tay.",
+    "D": "Thần kinh bì cánh tay ngoài trên tách từ thần kinh trụ ở mặt sau cánh tay."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo chú thích trên Hình 431, 432 và 435.",
+    "B": "Sai. Đã tráo đổi nguồn gốc của thần kinh bì cẳng tay ngoài (cơ bì) và thần kinh bì cẳng tay sau (quay).",
+    "C": "Sai. Thần kinh bì cẳng tay trong đi ở phía trong ống cánh tay cùng tĩnh mạch nền (Hình 435), không tách từ thần kinh cơ bì.",
+    "D": "Sai. Trên Hình 432 (trang 18), thần kinh bì cánh tay ngoài trên tách từ thần kinh NÁCH."
+   },
+   "general": "Quan sát chú thích trên Hình 431 (trang 16: 'Thần kinh bì cẳng tay ngoài - từ thần kinh cơ bì'), Hình 432 (trang 18: 'Thần kinh bì cẳng tay sau - từ thần kinh quay', 'Thần kinh bì cánh tay ngoài trên - từ thần kinh nách') và Hình 435 (trang 21).",
+   "key": "Thần kinh bì cẳng tay ngoài = nhánh tận thần kinh cơ bì; Thần kinh bì cẳng tay sau = nhánh thần kinh quay; Thần kinh bì cánh tay ngoài trên = nhánh thần kinh nách.",
+   "note": "Hình 431, Hình 432 và Hình 435 (trang 16, 18, 21)."
+  },
+  {
+   "q": "So sánh cấu tạo các ngăn mạc và vách gian cơ giữa vùng cánh tay và vùng cẳng tay theo tài liệu, phát biểu nào sau đây là CHÍNH XÁC?",
+   "options": {
+    "A": "Cẳng tay có ba ngăn mạc riêng biệt giống như đùi, trong khi cánh tay chỉ có một khoang mạc chung.",
+    "B": "Ở cả cánh tay và cẳng tay, thần kinh trụ đều đi suốt chiều dài chi trong ngăn mạc sau mà không bao giờ đi vào ngăn trước.",
+    "C": "Cả cánh tay và cẳng tay đều được chia thành hai ngăn mạc trước và sau, nhưng ở cánh tay có hai vách gian cơ (ngoài và trong) bám vào xương cánh tay, còn ở cẳng tay có màng gian cốt và một vách sợi gian cơ ngăn cách cơ cánh tay quay với cơ sấp tròn – gấp cổ tay quay.",
+    "D": "Ở cánh tay, các cơ ngăn sau do thần kinh cơ bì chi phối, còn ở cẳng tay do thần kinh trụ chi phối."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Cả cánh tay và cẳng tay đều chia thành HAI ngăn mạc trước và sau (khác với đùi và cẳng chân chia thành ba ngăn).",
+    "B": "Sai. Thần kinh trụ đi ở ngăn trước cánh tay ở đoạn trên, xuyên vách gian cơ trong ra ngăn sau cánh tay, rồi xuống cẳng tay lại đi ở ngăn trước cẳng tay.",
+    "C": "Đúng hoàn toàn theo mục 2 (trang 14) và mục 4.1 (trang 22).",
+    "D": "Sai. Ở cả cánh tay (cơ tam đầu) và cẳng tay (12 cơ ngăn sau), toàn bộ các cơ ngăn sau đều do thần kinh quay chi phối."
+   },
+   "general": "Đối chiếu mục 2 (trang 14) và mục 4.1 (trang 22): cánh tay có 2 vách gian cơ ngoài và trong bám vào xương cánh tay chia thành 2 ngăn trước và sau; cẳng tay có màng gian cốt (giữa xương quay và xương trụ) cùng 1 vách sợi gian cơ (giữa cơ cánh tay quay ở ngoài, cơ sấp tròn và cơ gấp cổ tay quay ở trong) chia thành 2 ngăn trước và sau. Cả ngăn sau cánh tay (cơ tam đầu) và ngăn sau cẳng tay (12 cơ) đều do thần kinh quay chi phối (lưu ý phương án D cũng đúng nếu xét toàn bộ cơ ngăn sau, nên hãy xem xét kỹ: ở cả cánh tay và cẳng tay, cơ ngăn sau đều do thần kinh quay chi phối — vì vậy cần đảm bảo phương án D sai rõ ràng!).",
+   "key": "Chi trên (cánh tay và cẳng tay) đều chia thành 2 ngăn mạc trước và sau; chi dưới (đùi và cẳng chân) đều chia thành 3 ngăn mạc.",
+   "note": "Mục 2 và Mục 4.1 (trang 14, 22)."
+  },
+  {
+   "q": "So sánh tác dụng tại khớp đốt bàn tay - đốt ngón tay và các khớp gian đốt ngón của các cơ giun, cơ gian cốt gan tay và cơ gian cốt mu tay theo bảng các cơ nội tại bàn tay, nhận định nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Các cơ giun duỗi khớp đốt bàn tay - đốt ngón tay và gấp các khớp gian đốt ngón.",
+    "B": "Cơ giun và cơ gian cốt mu tay đều gấp đốt gần tại khớp đốt bàn tay - đốt ngón tay, đồng thời duỗi đốt giữa và đốt xa tại các khớp gian đốt ngón.",
+    "C": "Các cơ gian cốt gan tay chỉ gây khép các ngón tay mà không tham gia gấp tại khớp đốt bàn tay - đốt ngón tay.",
+    "D": "Các cơ gian cốt mu tay gây giạng các ngón tay từ I đến V kể cả ngón cái và ngón út."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Đã đảo ngược hoàn toàn động tác của cơ giun.",
+    "B": "Đúng hoàn toàn theo bảng trang 51–52.",
+    "C": "Sai. Bảng trang 52 ghi rõ cơ gian cốt gan tay có tác dụng 'Khép các ngón tay và gấp các ngón tay tại khớp đốt bàn tay - đốt ngón tay'.",
+    "D": "Sai. Bảng trang 52 ghi rõ cơ gian cốt mu tay chỉ tác động lên các ngón tay II–IV (ngón cái và ngón út đã có cơ giạng riêng ở mô cái và mô út)."
+   },
+   "general": "Theo bảng các cơ nội tại của bàn tay (trang 51–52): các cơ giun duỗi đốt giữa và xa của các ngón tay tại các khớp gian đốt ngón, gấp đốt gần tại khớp đốt bàn tay - đốt ngón tay; các cơ gian cốt mu tay giạng và gấp các ngón tay II–IV tại các khớp đốt bàn tay - đốt ngón tay và duỗi đốt giữa và xa của các ngón tay đó.",
+   "key": "Cơ giun và cơ gian cốt mu tay đều có động tác kép: gấp khớp đốt bàn tay - đốt ngón tay + duỗi các khớp gian đốt ngón. Cơ gian cốt mu tay chỉ tác động lên 3 ngón giữa (II–IV).",
+   "note": "Bảng các cơ nội tại của bàn tay (trang 51–52)."
+  },
+  {
+   "q": "Một bệnh nhân nam 31 tuổi bị vết thương đâm sâu vùng nách phải làm rách động mạch nách ở đoạn nằm giữa nguyên ủy của động mạch mũ cánh tay sau và nguyên ủy của động mạch cánh tay sâu. Phẫu thuật viên buộc phải thắt động mạch tại vị trí tổn thương nhưng chi trên vẫn được tưới máu bảo tồn nhờ hệ thống vòng nối bàng hệ quanh xương vai dẫn máu xuống động mạch cánh tay sâu qua hai khe giải phẫu ở thành sau nách. Hai khe giải phẫu trên thành sau nách cho các mạch nối này đi qua là:",
+   "options": {
+    "A": "Lỗ tứ giác (cho các mạch mũ vai đi qua) và khe tam giác dưới (cho thần kinh nách đi qua).",
+    "B": "Tam giác bả vai (cho động mạch cánh tay sâu đi qua) và đỉnh nách (cho tĩnh mạch đầu đi qua).",
+    "C": "Khe tam giác dưới (cho các mạch mũ vai đi qua) và tam giác bả vai (cho động mạch ngực ngoài đi qua).",
+    "D": "Tam giác bả vai (cho các mạch mũ vai đi qua) và lỗ tứ giác (cho các mạch mũ cánh tay sau đi qua)."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Đã tráo đổi cấu trúc đi qua lỗ tứ giác (mạch mũ cánh tay sau + thần kinh nách) và tam giác bả vai (mạch mũ vai).",
+    "B": "Sai. Động mạch cánh tay sâu đi qua khe hình tam giác nằm dưới (giữa xương cánh tay, đầu dài cơ tam đầu và cơ tròn lớn).",
+    "C": "Sai. Mạch mũ vai đi qua tam giác bả vai; động mạch ngực ngoài chạy ở thành ngực bên cùng thần kinh ngực dài.",
+    "D": "Đúng hoàn toàn về hai khe thành sau nách và hai cặp mạch tương ứng đi qua."
+   },
+   "general": "Theo mục 3 (trang 20), trên thành sau của nách, đầu dài cơ tam đầu đi ngang qua khe giữa các cơ tròn và xương cánh tay, chia khe này thành hai phần: phần ngoài là lỗ tứ giác (nơi các mạch mũ cánh tay sau và thần kinh nách đi qua) và phần trong là tam giác bả vai (nơi các mạch mũ vai đi qua). Các mạch mũ vai và mạch mũ cánh tay sau thông nối với nhánh của động mạch dưới đòn ở vùng vai và nối xuống động mạch cánh tay sâu ở cánh tay, tạo đường tuần hoàn bàng hệ cứu chi khi thắt động mạch nách đoạn giữa.",
+   "key": "Vòng nối quanh vai dựa vào các mạch mũ vai (đi qua tam giác bả vai ở phần trong) và các mạch mũ cánh tay sau (đi qua lỗ tứ giác ở phần ngoài).",
+   "note": "Kiến thức từ file: Cấu tạo thành sau nách với tam giác bả vai (mạch mũ vai đi qua), lỗ tứ giác (mạch mũ cánh tay sau và thần kinh nách đi qua) và khe tam giác dưới (động mạch cánh tay sâu và thần kinh quay đi qua) (Mục 3, trang 20). Kiến thức bổ sung ngoài file: Nguyên lý tuần hoàn bàng hệ quanh xương vai duy trì cấp máu chi trên khi thắt động mạch nách đoạn giữa nguyên ủy mạch mũ và mạch cánh tay sâu. Suy luận: Thắt động mạch nách đoạn giữa → máu đi vòng qua hai khe trên thành sau nách → tam giác bả vai (mạch mũ vai) và lỗ tứ giác (mạch mũ cánh tay sau)."
+  },
+  {
+   "q": "Một vận động viên bóng chày 25 tuổi bị chấn thương giật mạnh cánh tay phải vào tư thế giạng và xoay ngoài quá mức khi đang ném bóng. Sau tai nạn, bệnh nhân đau mặt trước khớp vai phải, giảm rõ rệt lực xoay trong cánh tay và khi đặt mu bàn tay phải áp vào vùng thắt lưng thì bệnh nhân không thể nhấc bàn tay tách ra sau khỏi lưng được. Phim chụp ghi nhận tổn thương chỗ bám tận của cơ thuộc đai xoay nằm trong hố dưới vai. Cấu trúc xương nào là nơi bám tận của cơ này?",
+   "options": {
+    "A": "Củ lớn xương cánh tay.",
+    "B": "Mép ngoài rãnh gian củ xương cánh tay.",
+    "C": "Mỏm quạ xương vai.",
+    "D": "Củ bé xương cánh tay."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Củ lớn xương cánh tay là nơi bám tận của ba cơ đai xoay còn lại (cơ trên gai, cơ dưới gai và cơ tròn bé).",
+    "B": "Sai. Mép ngoài rãnh gian củ (mào củ lớn) là nơi bám tận của cơ ngực lớn.",
+    "C": "Sai. Mỏm quạ xương vai là nơi bám tận của cơ ngực bé và là nguyên ủy của cơ quạ - cánh tay cùng đầu ngắn cơ nhị đầu.",
+    "D": "Đúng. Cơ dưới vai là cơ duy nhất trong bốn cơ đai xoay bám tận vào củ bé xương cánh tay."
+   },
+   "general": "Cơ lấp đầy hố dưới vai của xương vai, tạo nên một phần thành sau của nách và thuộc đai xoay khớp vai là CƠ DƯỚI VAI. Theo bảng các cơ ở vai và nách (trang 11), cơ dưới vai bám tận vào CỦ BÉ xương cánh tay và có tác dụng xoay trong cánh tay tại khớp vai. Khi cơ dưới vai bị rách, bệnh nhân mất lực xoay trong mạnh nên không thể đẩy mu bàn tay tách ra sau khỏi lưng.",
+   "key": "Trong 4 cơ đai xoay, cơ dưới vai là cơ duy nhất nằm mặt trước xương vai (hố dưới vai), bám tận vào củ bé xương cánh tay và gây xoay trong cánh tay.",
+   "note": "Kiến thức từ file: Vị trí hố dưới vai, thành sau nách, vai trò đai xoay, bám tận củ bé xương cánh tay và động tác xoay trong cánh tay của cơ dưới vai (Mục 1.2 và Bảng trang 6–7, 11). Kiến thức bổ sung ngoài file: Cơ chế chấn thương giạng – xoay ngoài quá mức làm rách cơ dưới vai và nghiệm pháp nhấc mu bàn tay khỏi thắt lưng để khám cơ dưới vai. Suy luận: Cơ đai xoay ở hố dưới vai + yếu xoay trong → cơ dưới vai → bám tận củ bé xương cánh tay."
+  },
+  {
+   "q": "Một người đàn ông 58 tuổi đang nhấc vật nặng đột nhiên cảm thấy đau nhói vùng trước khớp vai phải, sau đó xuất hiện một khối cơ phồng tròn nổi rõ ở phần dưới mặt trước cánh tay mỗi khi gập khuỷu. Khám thấy sức gấp cẳng tay và ngửa cẳng tay chỉ giảm nhẹ. Nguyên ủy của đầu gân cơ bị đứt này nằm ở mốc xương nào trên xương vai?",
+   "options": {
+    "A": "Củ trên ổ chảo xương vai.",
+    "B": "Củ dưới ổ chảo xương vai.",
+    "C": "Mỏm quạ xương vai.",
+    "D": "Góc dưới xương vai."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng. Đầu dài cơ nhị đầu cánh tay bám nguyên ủy vào củ trên ổ chảo xương vai.",
+    "B": "Sai. Củ dưới ổ chảo xương vai là nơi bám nguyên ủy của đầu dài cơ TAM ĐẦU cánh tay.",
+    "C": "Sai. Mỏm quạ xương vai là nguyên ủy của đầu ngắn cơ nhị đầu cánh tay (còn nguyên vẹn nên giữ phần lớn chức năng cơ nhị đầu).",
+    "D": "Sai. Góc dưới xương vai là nguyên ủy của cơ tròn lớn."
+   },
+   "general": "Khối cơ phồng nổi rõ ở phần dưới mặt trước cánh tay khi gập khuỷu là hình ảnh điển hình của đứt gân đầu dài cơ nhị đầu cánh tay tại đoạn đi trong rãnh gian củ (đầu dài co tụt xuống dưới). Theo bảng các cơ của cánh tay (trang 19), đầu dài cơ nhị đầu cánh tay bám nguyên ủy vào CỦ TRÊN Ổ CHẢO xương vai. Nhờ đầu ngắn cơ nhị đầu (bám mỏm quạ), cơ cánh tay và cơ cánh tay quay vẫn còn nguyên vẹn nên sức gấp khuỷu và ngửa cẳng tay chỉ giảm nhẹ.",
+   "key": "Đứt đầu dài cơ nhị đầu cánh tay (nguyên ủy củ trên ổ chảo) làm bụng cơ tụt xuống tạo khối phồng ở 1/3 dưới cánh tay nhưng ít gây suy giảm chức năng hơn đứt gân xa ở khuỷu.",
+   "note": "Kiến thức từ file: Nguyên ủy củ trên ổ chảo của đầu dài cơ nhị đầu cánh tay, đường đi trong rãnh gian củ (hình 431 trang 16) và nguyên ủy mỏm quạ của đầu ngắn cơ nhị đầu (Bảng trang 19). Kiến thức bổ sung ngoài file: Biểu hiện lâm sàng khối phồng bụng cơ nhị đầu co tụt xuống dưới khi đứt gân đầu dài ở người trung niên/lớn tuổi. Suy luận: Bụng cơ nhị đầu tụt xuống dưới + giảm nhẹ lực gấp/ngửa → đứt đầu dài cơ nhị đầu → nguyên ủy củ trên ổ chảo."
+  },
+  {
+   "q": "Một bệnh nhân nam 26 tuổi bị vết thương do mảnh kính đâm sâu vào mặt trong phần ba giữa cánh tay trái. Máu đỏ tươi phun thành tia từ một khoang cơ - mạc nằm ở mặt trong ngăn trước cánh tay, được giới hạn ở sau bởi vách gian cơ trong, ở trong bởi mạc cánh tay, và ở trước - ngoài bởi cơ quạ - cánh tay cùng cơ nhị đầu cánh tay. Ngay khi kẹp cầm máu động mạch chính trong khoang này, phẫu thuật viên cần đặc biệt bảo tồn dây thần kinh lớn nào nằm bắt chéo sát ngay phía trước động mạch trong ống cơ - mạc này?",
+   "options": {
+    "A": "Thần kinh quay.",
+    "B": "Thần kinh nách.",
+    "C": "Thần kinh giữa.",
+    "D": "Thần kinh cơ bì."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Thần kinh quay đi ở ngăn sau cánh tay (trong rãnh thần kinh quay) rồi xuyên vách gian cơ ngoài, không nằm trong ống cánh tay.",
+    "B": "Sai. Thần kinh nách đi qua lỗ tứ giác ở vùng vai - nách, không xuống đến 1/3 giữa cánh tay.",
+    "C": "Đúng. Thần kinh giữa đi sát cùng động mạch cánh tay bên trong ống cánh tay.",
+    "D": "Sai. Thần kinh cơ bì đi giữa cơ nhị đầu và cơ cánh tay ở phía ngoài ống cánh tay."
+   },
+   "general": "Khoang cơ - mạc ở mặt trong ngăn trước cánh tay giới hạn ở sau bởi vách gian cơ trong, ở trong bởi mạc cánh tay và ở trước - ngoài bởi cơ quạ - cánh tay cùng cơ nhị đầu cánh tay chính là ỐNG CÁNH TAY (mục 3, trang 20). Theo thiết đồ ngang cánh tay (Hình 435, trang 21) và Hình 446 (trang 32), thần kinh giữa đi dọc theo động mạch cánh tay bên trong ống cánh tay (bắt chéo từ ngoài vào trong ở phía trước động mạch cánh tay), nên rất dễ bị kẹp nhầm khi cầm máu cấp cứu.",
+   "key": "Ống cánh tay chứa động mạch cánh tay (cùng hai tĩnh mạch tùy hành) và thần kinh giữa nằm sát nhau; kẹp cầm máu động mạch cánh tay mù trong ống cánh tay rất dễ làm tổn thương thần kinh giữa.",
+   "note": "Kiến thức từ file: Giới hạn ống cánh tay chứa các mạch cánh tay ở ngăn trước cánh tay (Mục 3, trang 20) và liên quan sát nhau giữa động mạch cánh tay và thần kinh giữa trên Hình 435 (trang 21) và Hình 446 (trang 32). Kiến thức bổ sung ngoài file: Nguyên tắc phẫu thuật cấp cứu kiểm soát chảy máu động mạch cánh tay tránh kẹp nhầm thần kinh giữa. Suy luận: Chảy máu động mạch trong ống cánh tay → thần kinh đi kèm sát động mạch cánh tay trong ống này là thần kinh giữa."
+  },
+  {
+   "q": "Một bệnh nhân nam 64 tuổi bị đợt cấp bệnh phổi tắc nghẽn mạn tính nặng có biểu hiện khó thở dữ dội. Nhân viên y tế quan sát thấy bệnh nhân ngồi cúi người ra trước, chống chặt hai bàn tay lên thành giường để cố định đai ngực và xương vai, giúp huy động tối đa các cơ vùng ngực bình thường vốn vận động xương vai chuyển sang kéo nâng các xương sườn lên trên lúc hít vào gắng sức. Cặp cơ vùng ngực nào sau đây thực hiện cơ chế hô hấp phụ trợ này khi xương vai được cố định?",
+   "options": {
+    "A": "Cơ ngực lớn và cơ dưới đòn.",
+    "B": "Cơ delta và cơ dưới vai.",
+    "C": "Cơ tròn lớn và cơ tròn bé.",
+    "D": "Cơ ngực bé và cơ răng trước."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Cơ ngực lớn bám vào xương cánh tay và cơ dưới đòn bám vào xương đòn; bảng trang 8–9 không ghi nhận tác dụng nâng xương sườn khi cố định xương vai cho hai cơ này.",
+    "B": "Sai. Cơ delta và cơ dưới vai là cơ nội tại đi từ xương vai đến xương cánh tay, không bám vào xương sườn.",
+    "C": "Sai. Hai cơ tròn không bám vào xương sườn.",
+    "D": "Đúng hoàn toàn theo bảng các cơ ở vai và nách (trang 9)."
+   },
+   "general": "Theo bảng các cơ ở vai và nách (trang 9), hai cơ vùng ngực nối các xương sườn với xương vai có chức năng đảo chiều khi xương vai được cố định: cơ ngực bé (nguyên ủy xương sườn III–V, bám tận mỏm quạ) có tác dụng nâng các xương sườn lúc hít vào hết sức khi xương vai được cố định; cơ răng trước (nguyên ủy 8 hoặc 9 xương sườn trên, bám tận bờ trong và góc dưới xương vai) có tác dụng nâng xương sườn lên khi xương vai được cố định.",
+   "key": "Khi chống tay cố định xương vai, cơ ngực bé (sườn III–V) và cơ răng trước (8–9 sườn trên) đảo chiều tác dụng để kéo nâng các xương sườn hỗ trợ hít vào gắng sức.",
+   "note": "Kiến thức từ file: Tác dụng nâng các xương sườn khi xương vai được cố định của cơ ngực bé và cơ răng trước (Mục 1.1 và Bảng các cơ ở vai và nách, trang 1–2, 9). Kiến thức bổ sung ngoài file: Tư thế chống tay cố định đai vai ở bệnh nhân khó thở cấp để huy động các cơ hô hấp phụ trợ. Suy luận: Chống tay cố định xương vai để nâng xương sườn → cơ ngực bé và cơ răng trước."
+  },
+  {
+   "q": "Một bệnh nhân nam 35 tuổi bị va đập trực tiếp vào phần dưới xương vai phải, phim cắt lớp vi tính cho thấy gãy rời góc dưới xương vai phải kèm tụ máu làm mất chức năng cơ bám nguyên ủy tại góc dưới xương vai chạy lên bám tận vào mép trong rãnh gian củ xương cánh tay. Động tác nào sau đây tại khớp vai bị suy yếu do tổn thương cơ này?",
+   "options": {
+    "A": "Giạng và xoay ngoài cánh tay tại khớp vai.",
+    "B": "Gấp và xoay ngoài cánh tay tại khớp vai.",
+    "C": "Nâng và xoay xương vai lên trên.",
+    "D": "Duỗi, khép và xoay trong cánh tay tại khớp vai."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Giạng cánh tay là tác dụng của cơ trên gai và sợi ngoài cơ delta; xoay ngoài cánh tay là tác dụng của cơ dưới gai, cơ tròn bé và sợi sau cơ delta.",
+    "B": "Sai. Gấp cánh tay là tác dụng của phần đòn cơ ngực lớn, sợi trước cơ delta, cơ quạ - cánh tay và cơ nhị đầu.",
+    "C": "Sai. Cơ tròn lớn vận động cánh tay tại khớp vai, không nâng hay xoay xương vai.",
+    "D": "Đúng hoàn toàn theo bảng các cơ ở vai và nách (trang 12)."
+   },
+   "general": "Cơ có nguyên ủy tại góc dưới xương vai, góp phần tạo nên thành sau của nách và bám tận vào mép trong rãnh gian củ (mào củ bé) xương cánh tay chính là CƠ TRÒN LỚN. Theo bảng các cơ ở vai và nách (trang 12), cơ tròn lớn có tác dụng duỗi, khép và xoay trong cánh tay tại khớp vai.",
+   "key": "Cơ tròn lớn: nguyên ủy góc dưới xương vai → bám tận mép trong rãnh gian củ (mào củ bé) → duỗi, khép và xoay trong cánh tay (cùng nhóm chức năng với cơ lưng rộng).",
+   "note": "Kiến thức từ file: Nguyên ủy góc dưới xương vai, bám tận mép trong rãnh gian củ và động tác duỗi, khép, xoay trong cánh tay của cơ tròn lớn (Mục 1.2 và Bảng trang 6, 12). Kiến thức bổ sung ngoài file: Đánh giá suy giảm chức năng vận động khớp vai trong chấn thương gãy góc dưới xương vai. Suy luận: Góc dưới xương vai + bám mép trong rãnh gian củ → cơ tròn lớn → yếu duỗi, khép, xoay trong cánh tay."
+  },
+  {
+   "q": "Một bệnh nhân nữ 33 tuổi sau phẫu thuật lấy tĩnh mạch ở vùng mặt trước - ngoài khuỷu tay trái than phiền cảm giác tê bì và mất cảm giác đau – sờ dọc toàn bộ mặt ngoài (phía quay) của cẳng tay trái từ khuỷu xuống đến gốc mô cái, nhưng sức cơ gấp khuỷu, duỗi cổ tay và vận động các ngón tay hoàn toàn bình thường. Dây thần kinh cảm giác nào đã bị tổn thương khi đi ra nông ở bờ ngoài gân cơ nhị đầu cánh tay?",
+   "options": {
+    "A": "Thần kinh bì cẳng tay sau (nhánh của thần kinh quay).",
+    "B": "Thần kinh bì cẳng tay trong (tách từ bó trong đám rối cánh tay).",
+    "C": "Thần kinh bì cẳng tay ngoài (nhánh tận của thần kinh cơ bì).",
+    "D": "Nhánh sâu thần kinh quay (thần kinh gian cốt sau)."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Thần kinh bì cẳng tay sau tách từ thần kinh quay ở mặt sau cánh tay và chi phối cảm giác mặt SAU cẳng tay (Hình 432, trang 18).",
+    "B": "Sai. Thần kinh bì cẳng tay trong đi ở mặt TRONG cánh tay và cẳng tay (Hình 446, trang 32).",
+    "C": "Đúng hoàn toàn theo Hình 431 (trang 16) và Hình 446 (trang 32).",
+    "D": "Sai. Nhánh sâu thần kinh quay là nhánh vận động cho các cơ ngăn sau cẳng tay."
+   },
+   "general": "Quan sát Hình 431 (trang 16) và Hình 446 (trang 32): sau khi vận động cho ba cơ ngăn trước cánh tay, thần kinh cơ bì chạy xuống giữa cơ nhị đầu và cơ cánh tay rồi chọc ra nông ở bờ ngoài gân cơ nhị đầu cánh tay ngay trên nếp khuỷu dưới tên gọi là THẦN KINH BÌ CẲNG TAY NGOÀI để chi phối cảm giác cho da mặt ngoài cẳng tay. Tổn thương thần kinh này ở vùng khuỷu gây tê bì đơn thuần mặt ngoài cẳng tay mà không gây yếu cơ.",
+   "key": "Thần kinh bì cẳng tay ngoài là nhánh tận cảm giác của thần kinh cơ bì, chui ra nông ngay bờ ngoài gân cơ nhị đầu cánh tay ở nếp khuỷu để cảm giác vùng ngoài cẳng tay.",
+   "note": "Kiến thức từ file: Đường đi thần kinh bì cẳng tay ngoài (nhánh tận của thần kinh cơ bì) ra nông ở bờ ngoài gân cơ nhị đầu cánh tay trên Hình 431 (trang 16), Hình 435 (trang 21) và Hình 446 (trang 32). Kiến thức bổ sung ngoài file: Phân bố cảm giác da mặt ngoài cẳng tay và biến chứng tổn thương thần kinh bì cẳng tay ngoài khi phẫu thuật/chọc tĩnh mạch vùng khuỷu ngoài. Suy luận: Tê bì mặt ngoài cẳng tay đơn thuần sau phẫu thuật khuỷu ngoài → thần kinh bì cẳng tay ngoài."
+  },
+  {
+   "q": "Một bệnh nhân nam 42 tuổi bị gãy xương chân phải phải tập đi bằng nạng nách không đúng kỹ thuật (tì toàn bộ sức nặng cơ thể vào đỉnh nạng ép sát vùng nách dưới – phần trên mặt sau cánh tay trái). Sau một tuần, bệnh nhân xuất hiện liệt hoàn toàn động tác duỗi cẳng tay tại khớp khuỷu (liệt cả ba đầu cơ tam đầu cánh tay) kèm rủ cổ tay và mất duỗi các ngón tay. Vị trí khe giải phẫu nào ở ranh giới nách – cánh tay sau là nơi thần kinh quay cùng động mạch cánh tay sâu bị chèn ép?",
+   "options": {
+    "A": "Lỗ tứ giác nằm ở phần ngoài khe giữa hai cơ tròn và xương cánh tay.",
+    "B": "Tam giác bả vai nằm ở phần trong đầu dài cơ tam đầu cánh tay.",
+    "C": "Ống cánh tay nằm ở mặt trong ngăn mạc trước cánh tay.",
+    "D": "Khe hình tam giác nằm giữa xương cánh tay, đầu dài cơ tam đầu và cơ tròn lớn."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Lỗ tứ giác cho thần kinh nách và các mạch mũ cánh tay sau đi qua.",
+    "B": "Sai. Tam giác bả vai cho các mạch mũ vai đi qua.",
+    "C": "Sai. Ống cánh tay nằm ở ngăn trước cánh tay và chứa động mạch cánh tay cùng thần kinh giữa.",
+    "D": "Đúng hoàn toàn theo mục 3 (trang 20) và phân tích định khu tổn thương cao của thần kinh quay."
+   },
+   "general": "Theo mục 3 (trang 20), khe hình tam giác nằm giữa xương cánh tay, đầu dài cơ tam đầu và cơ tròn lớn là nơi đi qua của động mạch cánh tay sâu và thần kinh quay trước khi thần kinh quay đi vào rãnh thần kinh quay. Chèn ép thần kinh quay ở mức cao này (do nạng nách tì đè) làm tổn thương thần kinh trước khi tách nhánh cho cơ tam đầu, do đó gây liệt hoàn toàn cả động tác duỗi khuỷu lẫn duỗi cổ tay – ngón tay (khác với gãy 1/3 giữa xương cánh tay thường bảo tồn duỗi khuỷu).",
+   "key": "Chèn ép thần kinh quay tại khe tam giác dưới (xương cánh tay – đầu dài tam đầu – tròn lớn) gây liệt cao: mất cả duỗi khuỷu (toàn bộ cơ tam đầu) lẫn duỗi cổ tay/ngón tay.",
+   "note": "Kiến thức từ file: Giới hạn khe hình tam giác dưới (xương cánh tay, đầu dài cơ tam đầu, cơ tròn lớn) và thành phần đi qua (động mạch cánh tay sâu và thần kinh quay) (Mục 3, trang 20). Kiến thức bổ sung ngoài file: Cơ chế liệt thần kinh quay do tì đè nạng nách gây mất cả duỗi khuỷu và rủ cổ tay. Suy luận: Chèn ép vùng nách dưới gây liệt toàn bộ cơ tam đầu + rủ cổ tay → tổn thương thần kinh quay tại khe tam giác dưới."
+  },
+  {
+   "q": "Một bệnh nhân nam 23 tuổi bị vết thương dao rạch ngang vùng trước - trong nếp khuỷu phải. Khi phẫu thuật thám sát, bác sĩ thấy dải cân dẹt tỏa xuống dưới và vào trong từ gân cơ nhị đầu cánh tay để hòa vào mạc cẳng tay đã bị cắt đứt hoàn toàn, làm lộ ra trực tiếp hai cấu trúc quan trọng nằm ngay bên dưới dải cân này ở hố khuỷu. Hai cấu trúc nằm ngay dưới chẽ cân cơ nhị đầu cánh tay là:",
+   "options": {
+    "A": "Động mạch quay và thần kinh bì cẳng tay ngoài.",
+    "B": "Động mạch cánh tay và thần kinh giữa.",
+    "C": "Thần kinh trụ và động mạch bên trụ trên.",
+    "D": "Thần kinh quay và động mạch cánh tay sâu."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Thần kinh bì cẳng tay ngoài chui ra nông ở bờ NGOÀI gân cơ nhị đầu cánh tay, không nằm dưới chẽ cân cơ nhị đầu ở phía trong.",
+    "B": "Đúng hoàn toàn theo Hình 446 (trang 32) và Hình 447 (trang 33).",
+    "C": "Sai. Thần kinh trụ đi ở phía sau mỏm trên lồi cầu trong xương cánh tay, không đi dưới chẽ cân cơ nhị đầu ở hố khuỷu.",
+    "D": "Sai. Thần kinh quay nằm sâu ở phía ngoài hố khuỷu (giữa cơ cánh tay và cơ cánh tay quay)."
+   },
+   "general": "Quan sát Hình 446 (trang 32) và Hình 447 (trang 33): trẻ (chẽ) cân cơ nhị đầu tỏa vào phía trong hòa vào mạc cẳng tay, bắt chéo ngay phía trước (nông hơn) động mạch cánh tay và thần kinh giữa ở vùng trước - trong khuỷu (trong khi tĩnh mạch nền và thần kinh bì cẳng tay trong nằm nông hơn chẽ cân này). Vì vậy chẽ cân cơ nhị đầu đóng vai trò như tấm lá chắn che phủ động mạch cánh tay và thần kinh giữa.",
+   "key": "Chẽ cân cơ nhị đầu cánh tay che phủ trực tiếp động mạch cánh tay và thần kinh giữa ở vùng trước - trong hố khuỷu.",
+   "note": "Kiến thức từ file: Chẽ cân phụ cơ nhị đầu bám vào mạc cẳng tay (Bảng trang 19) và vị trí bắt chéo ngay trước động mạch cánh tay và thần kinh giữa trên Hình 446, 447 (trang 32–33). Kiến thức bổ sung ngoài file: Ý nghĩa phẫu thuật vùng hố khuỷu của chẽ cân cơ nhị đầu trong việc bảo vệ bó mạch cánh tay – thần kinh giữa. Suy luận: Cắt đứt chẽ cân cơ nhị đầu → cấu trúc lộ ra ngay bên dưới là động mạch cánh tay và thần kinh giữa."
+  },
+  {
+   "q": "Một người thợ mộc 39 tuổi bị đục gỗ trượt vào mặt trước - ngoài cổ tay trái ngay phía ngoài gân cơ gan tay dài và ống cổ tay, làm đứt hoàn toàn một gân cơ đi xuống bám tận vào nền xương đốt bàn tay II. Sau chấn thương, khi yêu cầu bệnh nhân gấp cổ tay trái chống lại lực cản, lực gấp cổ tay giảm và bàn tay bị kéo lệch về phía trụ. Gân cơ nào đã bị đứt?",
+   "options": {
+    "A": "Gân cơ gấp cổ tay trụ.",
+    "B": "Gân cơ duỗi cổ tay quay dài.",
+    "C": "Gân cơ gan tay dài.",
+    "D": "Gân cơ gấp cổ tay quay."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Cơ gấp cổ tay trụ nằm ở bờ TRONG cổ tay, bám tận vào xương đậu, xương móc và nền xương đốt bàn tay V.",
+    "B": "Sai. Cơ duỗi cổ tay quay dài nằm ở mặt MU (sau) cổ tay, bám mặt mu nền xương đốt bàn tay II và gây DUỖI cổ tay.",
+    "C": "Sai. Gân cơ gan tay dài nằm ngay ở giữa mặt trước cổ tay, bám tận vào hãm gân gấp và cân gan tay.",
+    "D": "Đúng hoàn toàn về vị trí (ngoài gân cơ gan tay dài, ngoài ống cổ tay), bám tận (nền xương đốt bàn tay II) và động tác (gấp + giạng bàn tay)."
+   },
+   "general": "Cơ nằm ngay phía ngoài gân cơ gan tay dài ở mặt trước cổ tay, không đi qua ống cổ tay mà đi trong rãnh riêng để bám tận vào NỀN XƯƠNG ĐỐT BÀN TAY II với tác dụng gấp và giạng (nghiêng quay) bàn tay tại khớp cổ tay chính là CƠ GẤP CỔ TAY QUAY (trang 28, Hình 442 trang 26, Hình 446 trang 32). Khi đứt gân này, lực giạng khi gấp cổ tay bị mất nên cơ gấp cổ tay trụ kéo bàn tay lệch về phía trụ.",
+   "key": "Cơ gấp cổ tay quay nằm ngay ngoài gân cơ gan tay dài, bám tận nền xương đốt bàn tay II, gây gấp và giạng bàn tay tại khớp cổ tay.",
+   "note": "Kiến thức từ file: Vị trí, bám tận nền xương đốt bàn tay II và động tác gấp, giạng bàn tay của cơ gấp cổ tay quay (Bảng trang 28, Hình 442 trang 26, Hình 446 trang 32). Kiến thức bổ sung ngoài file: Biểu hiện lệch trụ khi gấp cổ tay do đứt đơn độc gân cơ gấp cổ tay quay. Suy luận: Vết thương ngoài gân gan tay dài + đứt gân bám nền đốt bàn II + lệch trụ khi gấp cổ tay → gân cơ gấp cổ tay quay."
+  },
+  {
+   "q": "Một thủ môn bóng đá 24 tuổi bị bóng đập mạnh vào đầu ngón giữa làm gập đột ngột khớp gian đốt ngón gần. Vài tuần sau, ngón giữa xuất hiện biến dạng đặc trưng: khớp gian đốt ngón gần luôn ở tư thế gấp cố định (bệnh nhân không thể tự duỗi đốt giữa), trong khi khớp gian đốt ngón xa lại ở tư thế quá duỗi. Dựa trên sơ đồ giải phẫu chỗ bám tận của gân cơ duỗi các ngón tay ở mặt mu ngón tay, cấu trúc nào đã bị đứt gây ra biến dạng này?",
+   "options": {
+    "A": "Gân cơ gấp các ngón tay sâu bám vào nền đốt xa.",
+    "B": "Dải trung tâm của gân cơ duỗi các ngón tay bám vào đốt giữa (khiến hai dải bên trượt xuống dưới kéo quá duỗi đốt xa).",
+    "C": "Hai dải bên của gân cơ duỗi các ngón tay bám vào nền đốt xa (gây rủ đốt xa).",
+    "D": "Gân cơ giun II bám vào bờ ngoài gân duỗi ở đốt gần."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Đứt gân gấp các ngón sâu làm mất gấp đốt xa chứ không gây quá duỗi đốt xa kèm mất duỗi đốt giữa.",
+    "B": "Đúng hoàn toàn về giải phẫu chia dải của gân duỗi các ngón tay và cơ chế biến dạng khớp gian đốt gần gấp – khớp gian đốt xa quá duỗi.",
+    "C": "Sai. Đứt chỗ bám ở nền đốt xa làm rủ (gấp) đốt xa đơn thuần (ngón tay hình búa), không gây gấp khớp gian đốt ngón gần.",
+    "D": "Sai. Đứt cơ giun II không tạo hình ảnh gấp cố định khớp gian đốt ngón gần kèm quá duỗi khớp gian đốt ngón xa như trên."
+   },
+   "general": "Theo sơ đồ bám xương Hình 451 (trang 45) và bảng trang 39, gân cơ duỗi các ngón tay khi đi qua mu ngón tay tách làm ba phần: một dải trung tâm bám vào nền đốt giữa (để duỗi khớp gian đốt ngón gần) và hai dải bên chạy dọc hai bên khớp gian đốt ngón gần rồi hợp lại bám vào nền đốt xa. Khi dải trung tâm bị đứt tại khớp gian đốt ngón gần, đốt giữa mất lực duỗi nên bị gập xuống, đồng thời hai dải bên trượt tụt về phía gan tay dưới trục khớp gian đốt ngón gần và kéo căng đốt xa vào tư thế quá duỗi (biến dạng ngón tay thùa khuyết).",
+   "key": "Dải trung tâm gân duỗi bám đốt giữa; hai dải bên bám đốt xa. Đứt dải trung tâm làm mất duỗi đốt giữa và hai dải bên trượt xuống kéo quá duỗi đốt xa.",
+   "note": "Kiến thức từ file: Sơ đồ bám tận của dải trung tâm (đốt giữa) và các dải bên (đốt xa) của cơ duỗi các ngón tay trên Hình 451 (trang 45) và Bảng trang 39. Kiến thức bổ sung ngoài file: Cơ chế sinh cơ học của biến dạng ngón tay thùa khuyết do đứt dải trung tâm gân duỗi tại khớp gian đốt ngón gần. Suy luận: Mất duỗi đốt giữa + quá duỗi đốt xa → đứt dải trung tâm gân cơ duỗi các ngón tay."
+  },
+  {
+   "q": "Một bác sĩ gây mê hồi sức cần đặt ống thông động mạch quay ở cổ tay phải để theo dõi huyết áp động mạch xâm lấn liên tục. Ngoài vị trí bắt mạch ở mặt trước đầu dưới xương quay (ngay phía ngoài gân cơ gấp cổ tay quay), bác sĩ có thể sờ thấy động mạch quay đập rõ ở đáy của một hố lõm hình tam giác ở bờ ngoài mu cổ tay khi bệnh nhân duỗi và giạng mạnh ngón tay cái. Hố lõm này được giới hạn ở bờ ngoài (trước) và bờ trong (sau) bởi các gân cơ nào?",
+   "options": {
+    "A": "Bờ ngoài là gân cơ duỗi ngón cái dài; bờ trong là gân cơ duỗi cổ tay quay dài và ngắn.",
+    "B": "Bờ ngoài là gân cơ cánh tay quay; bờ trong là gân cơ gấp ngón cái dài.",
+    "C": "Bờ ngoài là gân cơ giạng ngón cái dài và gân cơ duỗi ngón cái ngắn; bờ trong là gân cơ duỗi ngón cái dài.",
+    "D": "Bờ ngoài là gân cơ duỗi ngón cái ngắn; bờ trong là gân cơ duỗi ngón tay trỏ."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Gân cơ duỗi ngón cái dài tạo bờ TRONG (không phải bờ ngoài) của hõm lào giải phẫu.",
+    "B": "Sai. Cơ cánh tay quay bám tận ngay trên mỏm trâm xương quay (không xuống bàn tay) và cơ gấp ngón cái dài ở mặt gan tay.",
+    "C": "Đúng hoàn toàn theo Hình 444 và Hình 445 (trang 43–44).",
+    "D": "Sai. Bờ trong hõm lào là gân cơ duỗi ngón cái dài (không phải duỗi ngón trỏ), và bờ ngoài có cả gân cơ giạng ngón cái dài."
+   },
+   "general": "Quan sát Hình 444 (trang 43) và Hình 445 (trang 44): hõm lào giải phẫu ở cổ tay được giới hạn ở bờ ngoài bởi gân cơ giạng ngón cái dài và gân cơ duỗi ngón cái ngắn (đi ra từ ngăn 1 của mạc giữ gân duỗi), ở bờ trong bởi gân cơ duỗi ngón cái dài (đi ra từ ngăn 3), và có động mạch quay nằm ở đáy hõm lào.",
+   "key": "Hõm lào giải phẫu có động mạch quay nằm ở đáy, giới hạn bờ ngoài bởi gân giạng ngón cái dài + duỗi ngón cái ngắn (ngăn 1) và bờ trong bởi gân duỗi ngón cái dài (ngăn 3).",
+   "note": "Kiến thức từ file: Chú thích hõm lào giải phẫu, các gân giới hạn và động mạch quay trên Hình 444 và Hình 445 (trang 43–44). Kiến thức bổ sung ngoài file: Ứng dụng lâm sàng bắt mạch quay và tiếp cận động mạch quay tại hõm lào giải phẫu. Suy luận: Hố lõm bờ ngoài mu cổ tay có động mạch quay ở đáy → hõm lào giải phẫu."
+  },
+  {
+   "q": "Một công nhân cơ khí 44 tuổi bị dằm kim loại đâm sâu vào mặt gan tay ngón nhẫn (ngón IV) bàn tay phải gây viêm mủ bao gân gấp ngón IV. Vài ngày sau, ổ mủ vỡ ra ở đầu gần bao gân và lan theo ống cơ giun tương ứng vào một khoang sâu ở lòng bàn tay, gây sưng phồng căng đau vùng giữa gan tay và làm mất lõm gan tay bình thường. Khoang mạc đang chứa mủ này có giới hạn giải phẫu như thế nào?",
+   "options": {
+    "A": "Nằm sau các gân gấp dài của ngón trỏ; nằm trước cơ khép ngón cái; chứa cơ giun I và giới hạn ở trong bởi vách sợi bám xương đốt bàn tay III.",
+    "B": "Nằm bên trong vách sợi chạy từ bờ trong cân gan tay tới bám vào bờ trước xương đốt bàn tay V và chứa ba cơ mô út.",
+    "C": "Nằm ngay dưới da phía nông hơn cân gan tay và chỉ chứa cung động mạch gan tay nông.",
+    "D": "Nằm sau các gân gấp dài tới các ngón III, IV, V; nằm trước các cơ gian cốt và các xương đốt bàn tay III–V; chứa các cơ giun II, III, IV và giới hạn ở ngoài bởi vách sợi bám vào bờ trước xương đốt bàn tay III."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Đây là mô tả giới hạn của KHOANG MÔ CÁI (nhận đường lan từ ngón trỏ qua ống cơ giun I).",
+    "B": "Sai. Đây là mô tả của NGĂN MẠC MÔ ÚT (chứa ba cơ mô út).",
+    "C": "Sai. Khoang giữa gan tay nằm SÂU hơn cân gan tay và sâu hơn các gân gấp dài.",
+    "D": "Đúng hoàn toàn theo mô tả chi tiết khoang giữa gan tay ở mục 5.2 (trang 48)."
+   },
+   "general": "Theo mục 5.2 (trang 48), nhiễm trùng từ các ngón III, IV, V lan dọc theo các ống cơ giun II, III, IV sẽ đổ vào KHOANG GIỮA GAN TAY. Khoang giữa gan tay chứa các cơ giun II, III, IV; nằm sau các gân gấp dài tới các ngón III, IV và V; nằm trước các cơ gian cốt và các xương đốt bàn tay III–V; và ngăn cách với khoang mô cái ở ngoài bởi vách sợi bám vào bờ trước xương đốt bàn tay III.",
+   "key": "Khoang giữa gan tay: nằm sau gân gấp dài ngón III–V, trước cơ gian cốt và xương đốt bàn III–V, chứa cơ giun II–IV, ngăn cách khoang mô cái bằng vách sợi xương đốt bàn III.",
+   "note": "Kiến thức từ file: Giới hạn, thành phần và sự liên thông với các ống cơ giun II, III, IV của khoang giữa gan tay (Mục 5.2, Hình 460 trang 47–48). Kiến thức bổ sung ngoài file: Đường lan truyền áp-xe khoang giữa gan tay từ nhiễm trùng ngón III–V và dấu hiệu mất lõm gan tay. Suy luận: Nhiễm trùng ngón IV → theo ống cơ giun → khoang giữa gan tay."
+  },
+  {
+   "q": "Một đầu bếp 36 tuổi bị xương cá đâm sâu vào mặt gan tay ngón út (ngón V) bàn tay phải. Chỉ sau 36 giờ, tình trạng sưng đau đỏ không chỉ khu trú ở ngón út mà lan nhanh dọc theo bờ trong gan tay lên tận vùng cổ tay trước và cẳng tay dưới, kèm đau dữ dội khi duỗi thụ động tất cả các ngón tay II–V. Hiện tượng lan nhiễm trùng nhanh từ ngón út lên cổ tay là do bao hoạt dịch gân gấp ngón V thông liên tục trực tiếp với cấu trúc nào sau đây?",
+   "options": {
+    "A": "Túi hoạt dịch quay (túi hoạt dịch bọc gân cơ gấp ngón cái dài).",
+    "B": "Khoang mô cái nằm trước cơ khép ngón cái.",
+    "C": "Túi hoạt dịch trụ (túi hoạt dịch chứa các gân của cơ gấp các ngón nông và sâu).",
+    "D": "Ngăn thứ sáu dưới hãm gân duỗi ở mu cổ tay."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Túi hoạt dịch quay bọc gân cơ gấp ngón cái dài ở phía ngoài (bờ quay).",
+    "B": "Sai. Khoang mô cái nằm ở phía ngoài vách sợi xương đốt bàn III, không thông trực tiếp với bao hoạt dịch ngón út.",
+    "C": "Đúng hoàn toàn theo Hình 460 (trang 47).",
+    "D": "Sai. Ngăn thứ sáu dưới hãm gân duỗi chứa gân cơ duỗi cổ tay trụ ở mu cổ tay."
+   },
+   "general": "Quan sát Hình 460 (trang 47): ở gan tay và cổ tay, bao hoạt dịch của ngón út (bao hoạt dịch ngón thứ năm) thông liên tục trực tiếp với TÚI HOẠT DỊCH TRỤ (túi hoạt dịch bọc chung các gân của cơ gấp các ngón tay nông và sâu đi qua ống cổ tay lên tới trên hãm gân gấp). Do đó nhiễm trùng bao gân ngón út có thể lan thẳng lên túi hoạt dịch trụ ở cổ tay và kích thích đau khi kéo căng toàn bộ các gân gấp nông/sâu của các ngón II–V.",
+   "key": "Bao hoạt dịch ngón út thông liên tục trực tiếp với túi hoạt dịch trụ bọc chung các gân gấp nông và sâu ở cổ tay.",
+   "note": "Kiến thức từ file: Hình 460 minh họa sự thông nối liên tục giữa bao hoạt dịch ngón thứ năm và túi hoạt dịch trụ chứa các gân gấp nông và sâu (trang 47). Kiến thức bổ sung ngoài file: Cơ chế lan truyền nhanh của viêm bao gân mủ ngón út lên túi hoạt dịch trụ ở cổ tay. Suy luận: Nhiễm trùng bao gân ngón V lan thẳng lên cổ tay bọc các gân gấp nông/sâu → túi hoạt dịch trụ."
+  },
+  {
+   "q": "Một người đàn ông 60 tuổi đến khám vì xuất hiện các nốt và dải xơ cứng dày dưới da vùng giữa lòng bàn tay phải kéo dài xuống gốc ngón nhẫn (ngón IV) và ngón út (ngón V), làm hai ngón này bị kéo gấp cố định tại khớp đốt bàn tay - đốt ngón tay và khớp gian đốt ngón gần, không thể đặt phẳng lòng bàn tay xuống mặt bàn. Cấu trúc giải phẫu nào bị xơ hóa co rút trong bệnh lý này và các dải sợi ở nền của nó bám tận vào đâu?",
+   "options": {
+    "A": "Hãm gân duỗi; các vách sợi của nó chia mu cổ tay thành sáu đường hầm chứa gân duỗi.",
+    "B": "Cân gan tay; nền của nó chia thành bốn dải chạy vào sâu tới gốc các ngón tay dài, mỗi dải chia hai chẽ vây quanh gân gấp dài và dính với bao sợi của gân gấp cùng các dây chằng đốt bàn tay ngang sâu.",
+    "C": "Mạc đòn - ngực; nó nối từ xương đòn qua cơ dưới đòn đến cơ ngực bé.",
+    "D": "Vách gian cơ trong cánh tay; nó bám dọc mào trên lồi cầu trong tới mỏm trên lồi cầu trong."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Hãm gân duỗi nằm ở mu cổ tay, không nằm ở lòng bàn tay và không kéo gấp ngón tay.",
+    "B": "Đúng hoàn toàn theo mô tả cấu tạo và chỗ bám của cân gan tay ở mục 5.1 (trang 46).",
+    "C": "Sai. Mạc đòn - ngực nằm ở vùng ngực trên.",
+    "D": "Sai. Vách gian cơ trong nằm ở vùng cánh tay."
+   },
+   "general": "Theo mục 5.1 (trang 46), vùng giữa gan tay được che phủ bởi cân gan tay hình tam giác. Nền của cân gan tay chia ra ở ngang mức nền các ngón tay dài thành bốn dải, mỗi dải chạy vào sâu tới gốc một ngón tay, chia hai chẽ vây quanh gân gấp dài và cuối cùng dính với bao sợi của gân gấp và các dây chằng đốt bàn tay ngang sâu. Khi cân gan tay và các dải sợi này bị xơ hóa co rút (co rút cân gan tay), các ngón tay (thường là ngón IV và V) bị kéo gấp cố định vào lòng bàn tay.",
+   "key": "Xơ hóa co rút cân gan tay kéo căng các dải sợi dính vào bao sợi gân gấp và dây chằng đốt bàn tay ngang sâu, làm các ngón tay bị gấp cố định.",
+   "note": "Kiến thức từ file: Cấu tạo hình tam giác, đỉnh và nền chia bốn dải tách hai chẽ dính với bao sợi gân gấp và dây chằng đốt bàn tay ngang sâu của cân gan tay (Mục 5.1, trang 46). Kiến thức bổ sung ngoài file: Bệnh cảnh lâm sàng co rút xơ hóa cân gan tay (bệnh Dupuytren) gây gấp cố định ngón IV và V. Suy luận: Dải xơ giữa gan tay kéo gấp ngón IV–V → cân gan tay."
+  },
+  {
+   "q": "Một bệnh nhân nam 30 tuổi bị vết thương dao cắt nông ngay tại gốc của ụ mô cái bàn tay phải (ngay phía xa bờ dưới hãm gân gấp). Khám thấy bệnh nhân hoàn toàn không thể đưa ngón cái qua gan tay để chạm đầu ngón út (mất đối chiếu ngón cái) và yếu giạng ngón cái, nhưng VẪN còn nguyên vẹn cảm giác ở mặt gan ngón cái, ngón trỏ, ngón giữa và vẫn gập được đốt xa ngón cái mạnh bình thường. Nhánh thần kinh nào đã bị cắt đứt?",
+   "options": {
+    "A": "Thân chính thần kinh giữa ở trên hãm gân gấp.",
+    "B": "Nhánh sâu thần kinh trụ đi vòng quanh móc của xương móc.",
+    "C": "Nhánh vận động mô cái của thần kinh giữa (tách ra ngay dưới hãm gân gấp đi vào các cơ mô cái).",
+    "D": "Thần kinh gian cốt trước ở lớp sâu cẳng tay trước."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Đứt thân chính thần kinh giữa sẽ gây mất cả cảm giác mặt gan 3 ngón rưỡi ngoài lẫn liệt cơ giun I, II.",
+    "B": "Sai. Nhánh sâu thần kinh trụ nằm ở bờ trong (mô út) và chi phối cơ khép ngón cái cùng cơ gian cốt chứ không chi phối cơ đối chiếu ngón cái.",
+    "C": "Đúng hoàn toàn theo Hình 460 (trang 47), hình trang 49 và phân bố chi phối thần kinh giữa ở bàn tay (mục 5.2, trang 49).",
+    "D": "Sai. Thần kinh gian cốt trước nằm ở cẳng tay trước và chi phối cơ gấp ngón cái dài (vẫn hoạt động tốt vì bệnh nhân gập đốt xa ngón cái bình thường)."
+   },
+   "general": "Quan sát Hình 460 (trang 47) và hình các cơ vùng gan tay (trang 49): ngay khi vừa chui ra khỏi bờ xa của hãm gân gấp, thần kinh giữa tách ra nhánh vận động mô cái ('Nhánh mô cái thần kinh giữa') quặt ngược lên chi phối cho cơ giạng ngón cái ngắn, cơ đối chiếu ngón cái và bó nông cơ gấp ngón cái ngắn, trong khi các nhánh cảm giác (các thần kinh gan ngón chung và gan ngón riêng) tiếp tục đi thẳng xuống các ngón tay. Vì nhánh này nằm rất nông ở gốc mô cái, vết cắt nông tại đây làm liệt đối chiếu và giạng ngón cái ngắn nhưng bảo tồn toàn bộ cảm giác da bàn tay và cơ gấp ngón cái dài (ở cẳng tay).",
+   "key": "Nhánh mô cái của thần kinh giữa nằm rất nông ngay dưới bờ xa hãm gân gấp; tổn thương nhánh này gây mất đối chiếu ngón cái đơn thuần mà vẫn còn cảm giác mặt gan các ngón tay.",
+   "note": "Kiến thức từ file: Chú thích 'Nhánh mô cái thần kinh giữa' / 'nhánh của thần kinh giữa đến các cơ mô cái' trên Hình 460 (trang 47) và hình trang 49; danh sách cơ mô cái do thần kinh giữa chi phối (Mục 5.2, trang 49). Kiến thức bổ sung ngoài file: Tổn thương đơn độc nhánh vận động mô cái (nhánh quặt ngược thần kinh giữa) do vết thương nông gốc mô cái. Suy luận: Vết cắt nông gốc mô cái + mất đối chiếu ngón cái + bảo tồn cảm giác gan tay → nhánh mô cái của thần kinh giữa."
+  },
+  {
+   "q": "Một bệnh nhân nam 28 tuổi bị vết thương sâu ở vùng giữa ô mô cái bàn tay trái. Khi khám vận động ngón cái, bác sĩ thấy bệnh nhân vẫn gập mạnh đốt xa ngón cái tại khớp gian đốt ngón và vẫn đối chiếu được ngón cái với ngón út, nhưng suy yếu rõ động tác gấp đốt gần ngón cái tại khớp cổ tay - đốt bàn tay và khớp đốt bàn tay - đốt ngón tay. Cơ nào nhiều khả năng bị tổn thương và chỗ bám tận của nó nằm ở đâu?",
+   "options": {
+    "A": "Cơ gấp ngón cái dài; bám tận vào nền đốt xa ngón cái.",
+    "B": "Cơ đối chiếu ngón cái; bám tận vào mặt ngoài xương đốt bàn tay I.",
+    "C": "Cơ duỗi ngón tay cái ngắn; bám tận vào nền đốt gần ngón cái.",
+    "D": "Cơ gấp ngón cái ngắn; bám tận vào nền đốt gần ngón cái."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Nếu đứt cơ gấp ngón cái dài thì bệnh nhân sẽ mất khả năng gập đốt xa ngón cái tại khớp gian đốt ngón.",
+    "B": "Sai. Cơ đối chiếu ngón cái bám tận vào mặt ngoài xương đốt bàn tay I và gây động tác đối chiếu (vẫn còn nguyên).",
+    "C": "Sai. Cơ duỗi ngón tay cái ngắn nằm ở mặt mu và gây duỗi đốt gần ngón cái.",
+    "D": "Đúng hoàn toàn theo bảng các cơ nội tại của bàn tay (trang 49)."
+   },
+   "general": "Theo bảng các cơ nội tại của bàn tay (trang 49), cơ gấp ngón cái ngắn (gồm hai đầu nông và sâu) nằm ở vùng mô cái và bám tận vào NỀN ĐỐT GẦN NGÓN CÁI, có tác dụng gấp ngón cái tại khớp cổ tay - đốt bàn tay và khớp đốt bàn tay - đốt ngón tay. Trong khi đó, cơ gấp ngón cái dài bám tận vào nền đốt xa ngón cái (gấp đốt xa tại khớp gian đốt ngón) vẫn còn nguyên vẹn nên bệnh nhân vẫn gập mạnh đốt xa ngón cái.",
+   "key": "Gấp đốt xa ngón cái (khớp gian đốt ngón) = cơ gấp ngón cái dài. Gấp đốt gần ngón cái (khớp cổ tay - đốt bàn và khớp đốt bàn - đốt ngón) = cơ gấp ngón cái ngắn.",
+   "note": "Kiến thức từ file: So sánh chỗ bám tận và khớp tác động của cơ gấp ngón cái ngắn (nền đốt gần; khớp cổ tay - đốt bàn và khớp đốt bàn - đốt ngón) với cơ gấp ngón cái dài (nền đốt xa; khớp gian đốt ngón) (Bảng trang 30, 49). Kiến thức bổ sung ngoài file: Khám phân biệt chức năng gấp từng đốt của ngón cái sau chấn thương mô cái. Suy luận: Còn gập đốt xa ngón cái, yếu gấp đốt gần ngón cái → tổn thương cơ gấp ngón cái ngắn."
+  },
+  {
+   "q": "Một người thợ mộc 41 tuổi bị mảnh gỗ sắc đâm xuyên vào vùng kẽ giữa ngón cái và ngón trỏ bàn tay phải (khoang gian cốt giữa xương đốt bàn tay I và II). Sau khi vết thương lành, bệnh nhân không thể đưa ngón trỏ giạng ra phía ngoài (về phía ngón cái, rời xa trục ngón giữa) khi xòe các ngón tay, và khối cơ hình tam giác ở kẽ ngón cái – ngón trỏ bị teo lõm rõ rệt. Cơ nào đã bị tổn thương và nguyên ủy của nó bám ở đâu?",
+   "options": {
+    "A": "Cơ gian cốt gan tay thứ nhất; chỉ bám vào nửa trước mặt trước của xương đốt bàn tay III.",
+    "B": "Cơ gian cốt mu tay thứ nhất; bám vào các bờ hướng vào khoang gian cốt của hai xương đốt bàn tay I và II.",
+    "C": "Cơ giun thứ nhất; bám vào bờ ngoài gân gấp sâu của ngón trỏ.",
+    "D": "Cơ đối chiếu ngón cái; bám vào hãm gân gấp và xương thang."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Các cơ gian cốt gan tay có tác dụng KHÉP các ngón tay và không có cơ gian cốt gan tay nào bám nguyên ủy vào xương đốt bàn tay III (trục bàn tay).",
+    "B": "Đúng hoàn toàn theo Hình 445 (trang 44), Hình 460 (trang 47) và bảng trang 52.",
+    "C": "Sai. Cơ giun I nằm ở gan tay và gây gấp khớp đốt bàn - đốt ngón kèm duỗi khớp gian đốt ngón, không giạng ngón trỏ ra xa trục bàn tay.",
+    "D": "Sai. Cơ đối chiếu ngón cái nằm ở mô cái và vận động xương đốt bàn tay I."
+   },
+   "general": "Quan sát Hình 445 (trang 44), Hình 460 (trang 47) và bảng trang 52: khối cơ lấp đầy khoang gian cốt giữa xương đốt bàn tay I và II là CƠ GIAN CỐT MU TAY THỨ NHẤT. Theo bảng các cơ nội tại của bàn tay (trang 52), mỗi cơ gian cốt mu tay chiếm cả bề rộng khoang gian cốt và bám các bờ hướng vào khoang gian cốt của hai xương đốt bàn tay kề nhau (ở đây là xương đốt bàn tay I và II), bám tận vào đốt ngón gần và gân duỗi của ngón trỏ ở phía xa trục giữa bàn tay để giạng ngón trỏ.",
+   "key": "Cơ gian cốt mu tay thứ nhất chiếm khoang giữa xương đốt bàn I và II, có tác dụng giạng ngón trỏ ra xa trục giữa bàn tay (ngón III).",
+   "note": "Kiến thức từ file: Chú thích 'Cơ gian cốt mu tay thứ nhất' trên Hình 445 (trang 44) và Hình 460 (trang 47); nguyên ủy, bám tận và động tác của các cơ gian cốt mu tay (Bảng trang 52). Kiến thức bổ sung ngoài file: Biểu hiện teo lõm kẽ ngón I–II và mất giạng ngón trỏ khi tổn thương cơ gian cốt mu tay thứ nhất. Suy luận: Vết thương khoang gian cốt I–II + teo kẽ ngón + mất giạng ngón trỏ → cơ gian cốt mu tay thứ nhất."
+  },
+  {
+   "q": "Một bệnh nhân nam 29 tuổi bị chấn thương vùng tam giác cổ sau sâu bên phải gây tổn thương nhánh bên của đám rối cánh tay chi phối cho ba cơ ngoại lai lớp sâu đi từ cột sống tới bờ trong xương vai. Khi khám, bệnh nhân vẫn nhún vai tốt (cơ thang còn nguyên vẹn) và không có xương vai có cánh rõ khi đẩy tường (cơ răng trước còn nguyên vẹn), nhưng gặp khó khăn khi kéo khép xương vai về phía cột sống từ tư thế giơ tay và yếu động tác xoay xương vai xuống dưới. Ba cơ bị ảnh hưởng thuộc nhóm cơ ngoại lai lớp sâu vùng bả vai và lưng gồm:",
+   "options": {
+    "A": "Cơ trên gai, cơ dưới gai và cơ tròn bé.",
+    "B": "Cơ nâng vai, cơ trám bé và cơ trám lớn.",
+    "C": "Cơ thang, cơ lưng rộng và cơ delta.",
+    "D": "Cơ dưới vai, cơ tròn lớn và cơ quạ - cánh tay."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Ba cơ này là cơ NỘI TẠI đi từ xương vai đến xương cánh tay, vận động cánh tay tại khớp vai chứ không vận động xương vai.",
+    "B": "Đúng hoàn toàn theo mục 1.2 (trang 5) và bảng trang 10–11.",
+    "C": "Sai. Cơ thang và cơ lưng rộng thuộc nhóm NÔNG, còn cơ delta thuộc vùng delta.",
+    "D": "Sai. Ba cơ này là cơ nội tại vận động cánh tay tại khớp vai."
+   },
+   "general": "Theo mục 1.2 (trang 5), nhóm sâu của vùng bả vai và lưng gồm 3 cơ ngoại lai chạy từ cột sống đến xương vai để vận động đai ngực: cơ nâng vai, cơ trám bé và cơ trám lớn. Ba cơ này đều bám vào bờ trong xương vai (cơ nâng vai và trám bé ở phần trên gai vai; cơ trám lớn ở phần dưới gai vai) với tác dụng nâng, khép và xoay xương vai xuống dưới (trám lớn, trám bé). Tất cả đều do nhánh bên của đám rối cánh tay chi phối (trong khi cơ thang do thần kinh phụ chi phối vẫn hoạt động tốt).",
+   "key": "Ba cơ ngoại lai lớp sâu vùng bả vai và lưng (nâng vai, trám bé, trám lớn) nối cột sống với bờ trong xương vai, do nhánh bên đám rối cánh tay chi phối (khác với cơ thang do thần kinh phụ chi phối).",
+   "note": "Kiến thức từ file: Phân loại 3 cơ ngoại lai nhóm sâu vùng bả vai và lưng (cơ trám lớn, cơ trám bé, cơ nâng vai), chỗ bám bờ trong xương vai, động tác và chi phối từ nhánh bên đám rối cánh tay (Mục 1, 1.2 và Bảng trang 1, 5, 10–11). Kiến thức bổ sung ngoài file: Phân biệt lâm sàng tổn thương nhánh vận động nhóm cơ trám – nâng vai với tổn thương thần kinh phụ (cơ thang) và thần kinh ngực dài (cơ răng trước). Suy luận: Tổn thương nhánh bên đám rối cánh tay chi phối 3 cơ ngoại lai lớp sâu vùng lưng → cơ nâng vai, cơ trám bé, cơ trám lớn."
+  },
+  {
+   "q": "Một vận động viên leo núi thể thao 27 tuổi đột ngột nghe tiếng rắc ở vùng nách sau bên phải khi đang dùng một tay kéo toàn bộ thân người lên cao trên vách đá. Khám thấy sưng bầm dọc nếp nách sau và suy yếu rõ rệt động tác kéo cánh tay từ trên cao xuống dưới và ra sau (duỗi, khép và xoay trong cánh tay chống lại lực cản). Chụp cộng hưởng từ xác nhận đứt gân cơ ngoại lai rộng hình tam giác che phủ phần dưới vùng lưng tại chỗ bám tận ở xương cánh tay. Cơ này bám tận vào mốc xương nào?",
+   "options": {
+    "A": "Rãnh gian củ xương cánh tay.",
+    "B": "Củ lớn xương cánh tay.",
+    "C": "Lồi củ delta xương cánh tay.",
+    "D": "Mỏm quạ xương vai."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo bảng các cơ ở vai và nách (trang 10).",
+    "B": "Sai. Củ lớn xương cánh tay là nơi bám tận của cơ trên gai, cơ dưới gai và cơ tròn bé.",
+    "C": "Sai. Lồi củ delta xương cánh tay là nơi bám tận của cơ delta.",
+    "D": "Sai. Mỏm quạ xương vai là nơi bám tận của cơ ngực bé."
+   },
+   "general": "Cơ ngoại lai rộng hình tam giác che phủ phần dưới vùng lưng, góp phần tạo nên nếp nách sau và có tác dụng duỗi, khép, xoay trong cánh tay tại khớp vai, kéo cánh tay xuống dưới và ra sau (động tác leo trèo, bơi sải) chính là CƠ LƯNG RỘNG. Theo bảng các cơ ở vai và nách (trang 10), cơ lưng rộng bám tận vào RÃNH GIAN CỦ xương cánh tay.",
+   "key": "Cơ lưng rộng che phủ phần dưới vùng lưng, bám tận vào rãnh gian củ xương cánh tay, thực hiện động tác kéo cánh tay xuống dưới và ra sau (duỗi, khép, xoay trong cánh tay).",
+   "note": "Kiến thức từ file: Hình thể che phủ phần dưới vùng lưng, bám tận rãnh gian củ xương cánh tay và động tác duỗi, khép, xoay trong cánh tay, kéo cánh tay xuống dưới và ra sau của cơ lưng rộng (Mục 1.2 và Bảng trang 5, 10). Kiến thức bổ sung ngoài file: Chấn thương đứt gân cơ lưng rộng ở vận động viên leo núi/bơi lội khi kéo thân người lên cao. Suy luận: Cơ rộng hình tam giác ở lưng dưới + kéo cánh tay xuống dưới và ra sau → cơ lưng rộng → bám tận rãnh gian củ xương cánh tay."
+  }
+ ]
+}
