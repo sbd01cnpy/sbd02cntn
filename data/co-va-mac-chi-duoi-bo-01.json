@@ -1,0 +1,957 @@
+{
+ "title": "Cơ và mạc chi dưới - Bộ 01",
+ "description": "50 câu: 30 câu giải phẫu (1-30), 20 câu lâm sàng (31-50)",
+ "subject": "Giải phẫu học",
+ "questions": [
+  {
+   "q": "Nhận định nào sau đây là KHÔNG ĐÚNG khi mô tả về mạc đùi và lỗ tĩnh mạch hiển?",
+   "options": {
+    "A": "Sừng trên của bờ hình liềm lỗ tĩnh mạch hiển chạy vào trong ở sau các mạch đùi và bám vào đường lược xương mu.",
+    "B": "Chỗ tiếp giáp giữa mạc đùi và mạc mông ở mặt ngoài đùi dày lên tạo thành dải chậu - chày.",
+    "C": "Lỗ tĩnh mạch hiển nằm ở mặt trước đùi, cách củ mu khoảng 4 cm về phía dưới - ngoài.",
+    "D": "Lỗ tĩnh mạch hiển là nơi đi qua của tĩnh mạch hiển lớn, các nhánh nhỏ của động mạch đùi và các mạch bạch huyết."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Sai và là đáp án cần chọn. Đã tráo đổi đường đi và chỗ bám của sừng dưới sang sừng trên: sừng trên đi ở TRƯỚC các mạch đùi và bám vào củ mu.",
+    "B": "Đúng theo mục 1.1 (trang 1).",
+    "C": "Đúng theo mục 1.1 (trang 1).",
+    "D": "Đúng theo mục 1.1 (trang 1)."
+   },
+   "general": "Bờ hình liềm của lỗ tĩnh mạch hiển nằm giữa hai sừng: sừng TRÊN chạy vào trong ở TRƯỚC các mạch đùi và bám vào củ mu; còn sừng DƯỚI chạy ra ngoài ở SAU các mạch đùi rồi bám vào đường lược của ngành trên xương mu.",
+   "key": "Lỗ tĩnh mạch hiển nằm dưới - ngoài củ mu 4 cm: sừng trên đi trước mạch đùi bám củ mu; sừng dưới đi sau mạch đùi bám đường lược ngành trên xương mu.",
+   "note": "Mục 1.1. Mạc đùi và các ngăn mạc của đùi (trang 1)."
+  },
+  {
+   "q": "Phát biểu nào sau đây là CHÍNH XÁC về các vách gian cơ và ba ngăn mạc của vùng đùi?",
+   "options": {
+    "A": "Từ mặt sâu của mạc đùi có hai vách gian cơ tiến vào bám tới đường ráp xương đùi để chia đùi thành ba ngăn mạc.",
+    "B": "Ba vách gian cơ của đùi gồm vách gian cơ đùi ngoài, vách gian cơ đùi trong và vách gian cơ trước - trong (mạc dưới cơ may).",
+    "C": "Ngăn trước của đùi còn được gọi là ngăn cơ gấp, còn ngăn sau được gọi là ngăn cơ duỗi.",
+    "D": "Các cơ vùng đùi trước chỉ bao gồm các cơ nằm trong ngăn mạc trước, không tính các cơ trong ngăn mạc trong."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Có BA vách gian cơ tiến vào sâu tới đường ráp xương đùi, không phải hai.",
+    "B": "Đúng hoàn toàn theo mục 1.1 (trang 1).",
+    "C": "Sai. Ngược lại hoàn toàn: ngăn trước đùi là ngăn cơ DUỖI, ngăn sau đùi là ngăn cơ GẤP.",
+    "D": "Sai. Theo mục 1.2, vùng đùi trước gồm hai nhóm cơ: nhóm trong ngăn mạc trước và nhóm trong ngăn mạc trong."
+   },
+   "general": "Từ mặt sâu mạc đùi có ba vách gian cơ tiến vào sâu tới đường ráp xương đùi gồm vách gian cơ đùi ngoài, vách gian cơ đùi trong và vách gian cơ trước - trong (hay mạc dưới cơ may), chia đùi thành 3 ngăn: ngăn trước (duỗi), ngăn trong (khép) và ngăn sau (gấp).",
+   "key": "Đùi có 3 vách gian cơ (ngoài, trong, trước - trong / mạc dưới cơ may) chia đùi thành 3 ngăn: trước (duỗi), trong (khép), sau (gấp).",
+   "note": "Mục 1.1 và 1.2 (trang 1)."
+  },
+  {
+   "q": "Về sự chi phối thần kinh các cơ thuộc vùng đùi trước (gồm nhóm trước và nhóm trong) theo mô tả trong tài liệu, nhận định nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Toàn bộ năm cơ thuộc ngăn mạc trong đều chỉ do thần kinh bịt chi phối.",
+    "B": "Cơ thon và cơ lược là hai cơ duy nhất của nhóm trong nhận chi phối từ thần kinh đùi.",
+    "C": "Thần kinh đùi chi phối các cơ nhóm trước, cơ lược và một phần cơ khép dài; các cơ còn lại của nhóm trong do thần kinh bịt chi phối.",
+    "D": "Cơ thắt lưng - chậu thuộc thành bụng sau nên không nằm trong nhóm được liệt kê cùng các cơ ngăn mạc trước đùi."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Cơ lược và một phần cơ khép dài thuộc nhóm trong do thần kinh đùi chi phối.",
+    "B": "Sai. Cơ thon do thần kinh bịt chi phối, không phải thần kinh đùi.",
+    "C": "Đúng hoàn toàn theo nguyên văn mục 1.2 (trang 2).",
+    "D": "Sai. Theo mục 1.2 (trang 1), phần tận cùng của cơ chậu và cơ thắt lưng lớn (gọi chung là cơ thắt lưng - chậu) được mô tả trong ngăn mạc trước đùi."
+   },
+   "general": "Theo mục 1.2 (trang 2), các cơ nhóm trước, cơ lược và một phần cơ khép dài (của nhóm trong) do thần kinh đùi chi phối; các cơ còn lại của nhóm trong do thần kinh bịt chi phối.",
+   "key": "Chi phối thần kinh vùng đùi trước theo tài liệu: Thần kinh đùi chi phối toàn bộ nhóm trước + cơ lược + một phần cơ khép dài; thần kinh bịt chi phối các cơ còn lại của nhóm trong.",
+   "note": "Mục 1.2. Các cơ vùng đùi trước (trang 1–2)."
+  },
+  {
+   "q": "So sánh đặc điểm giải phẫu của cơ thắt lưng lớn, cơ chậu và cơ may, phát biểu nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Cơ thắt lưng lớn bám nguyên ủy vào thân và mỏm ngang các đốt sống từ ngực XII đến thắt lưng IV.",
+    "B": "Cơ chậu có nguyên ủy tại hố chậu, mào chậu và cánh xương cùng, rồi cùng cơ thắt lưng lớn bám tận vào mấu chuyển nhỏ xương đùi.",
+    "C": "Cơ may bám nguyên ủy vào gai chậu trước - dưới và bám tận vào phần trên mặt trong xương chày.",
+    "D": "Cơ may có tác dụng gấp đùi và cẳng chân, đồng thời giúp giạng và xoay ngoài đùi."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Đúng theo bảng các cơ vùng đùi trước (trang 2).",
+    "B": "Đúng theo bảng các cơ vùng đùi trước (trang 2).",
+    "C": "Sai và là đáp án cần chọn. Đã tráo đổi gai chậu trước - trên (cơ may) thành gai chậu trước - dưới (đầu thẳng cơ thẳng đùi).",
+    "D": "Đúng theo bảng các cơ vùng đùi trước (trang 2)."
+   },
+   "general": "Cơ may có nguyên ủy tại GAI CHẬU TRƯỚC - TRÊN (không phải gai chậu trước - dưới). Gai chậu trước - dưới là nơi bám nguyên ủy đầu thẳng của cơ thẳng đùi.",
+   "key": "Phân biệt mốc xương chậu: Gai chậu trước - trên là nguyên ủy cơ may; Gai chậu trước - dưới là nguyên ủy đầu thẳng cơ thẳng đùi. Mấu chuyển nhỏ xương đùi là chỗ bám tận chung của cơ thắt lưng lớn và cơ chậu.",
+   "note": "Bảng các cơ vùng đùi trước (trang 2)."
+  },
+  {
+   "q": "Đối chiếu nguyên ủy của bốn đầu thuộc cơ tứ đầu đùi, cặp ghép nào sau đây là CHÍNH XÁC?",
+   "options": {
+    "A": "Cơ thẳng đùi bám vào gai chậu trước - trên (đầu thẳng) và viền ổ cối (đầu quặt).",
+    "B": "Cơ rộng trong bám vào đường gian mấu và mép trong đường ráp xương đùi.",
+    "C": "Cơ rộng ngoài bám vào đường gian mấu và mép ngoài đường ráp xương đùi.",
+    "D": "Cơ rộng giữa bám vào các mặt sau và trong thân xương đùi."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Đầu thẳng cơ thẳng đùi bám vào gai chậu trước - DƯỚI (không phải trước - trên).",
+    "B": "Đúng hoàn toàn theo bảng các cơ vùng đùi trước (trang 3).",
+    "C": "Sai. Cơ rộng ngoài bám vào MẤU CHUYỂN LỚN và mép ngoài đường ráp xương đùi (đường gian mấu là nguyên ủy của cơ rộng trong).",
+    "D": "Sai. Cơ rộng giữa bám vào các mặt TRƯỚC và NGOÀI thân xương đùi (không phải sau và trong)."
+   },
+   "general": "Theo bảng các cơ vùng đùi trước: cơ rộng trong bám nguyên ủy vào đường gian mấu và mép trong đường ráp xương đùi.",
+   "key": "4 đầu cơ tứ đầu đùi: Thẳng đùi (gai chậu trước - dưới + viền ổ cối); Rộng ngoài (mấu chuyển lớn + mép ngoài đường ráp); Rộng trong (đường gian mấu + mép trong đường ráp); Rộng giữa (mặt trước và ngoài thân xương đùi).",
+   "note": "Bảng các cơ vùng đùi trước (trang 2–3)."
+  },
+  {
+   "q": "Trong ngăn mạc trước của đùi, cặp cơ hoặc đầu cơ nào sau đây tác động qua CẢ hai khớp (khớp hông và khớp gối)?",
+   "options": {
+    "A": "Cơ may và cơ thẳng đùi.",
+    "B": "Cơ thắt lưng - chậu và cơ thẳng đùi.",
+    "C": "Cơ may và cơ rộng giữa.",
+    "D": "Cơ thẳng đùi và cơ rộng trong."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 1.2 và bảng các cơ vùng đùi trước (trang 1–2).",
+    "B": "Sai. Cơ thắt lưng - chậu bám tận vào mấu chuyển nhỏ xương đùi nên chỉ qua khớp hông.",
+    "C": "Sai. Cơ rộng giữa bám vào thân xương đùi nên chỉ qua khớp gối (duỗi cẳng chân).",
+    "D": "Sai. Cơ rộng trong chỉ qua khớp gối (duỗi cẳng chân)."
+   },
+   "general": "Cơ may (từ gai chậu trước - trên đến phần trên mặt trong xương chày) vừa gấp đùi vừa gấp cẳng chân; đầu thẳng đùi của cơ tứ đầu đùi (từ xương chậu qua xương bánh chè đến lồi củ xương chày) vừa gấp đùi vừa duỗi cẳng chân. Ba đầu rộng còn lại chỉ qua khớp gối, còn cơ thắt lưng - chậu chỉ qua khớp hông.",
+   "key": "Trong ngăn trước đùi chỉ có cơ may và đầu thẳng đùi đi qua cả khớp hông và khớp gối: cả hai đều gấp đùi, nhưng cơ may gấp cẳng chân còn cơ thẳng đùi duỗi cẳng chân.",
+   "note": "Mục 1.2 và Bảng các cơ vùng đùi trước (trang 1–3)."
+  },
+  {
+   "q": "Khi so sánh năm cơ chính thuộc ngăn mạc trong của đùi (cơ lược, cơ khép dài, cơ khép ngắn, cơ khép lớn và cơ thon), nhận định nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Cơ thon là cơ duy nhất trong nhóm bám tận vào xương chày và có thêm động tác gấp cẳng chân.",
+    "B": "Cả năm cơ đều bám tận vào xương đùi nên chỉ gây cử động tại khớp hông.",
+    "C": "Cơ khép lớn có tác dụng khép và gấp đùi giống cơ lược và cơ khép ngắn.",
+    "D": "Cơ lược bám tận vào lồi củ cơ khép của xương đùi."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 1.2 và bảng các cơ vùng đùi trước (trang 1, 3).",
+    "B": "Sai. Cơ thon bám tận vào xương chày nên tác động qua cả khớp gối (gấp cẳng chân).",
+    "C": "Sai. Theo bảng trang 3, cơ khép lớn có tác dụng khép và DUỖI đùi (khác với cơ lược, khép dài, khép ngắn gây gấp hoặc hơi gấp đùi).",
+    "D": "Sai. Cơ lược bám tận vào đường lược xương đùi; lồi củ cơ khép là chỗ bám tận của cơ khép lớn."
+   },
+   "general": "Theo mục 1.2, cả 5 cơ ngăn trong đều đi chếch từ xương mu tới xương đùi, TRỪ cơ thon bám tận vào phần trên mặt trong xương chày nên ngoài khép đùi còn có tác dụng gấp cẳng chân.",
+   "key": "Nhóm khép đùi có hai điểm đặc biệt cần nhớ: (1) Cơ thon là cơ duy nhất qua 2 khớp, bám vào xương chày (khép đùi + gấp cẳng chân); (2) Cơ khép lớn có tác dụng khép và DUỖI đùi (khác với các cơ khép khác hơi gấp đùi).",
+   "note": "Mục 1.2 và Bảng các cơ vùng đùi trước (trang 1, 3)."
+  },
+  {
+   "q": "Đối chiếu chỗ bám nguyên ủy và bám tận của cơ lược, cơ khép dài và cơ khép ngắn, phát biểu nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Cơ lược bám nguyên ủy vào lược xương mu (mào lược) và bám tận vào đường lược xương đùi.",
+    "B": "Cơ khép dài bám nguyên ủy vào thân xương mu phía dưới mào mu và bám tận vào phần ba giữa đường ráp xương đùi.",
+    "C": "Cơ khép dài bám nguyên ủy vào ngành xương ngồi cùng củ ngồi và bám tận vào lồi củ cơ mông.",
+    "D": "Cơ khép ngắn bám nguyên ủy vào thân và ngành dưới xương mu, bám tận vào đường lược và phần trên đường ráp xương đùi."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Đúng theo bảng các cơ vùng đùi trước (trang 3).",
+    "B": "Đúng theo bảng các cơ vùng đùi trước (trang 3).",
+    "C": "Sai và là đáp án cần chọn. Đây là mô tả nguyên ủy và một phần bám tận của cơ khép lớn.",
+    "D": "Đúng theo bảng các cơ vùng đùi trước (trang 3)."
+   },
+   "general": "Nguyên ủy tại ngành xương ngồi, củ ngồi và bám tận vào lồi củ cơ mông (cùng đường ráp, đường trên lồi cầu trong và lồi củ cơ khép) là đặc điểm của CƠ KHÉP LỚN, không phải cơ khép dài.",
+   "key": "Thứ tự bám từ trên xuống dưới dọc mặt sau xương đùi: cơ lược (đường lược) → cơ khép ngắn (đường lược và phần trên đường ráp) → cơ khép dài (phần giữa đường ráp) → cơ khép lớn (trải dài từ lồi củ cơ mông, đường ráp, đường trên lồi cầu trong tới lồi củ cơ khép).",
+   "note": "Bảng các cơ vùng đùi trước (trang 3)."
+  },
+  {
+   "q": "Nhận định nào sau đây là CHÍNH XÁC khi mô tả về cơ khép lớn?",
+   "options": {
+    "A": "Chỗ bám tận của cơ khép lớn trải dài gồm lồi củ cơ mông, đường ráp, đường trên lồi cầu trong và lồi củ cơ khép của xương đùi.",
+    "B": "Cơ khép lớn chỉ bám nguyên ủy vào thân xương mu và ngành dưới xương mu.",
+    "C": "Lỗ gân cơ khép nằm trên gân của cơ khép dài và là nơi kết thúc của tam giác đùi.",
+    "D": "Cơ khép lớn không tham gia tạo thành bất kỳ thành nào của ống cơ khép."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo bảng các cơ vùng đùi trước (trang 3).",
+    "B": "Sai. Cơ khép lớn bám nguyên ủy vào ngành dưới xương mu, ngành xương ngồi và củ ngồi.",
+    "C": "Sai. Lỗ gân cơ khép là lỗ ở gân CƠ KHÉP LỚN và là nơi kết thúc của ỐNG CƠ KHÉP (không phải tam giác đùi).",
+    "D": "Sai. Cơ khép lớn cùng với cơ khép dài tạo nên thành SAU của ống cơ khép."
+   },
+   "general": "Theo bảng trang 3, cơ khép lớn có diện bám tận rất rộng trên xương đùi gồm lồi củ cơ mông, đường ráp, đường trên lồi cầu trong và lồi củ cơ khép xương đùi.",
+   "key": "Cơ khép lớn bám nguyên ủy từ ngành dưới xương mu đến củ ngồi, bám tận từ lồi củ cơ mông đến lồi củ cơ khép, tạo thành sau ống cơ khép và có lỗ gân cơ khép cho mạch đùi đi qua.",
+   "note": "Bảng các cơ vùng đùi trước và Mục 1.4 (trang 3, 11)."
+  },
+  {
+   "q": "Ba cơ thuộc ba ngăn mạc khác nhau của đùi cùng hội tụ bám tận vào phần trên mặt trong xương chày là:",
+   "options": {
+    "A": "Cơ may, cơ thon và cơ bán màng.",
+    "B": "Cơ thẳng đùi, cơ khép dài và cơ bán gân.",
+    "C": "Cơ may, cơ thon và cơ bán gân.",
+    "D": "Cơ may, cơ lược và cơ bán gân."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Cơ bán màng bám tận vào mặt SAU lồi cầu trong xương chày, không cùng chỗ bám mặt trong thân đầu trên xương chày như cơ bán gân.",
+    "B": "Sai. Cơ thẳng đùi bám vào lồi củ xương chày qua dây chằng bánh chè; cơ khép dài bám đường ráp xương đùi.",
+    "C": "Đúng hoàn toàn. Ba cơ này đại diện cho 3 ngăn (trước – trong – sau) và 3 thần kinh (đùi – bịt – ngồi) cùng bám mặt trong đầu trên xương chày.",
+    "D": "Sai. Cơ lược bám vào đường lược xương đùi."
+   },
+   "general": "Theo các bảng và hình nguyên ủy – bám tận (trang 2, 3, 9, 17): cơ may (ngăn trước) bám phần trên mặt trong xương chày; cơ thon (ngăn trong) bám phần trên mặt trong xương chày; cơ bán gân (ngăn sau) bám mặt trong đầu trên xương chày, ngay sau chỗ bám của cơ thon và cơ may.",
+   "key": "Bộ ba bám mặt trong đầu trên xương chày (từ trước ra sau): Cơ may → Cơ thon → Cơ bán gân. Cả ba đều có tác dụng gấp cẳng chân.",
+   "note": "Bảng các cơ vùng đùi trước, bảng các cơ vùng đùi sau và hình bám tận cẳng chân trước (trang 2–3, 9, 17)."
+  },
+  {
+   "q": "Theo bảng mô tả động tác các cơ vùng đùi trước, cặp cơ nào sau đây đều có tác dụng XOAY NGOÀI đùi?",
+   "options": {
+    "A": "Cơ may và cơ thẳng đùi.",
+    "B": "Cơ thắt lưng lớn và cơ thon.",
+    "C": "Cơ may và cơ khép dài (khi đùi ở thế gấp).",
+    "D": "Cơ lược và cơ khép lớn."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Cơ thẳng đùi chỉ được mô tả với động tác duỗi cẳng chân và gấp đùi.",
+    "B": "Sai. Cơ thắt lưng lớn gấp đùi; cơ thon khép đùi và gấp cẳng chân.",
+    "C": "Đúng hoàn toàn theo bảng các cơ vùng đùi trước (trang 2–3).",
+    "D": "Sai. Cơ lược khép và gấp đùi; cơ khép lớn khép và duỗi đùi."
+   },
+   "general": "Theo bảng các cơ vùng đùi trước (trang 2–3): cơ may có tác dụng gấp đùi và cẳng chân, giúp giạng và xoay ngoài đùi; cơ khép dài có tác dụng khép và hơi gấp đùi, xoay ngoài đùi khi đùi ở thế gấp.",
+   "key": "Trong bảng các cơ đùi trước, chú ý chi tiết dễ bỏ sót: cơ may giúp giạng và xoay ngoài đùi; cơ khép dài xoay ngoài đùi khi đùi ở thế gấp.",
+   "note": "Bảng các cơ vùng đùi trước (trang 2–3)."
+  },
+  {
+   "q": "Nhận định nào sau đây là KHÔNG ĐÚNG khi mô tả về ba cơ của vùng đùi sau (cơ bán gân, cơ bán màng và cơ nhị đầu đùi)?",
+   "options": {
+    "A": "Cả ba cơ vùng đùi sau đều nằm trong ngăn mạc sau của đùi và đều do thần kinh ngồi phân nhánh chi phối.",
+    "B": "Cả ba cơ vùng đùi sau đều có đầu nguyên ủy bám vào ụ ngồi, riêng cơ nhị đầu đùi có thêm đầu ngắn bám vào xương đùi.",
+    "C": "Do chạy qua cả khớp hông và khớp gối, tác dụng chung của ba cơ vùng đùi sau là duỗi đùi và gấp cẳng chân.",
+    "D": "Đầu ngắn cơ nhị đầu đùi bám nguyên ủy vào mép trong đường ráp và đường trên lồi cầu trong xương đùi."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Đúng theo mục 1.3 (trang 8).",
+    "B": "Đúng theo mục 1.3 và bảng trang 9.",
+    "C": "Đúng theo mục 1.3 (trang 8).",
+    "D": "Sai và là đáp án cần chọn. Cơ nhị đầu đùi nằm ở phía ngoài vùng đùi sau nên đầu ngắn bám mép NGOÀI đường ráp và đường trên lồi cầu NGOÀI."
+   },
+   "general": "Đầu ngắn cơ nhị đầu đùi bám nguyên ủy vào mép NGOÀI đường ráp và đường trên lồi cầu NGOÀI xương đùi (không phải mép trong và đường trên lồi cầu trong).",
+   "key": "Vùng đùi sau có 3 cơ đều do thần kinh ngồi chi phối và đều có đầu bám ụ ngồi; riêng đầu ngắn cơ nhị đầu đùi bám mép ngoài đường ráp và đường trên lồi cầu ngoài nên không duỗi đùi mà chỉ gấp và xoay ngoài cẳng chân.",
+   "note": "Mục 1.3 và Bảng các cơ vùng đùi sau (trang 8–9)."
+  },
+  {
+   "q": "So sánh chỗ bám tận và tác dụng xoay cẳng chân của các cơ vùng đùi sau, phát biểu nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Cơ bán gân và cơ bán màng đều bám tận vào chỏm xương mác và xoay ngoài cẳng chân.",
+    "B": "Cả đầu dài và đầu ngắn cơ nhị đầu đùi đều có tác dụng duỗi đùi và xoay trong cẳng chân.",
+    "C": "Cơ bán gân bám tận ở mặt trong đầu trên xương chày, nằm phía trước chỗ bám của cơ thon và cơ may.",
+    "D": "Cơ bán màng bám tận vào mặt sau lồi cầu trong xương chày và cùng cơ bán gân xoay xương chày vào trong trên xương đùi."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Chỏm xương mác và tác dụng xoay ngoài cẳng chân là của cơ nhị đầu đùi.",
+    "B": "Sai. Chỉ có ĐẦU DÀI cơ nhị đầu đùi duỗi đùi (đầu ngắn không qua khớp hông), và cả hai đầu đều xoay NGOÀI cẳng chân.",
+    "C": "Sai. Cơ bán gân bám ở phía SAU chỗ bám của cơ thon và cơ may (không phải phía trước).",
+    "D": "Đúng hoàn toàn theo bảng các cơ vùng đùi sau (trang 9)."
+   },
+   "general": "Theo bảng trang 9, cơ bán màng bám tận vào mặt sau lồi cầu trong xương chày và có động tác giống cơ bán gân: duỗi đùi, gấp cẳng chân và xoay xương chày vào trong trên xương đùi.",
+   "key": "Cơ đùi sau phía trong (bán gân, bán màng) bám xương chày → xoay TRONG cẳng chân. Cơ đùi sau phía ngoài (nhị đầu đùi) bám chỏm xương mác → xoay NGOÀI cẳng chân.",
+   "note": "Bảng các cơ vùng đùi sau (trang 9)."
+  },
+  {
+   "q": "Quan sát hình giải phẫu các cơ vùng đùi sau và vị trí các cơ ở thành sau vùng đùi, nhận định nào sau đây là CHÍNH XÁC?",
+   "options": {
+    "A": "Cơ bán gân nằm ở phía ngoài cơ nhị đầu đùi và che phủ hoàn toàn đầu ngắn cơ nhị đầu đùi.",
+    "B": "Thần kinh mác chung chạy thẳng ở giữa hố khoeo, còn thần kinh chày chạy dọc bờ ngoài theo gân cơ nhị đầu đùi.",
+    "C": "Thần kinh ngồi đi xuống ở vùng đùi sau rồi chia thành hai nhánh tận là thần kinh chày và thần kinh mác chung.",
+    "D": "Cơ nhị đầu đùi bám tận vào lồi cầu ngoài xương chày cùng với dải chậu - chày."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Cơ bán gân và cơ bán màng nằm ở phía TRONG, còn cơ nhị đầu đùi nằm ở phía NGOÀI.",
+    "B": "Sai. Đã đảo ngược đường đi: thần kinh chày chạy thẳng ở giữa, còn thần kinh mác chung chạy chếch ra ngoài.",
+    "C": "Đúng theo hình giải phẫu trang 8 và trang 15.",
+    "D": "Sai. Cơ nhị đầu đùi bám tận vào chỏm xương mác."
+   },
+   "general": "Trên hình vùng đùi sau (trang 8) và vùng cẳng chân sau (trang 15), thần kinh ngồi đi từ vùng mông xuống giữa vùng đùi sau rồi tách thành hai nhánh lớn là thần kinh chày (đi thẳng xuống giữa) và thần kinh mác chung (chạy ra ngoài dọc theo gân cơ nhị đầu đùi).",
+   "key": "Ở vùng đùi sau: trong có bán gân và bán màng, ngoài có nhị đầu đùi; thần kinh ngồi chia thành thần kinh chày (đi giữa) và thần kinh mác chung (đi ra ngoài).",
+   "note": "Mục 1.3, hình vùng đùi sau và hình lớp nông cẳng chân sau (trang 8–9, 15)."
+  },
+  {
+   "q": "Khi mô tả về tam giác đùi, nhận định nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Tam giác đùi được giới hạn ở trên bởi dây chằng bẹn, ở ngoài bởi cơ may và ở trong bởi bờ trong cơ khép dài.",
+    "B": "Tam giác đùi chứa phần tận cùng của thần kinh bịt, các mạch đùi và các hạch bạch huyết bẹn nông.",
+    "C": "Sàn của tam giác đùi tạo thành rãnh gồm các cơ từ ngoài vào trong là: cơ thắt lưng - chậu, cơ lược và cơ khép dài.",
+    "D": "Trần của tam giác đùi được tạo nên bởi da và mạc đùi."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Đúng theo mục 1.4 (trang 10).",
+    "B": "Sai và là đáp án cần chọn. Tam giác đùi chứa thần kinh đùi và hạch bẹn sâu; phần tận cùng thần kinh bịt nằm trong ống cơ khép.",
+    "C": "Đúng theo mục 1.4 (trang 10).",
+    "D": "Đúng theo mục 1.4 (trang 10)."
+   },
+   "general": "Theo mục 1.4 (trang 10), tam giác đùi chứa phần tận cùng của THẦN KINH ĐÙI (không phải thần kinh bịt), các mạch đùi cùng các nhánh của chúng và các hạch bạch huyết bẹn SÂU (không phải bẹn nông).",
+   "key": "Tam giác đùi: giới hạn trên (dây chằng bẹn), ngoài (cơ may), trong (bờ trong cơ khép dài); sàn từ ngoài vào trong (thắt lưng - chậu, lược, khép dài); chứa thần kinh đùi, mạch đùi, hạch bẹn sâu.",
+   "note": "Mục 1.4. Các cấu trúc cơ - mạc của đùi (trang 10)."
+  },
+  {
+   "q": "Ống cơ khép nằm ở mặt trong phần ba giữa đùi có thiết đồ cắt ngang hình tam giác với ba thành. Cấu tạo ba thành của ống cơ khép theo đúng thứ tự thành sau, thành ngoài và thành trước - trong là:",
+   "options": {
+    "A": "Cơ rộng trong; cơ khép dài và cơ khép lớn; lá mạc phủ mặt sâu cơ may.",
+    "B": "Cơ bán màng và cơ khép lớn; cơ rộng ngoài; cơ may và cơ thon.",
+    "C": "Cơ khép dài và cơ khép lớn; cơ rộng trong; lá mạc phủ mặt sâu cơ may.",
+    "D": "Cơ khép ngắn và cơ lược; cơ thẳng đùi; mạc đùi."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Đã đảo ngược thành sau và thành ngoài.",
+    "B": "Sai. Cơ bán màng, cơ rộng ngoài và cơ thon không tạo thành các thành của ống cơ khép.",
+    "C": "Đúng hoàn toàn theo đúng thứ tự thành sau – thành ngoài – thành trước - trong (trang 11).",
+    "D": "Sai. Các cơ này nằm ở vùng tam giác đùi hoặc mặt trước đùi, không tạo thành ống cơ khép."
+   },
+   "general": "Theo mục 1.4 (trang 11), ống cơ khép có ba thành: thành SAU do cơ khép dài và cơ khép lớn tạo nên; thành NGOÀI do cơ rộng trong tạo nên; thành TRƯỚC - TRONG là lá mạc phủ mặt sâu cơ may.",
+   "key": "Ba thành ống cơ khép: Sau (khép dài + khép lớn), Ngoài (rộng trong), Trước - trong (mạc dưới cơ may).",
+   "note": "Mục 1.4. Các cấu trúc cơ - mạc của đùi (trang 11)."
+  },
+  {
+   "q": "Tập hợp nào sau đây liệt kê ĐẦY ĐỦ và CHÍNH XÁC các thành phần giải phẫu chứa trong ống cơ khép theo tài liệu?",
+   "options": {
+    "A": "Đoạn xa động mạch và tĩnh mạch đùi, tĩnh mạch hiển lớn, thần kinh đùi và thần kinh ngồi.",
+    "B": "Động mạch đùi sâu, tĩnh mạch đùi, thần kinh hiển và hạch bạch huyết bẹn sâu.",
+    "C": "Đoạn xa động mạch và tĩnh mạch đùi, thần kinh hiển và nhánh vận động cho cơ may.",
+    "D": "Đoạn xa động mạch và tĩnh mạch đùi, thần kinh hiển, thần kinh tới cơ rộng trong và phần tận cùng của thần kinh bịt."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Tĩnh mạch hiển lớn chạy nông dưới da đổ vào lỗ tĩnh mạch hiển; thần kinh ngồi đi ở ngăn sau đùi.",
+    "B": "Sai. Hạch bạch huyết bẹn sâu nằm trong tam giác đùi, không nằm trong ống cơ khép.",
+    "C": "Sai. Thiếu thần kinh tới cơ rộng trong và phần tận cùng của thần kinh bịt.",
+    "D": "Đúng hoàn toàn theo mục 1.4 (trang 11)."
+   },
+   "general": "Theo mục 1.4 (trang 11), ống cơ khép đi từ đỉnh tam giác đùi tới lỗ gân cơ khép và chứa: đoạn xa của động mạch và tĩnh mạch đùi, thần kinh hiển, thần kinh tới cơ rộng trong và phần tận cùng của thần kinh bịt.",
+   "key": "Thành phần trong ống cơ khép: đoạn xa động tĩnh mạch đùi + 3 cấu trúc thần kinh (thần kinh hiển, thần kinh tới cơ rộng trong, phần tận cùng thần kinh bịt).",
+   "note": "Mục 1.4. Các cấu trúc cơ - mạc của đùi (trang 11)."
+  },
+  {
+   "q": "Nhận định nào sau đây là KHÔNG ĐÚNG về cách phân chia ngăn mạc cẳng chân và các cơ ngăn trước cẳng chân?",
+   "options": {
+    "A": "Vùng cẳng chân trước được vách gian cơ cẳng chân trước chia thành ngăn trước và ngăn ngoài.",
+    "B": "Ngăn trước cẳng chân chứa bốn cơ: cơ chày trước, cơ duỗi các ngón chân dài, cơ duỗi ngón chân cái dài và cơ mác ba.",
+    "C": "Tất cả bốn cơ trong ngăn trước cẳng chân đều có tác dụng gấp mu chân và nghiêng trong bàn chân.",
+    "D": "Các cơ ngăn trước cẳng chân đều do thần kinh mác sâu (một nhánh của thần kinh mác chung) chi phối."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Đúng theo mục 2 (trang 11).",
+    "B": "Đúng theo mục 2.1 (trang 12).",
+    "C": "Sai và là đáp án cần chọn. Cơ mác ba nghiêng bàn chân ra NGOÀI, còn cơ duỗi ngón cái dài và duỗi các ngón dài chủ yếu duỗi ngón và gấp mu chân.",
+    "D": "Đúng theo mục 2.1 (trang 12)."
+   },
+   "general": "Cả bốn cơ ngăn trước đều gấp mu chân, nhưng về động tác nghiêng bàn chân thì trái ngược nhau: cơ chày trước nghiêng TRONG bàn chân, trong khi cơ mác ba lại nghiêng bàn chân ra NGOÀI.",
+   "key": "Ngăn trước cẳng chân gồm 4 cơ do thần kinh mác sâu chi phối, đều gấp mu chân; trong đó cơ chày trước nghiêng trong còn cơ mác ba nghiêng ngoài bàn chân.",
+   "note": "Mục 2 và 2.1 (trang 11–12)."
+  },
+  {
+   "q": "So sánh nguyên ủy của bốn cơ trong ngăn trước cẳng chân, phát biểu nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Cơ duỗi ngón chân cái dài bám nguyên ủy vào lồi cầu ngoài xương chày và phần trên mặt trong xương mác.",
+    "B": "Cơ chày trước có nguyên ủy ở lồi cầu ngoài và nửa trên mặt ngoài xương chày.",
+    "C": "Cơ mác ba bám nguyên ủy vào chỏm và hai phần ba trên mặt ngoài xương mác.",
+    "D": "Cơ duỗi các ngón chân dài chỉ bám vào xương mác và màng gian cốt mà không bám vào xương chày."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Đây là nguyên ủy của cơ DUỖI CÁC NGÓN CHÂN DÀI; cơ duỗi ngón chân cái dài bám ở phần giữa mặt trong xương mác và màng gian cốt.",
+    "B": "Đúng hoàn toàn theo bảng trang 12.",
+    "C": "Sai. Chỏm và 2/3 trên mặt ngoài xương mác là nguyên ủy của cơ MÁC DÀI (thuộc ngăn ngoài); cơ mác ba bám phần dưới mặt trong xương mác và màng gian cốt.",
+    "D": "Sai. Cơ duỗi các ngón chân dài có bám vào lồi cầu ngoài xương chày cùng phần trên mặt trong xương mác và màng gian cốt."
+   },
+   "general": "Theo bảng các cơ ngăn trước cẳng chân (trang 12), cơ chày trước bám nguyên ủy tại lồi cầu ngoài và nửa trên mặt ngoài xương chày.",
+   "key": "Trên mặt trong xương mác (ngăn trước) từ trên xuống dưới: phần trên là cơ duỗi các ngón chân dài, phần giữa là cơ duỗi ngón chân cái dài, phần dưới là cơ mác ba. Cơ chày trước bám mặt ngoài xương chày.",
+   "note": "Bảng các cơ của ngăn trước cẳng chân (trang 12)."
+  },
+  {
+   "q": "Đối chiếu chỗ bám tận của các cơ ngăn trước cẳng chân, cặp ghép nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Cơ chày trước bám tận vào các mặt trong và dưới của xương chêm trong cùng nền xương đốt bàn chân I.",
+    "B": "Cơ mác ba bám tận vào mặt gan của nền xương đốt bàn chân I và xương hộp.",
+    "C": "Cơ duỗi ngón chân cái dài bám tận vào mặt mu của nền đốt xa ngón chân cái.",
+    "D": "Cơ duỗi các ngón chân dài bám tận vào các đốt giữa và xa của bốn ngón chân ngoài."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Đúng theo bảng trang 12.",
+    "B": "Sai và là đáp án cần chọn. Cơ mác ba bám tận vào mặt mu của nền xương đốt bàn chân V.",
+    "C": "Đúng theo bảng trang 12.",
+    "D": "Đúng theo bảng trang 12."
+   },
+   "general": "Theo bảng trang 12, cơ mác ba bám tận vào mặt MU của nền xương đốt bàn chân V (không phải mặt gan đốt bàn chân I và xương hộp).",
+   "key": "Ngăn trước bám tận ở hai bờ bàn chân: bờ trong có cơ chày trước (xương chêm trong + nền đốt bàn I), bờ ngoài có cơ mác ba (mặt mu nền đốt bàn V).",
+   "note": "Bảng các cơ của ngăn trước cẳng chân (trang 12)."
+  },
+  {
+   "q": "Nhận định nào sau đây là CHÍNH XÁC khi mô tả về ngăn ngoài của vùng cẳng chân trước?",
+   "options": {
+    "A": "Ngăn ngoài được giới hạn bởi mặt ngoài xương mác, vách gian cơ cẳng chân trước, vách gian cơ cẳng chân sau và mạc cẳng chân.",
+    "B": "Ngăn ngoài chứa ba cơ là cơ mác dài, cơ mác ngắn và cơ mác ba, đều do thần kinh mác nông chi phối.",
+    "C": "Hai cơ trong ngăn ngoài có tác dụng gấp mu chân và nghiêng ngoài bàn chân.",
+    "D": "Cơ mác ngắn nằm nông hơn cơ mác dài và bám nguyên ủy vào chỏm xương mác."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 2.2 (trang 15).",
+    "B": "Sai. Ngăn ngoài chỉ chứa HAI cơ (mác dài và mác ngắn); cơ mác ba thuộc ngăn trước và do thần kinh mác sâu chi phối.",
+    "C": "Sai. Cơ mác dài và mác ngắn có tác dụng gấp GAN chân (không phải gấp mu chân) và nghiêng ngoài bàn chân.",
+    "D": "Sai. Cơ mác dài nằm nông hơn và bám vào chỏm cùng 2/3 trên mặt ngoài xương mác; cơ mác ngắn nằm sâu hơn và bám 2/3 dưới mặt ngoài xương mác."
+   },
+   "general": "Theo mục 2.2 (trang 15), ngăn ngoài được giới hạn bởi mặt ngoài xương mác, các vách gian cơ cẳng chân trước và sau, và mạc cẳng chân; chứa 2 cơ là cơ mác dài và cơ mác ngắn do thần kinh mác nông chi phối.",
+   "key": "Ngăn ngoài chỉ có 2 cơ (mác dài nông hơn, mác ngắn sâu hơn), do thần kinh mác nông chi phối, tác dụng gấp gan chân + nghiêng ngoài. Đừng nhầm cơ mác ba (thuộc ngăn trước, thần kinh mác sâu).",
+   "note": "Mục 2.2. Các cơ trong ngăn ngoài (trang 15)."
+  },
+  {
+   "q": "Theo dõi đường đi từ cổ chân đến chỗ bám tận của gân cơ mác dài, trình tự các mốc giải phẫu nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Vòng trước mắt cá ngoài dưới hãm gân duỗi dưới → trên ròng rọc mác xương gót → chạy dọc bờ ngoài bàn chân bám vào lồi củ xương đốt bàn chân V.",
+    "B": "Vòng sau mắt cá trong dưới hãm gân gấp → củ xương thuyền → ba xương chêm và nền xương đốt bàn chân II, III, IV.",
+    "C": "Vòng sau mắt cá ngoài → chạy qua mặt mu xương hộp → bám vào mặt mu nền xương đốt bàn chân I và xương chêm ngoài.",
+    "D": "Vòng sau mắt cá ngoài dưới hãm cơ mác trên → dưới ròng rọc mác xương gót → rãnh gân cơ mác dài xương hộp → chạy chếch qua gan chân bám vào nền xương đốt bàn chân I và xương chêm trong."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Gân cơ mác dài vòng SAU mắt cá ngoài, đi DƯỚI ròng rọc mác và không bám vào lồi củ đốt bàn chân V (đó là cơ mác ngắn).",
+    "B": "Sai. Đây là đường đi và bám tận của cơ chày sau (ngăn sau cẳng chân).",
+    "C": "Sai. Gân cơ mác dài chạy qua mặt GAN chân (rãnh xương hộp) và bám vào xương chêm TRONG cùng nền đốt bàn I.",
+    "D": "Đúng hoàn toàn theo mô tả chi tiết mục 2.2 (trang 15)."
+   },
+   "general": "Theo mục 2.2 (trang 15), gân cơ mác dài chạy vòng sau mắt cá ngoài dưới hãm cơ mác trên, tiếp đó chạy dưới ròng rọc mác xương gót để vào rãnh gân cơ mác dài của xương hộp, rồi chạy chếch qua gan chân tới bám tận vào nền xương đốt bàn chân I và xương chêm trong.",
+   "key": "Gân cơ mác dài chạy vắt chéo qua gan chân (dưới ròng rọc mác → rãnh xương hộp → nền đốt bàn I + xương chêm trong), nhờ đó giữ vững các vòm gan chân tốt hơn nhiều so với cơ mác ngắn.",
+   "note": "Mục 2.2. Các cơ trong ngăn ngoài (trang 15)."
+  },
+  {
+   "q": "Khi đối chiếu cả ba cơ mang tên 'mác' ở vùng cẳng chân (cơ mác dài, cơ mác ngắn và cơ mác ba), phát biểu nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Cả ba cơ đều có chung động tác nghiêng ngoài bàn chân.",
+    "B": "Cơ mác ngắn và cơ mác ba đều bám tận vào vùng nền xương đốt bàn chân V.",
+    "C": "Cơ mác ngắn giữ vững các vòm gan chân kém hơn cơ mác dài vì gân của nó không chạy qua gan chân.",
+    "D": "Cả ba cơ đều chạy vòng ra sau mắt cá ngoài và đi trong một bao hoạt dịch chung dưới hãm cơ mác trên."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Đúng. Cả mác dài, mác ngắn và mác ba đều nghiêng ngoài bàn chân.",
+    "B": "Đúng. Cơ mác ngắn bám mặt mu lồi củ xương đốt bàn chân V (ở mặt ngoài nền đốt bàn V); cơ mác ba bám mặt mu nền xương đốt bàn chân V.",
+    "C": "Đúng theo mục 2.2 (trang 15).",
+    "D": "Sai và là đáp án cần chọn. Cơ mác ba không chạy sau mắt cá ngoài và không nằm trong bao hoạt dịch chung của hai cơ mác ngăn ngoài."
+   },
+   "general": "Chỉ có gân cơ mác dài và cơ mác ngắn (ngăn ngoài) chạy vòng sau mắt cá ngoài trong bao gân chung dưới hãm cơ mác trên. Cơ mác ba thuộc ngăn trước nên gân của nó đi ở mặt trước cổ chân dưới các hãm gân duỗi.",
+   "key": "Cả 3 cơ mác đều nghiêng ngoài bàn chân, nhưng mác dài & mác ngắn gấp GAN chân (sau mắt cá ngoài, thần kinh mác nông), còn mác ba gấp MU chân (trước cổ chân, thần kinh mác sâu).",
+   "note": "Mục 2.1 và 2.2 (trang 12, 15)."
+  },
+  {
+   "q": "Nhận định nào sau đây là ĐÚNG khi mô tả về cấu tạo và nguyên ủy các cơ lớp nông vùng cẳng chân sau?",
+   "options": {
+    "A": "Cơ tam đầu cẳng chân được tạo nên bởi ba cơ độc lập là cơ bụng chân, cơ dép và cơ gan chân.",
+    "B": "Hai nhóm nông và sâu của ngăn sau cẳng chân được ngăn cách nhau bởi vách gian cơ ngang cẳng chân (mạc ngang sâu cẳng chân).",
+    "C": "Cơ dép bám nguyên ủy vào lồi cầu ngoài và diện khoeo xương đùi nên có tác dụng gấp cả cẳng chân lẫn bàn chân.",
+    "D": "Cơ gan chân bám nguyên ủy vào đường cơ dép của xương chày và bám tận vào mặt sau lồi cầu trong xương chày."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Cơ tam đầu cẳng chân chỉ do cơ bụng chân (2 đầu trong và ngoài) và cơ dép tạo nên; nhóm nông gồm cơ tam đầu và cơ gan chân.",
+    "B": "Đúng hoàn toàn theo mục 2.3 (trang 17).",
+    "C": "Sai. Đó là nguyên ủy của cơ BỤNG CHÂN; cơ dép bám vào xương mác và xương chày nên không đi qua khớp gối và không gấp cẳng chân.",
+    "D": "Sai. Cơ gan chân bám nguyên ủy vào đầu dưới đường trên lồi cầu ngoài xương đùi và dây chằng khoeo chéo, hợp vào gân gót bám vào mặt sau xương gót."
+   },
+   "general": "Theo mục 2.3 (trang 17), các cơ vùng cẳng chân sau được chia thành nhóm nông và nhóm sâu bởi vách gian cơ ngang cẳng chân (mạc ngang sâu cẳng chân).",
+   "key": "Cơ tam đầu cẳng chân = cơ bụng chân (2 đầu, bám xương đùi → gấp gối + gấp gan chân) + cơ dép (bám xương chày, mác → chỉ gấp gan chân). Cơ gan chân nhỏ, đi qua 2 khớp và đổ vào gân gót.",
+   "note": "Mục 2.3 và Bảng các cơ vùng cẳng chân sau (trang 17–18)."
+  },
+  {
+   "q": "So sánh vị trí bám liên quan đến 'đường cơ dép' trên mặt sau xương chày của các cơ vùng cẳng chân sau, phát biểu nào sau đây là CHÍNH XÁC?",
+   "options": {
+    "A": "Cơ dép bám nguyên ủy vào toàn bộ mặt sau xương chày ở phía trên đường cơ dép.",
+    "B": "Cơ khoeo có nguyên ủy ở mặt sau xương chày và bám tận vào lồi cầu trong xương đùi.",
+    "C": "Cơ khoeo bám tận vào mặt sau xương chày ở phía TRÊN đường cơ dép, còn cơ gấp các ngón chân dài bám nguyên ủy ở phía DƯỚI đường cơ dép.",
+    "D": "Cơ gấp ngón chân cái dài bám nguyên ủy vào nửa trong phần ba giữa mặt sau xương chày ở phía dưới đường cơ dép."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Phía trên đường cơ dép là chỗ bám tận của cơ khoeo; cơ dép bám ngay trên đường cơ dép và 1/3 giữa bờ trong xương chày (cùng chỏm và 1/4 trên mặt sau xương mác).",
+    "B": "Sai. Ngược chiều nguyên ủy – bám tận và sai phía lồi cầu: cơ khoeo có nguyên ủy ở mặt ngoài lồi cầu NGOÀI xương đùi và sụn chêm ngoài, bám tận vào mặt sau xương chày trên đường cơ dép.",
+    "C": "Đúng hoàn toàn theo bảng các cơ vùng cẳng chân sau (trang 18–19).",
+    "D": "Sai. Đó là nguyên ủy của cơ gấp các ngón chân dài; cơ gấp ngón chân cái dài bám ở 2/3 dưới mặt sau xương MÁC và phần dưới màng gian cốt."
+   },
+   "general": "Theo bảng các cơ vùng cẳng chân sau (trang 18–19): cơ khoeo bám tận vào mặt sau xương chày ở phía TRÊN đường cơ dép; cơ dép bám vào đường cơ dép và 1/3 giữa bờ trong xương chày; cơ gấp các ngón chân dài bám nguyên ủy vào nửa trong 1/3 giữa mặt sau xương chày ở phía DƯỚI đường cơ dép.",
+   "key": "Mốc đường cơ dép ở mặt sau xương chày: trên đường là chỗ bám tận cơ khoeo; trên đường là nguyên ủy cơ dép; dưới đường (nửa trong) là nguyên ủy cơ gấp các ngón chân dài.",
+   "note": "Bảng các cơ vùng cẳng chân sau (trang 18–19)."
+  },
+  {
+   "q": "So sánh đặc điểm giải phẫu của ba cơ dài ở lớp sâu vùng cẳng chân sau, nhận định nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Trong ba cơ này, chỉ có cơ chày sau gây động tác nghiêng trong bàn chân, còn cơ gấp ngón chân cái dài và cơ gấp các ngón chân dài gây nghiêng ngoài bàn chân.",
+    "B": "Cơ gấp ngón chân cái dài có nguyên ủy ở hai phần ba dưới mặt sau xương mác và phần dưới màng gian cốt, dù nó vận động cho ngón chân nằm ở bờ trong bàn chân.",
+    "C": "Cơ gấp các ngón chân dài có nguyên ủy ở nửa trong phần ba giữa mặt sau xương chày, dù nó vận động cho bốn ngón chân nằm ở phía ngoài.",
+    "D": "Cơ chày sau bám nguyên ủy vào màng gian cốt, mặt sau xương chày và mặt trong xương mác; bám tận vào củ xương thuyền, ba xương chêm và nền các xương đốt bàn chân II, III, IV."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Sai và là đáp án cần chọn. Cơ gấp ngón chân cái dài có tác dụng nghiêng trong bàn chân, còn cơ gấp các ngón chân dài xoay bàn chân vào trong.",
+    "B": "Đúng theo bảng trang 18–19. Đây là điểm bắt chéo ngược rất đặc trưng ở cẳng chân sau.",
+    "C": "Đúng theo bảng trang 19.",
+    "D": "Đúng theo bảng trang 19."
+   },
+   "general": "Cả ba cơ lớp sâu đi vòng sau mắt cá trong (cơ chày sau, cơ gấp ngón chân cái dài và cơ gấp các ngón chân dài) đều có tác dụng gấp gan chân và nghiêng trong (hoặc xoay vào trong) bàn chân; không cơ nào nghiêng ngoài bàn chân.",
+   "key": "Quy luật bắt chéo ngược lớp sâu cẳng chân sau: cơ gấp ngón cái dài (ở bờ trong bàn chân) lại bám nguyên ủy ở xương MÁC (ngoài); cơ gấp các ngón chân dài (4 ngón ngoài) lại bám nguyên ủy ở xương CHÀY (trong). Cơ chày sau nằm sâu nhất ở giữa, bám cả hai xương và màng gian cốt.",
+   "note": "Bảng các cơ vùng cẳng chân sau (trang 18–19)."
+  },
+  {
+   "q": "Theo bảng mô tả động tác các cơ vùng đùi và cẳng chân, nhóm cơ nào sau đây đều có tác dụng gấp và xoay TRONG cẳng chân (xoay xương chày vào trong)?",
+   "options": {
+    "A": "Cơ nhị đầu đùi, cơ bụng chân và cơ khoeo.",
+    "B": "Cơ bán gân, cơ nhị đầu đùi và cơ dép.",
+    "C": "Cơ bán gân, cơ bán màng và cơ khoeo.",
+    "D": "Cơ khoeo, cơ gan chân và cơ mác dài."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Cơ nhị đầu đùi xoay NGOÀI cẳng chân; cơ bụng chân không xoay trong cẳng chân.",
+    "B": "Sai. Cơ nhị đầu đùi xoay ngoài cẳng chân; cơ dép không qua khớp gối.",
+    "C": "Đúng hoàn toàn theo tài liệu (trang 9, 18).",
+    "D": "Sai. Cơ gan chân và cơ mác dài không xoay trong cẳng chân."
+   },
+   "general": "Theo bảng các cơ đùi sau (trang 9) và cẳng chân sau (trang 18): cơ bán gân và cơ bán màng gấp cẳng chân và xoay xương chày vào trong trên xương đùi; cơ khoeo gấp và xoay trong cẳng chân.",
+   "key": "Xoay trong cẳng chân: cơ bán gân, cơ bán màng, cơ khoeo. Xoay ngoài cẳng chân: cơ nhị đầu đùi.",
+   "note": "Bảng các cơ vùng đùi sau và Bảng các cơ vùng cẳng chân sau (trang 9, 18)."
+  },
+  {
+   "q": "Nhận định nào sau đây là ĐÚNG về mạc sâu của cẳng chân và các vách gian cơ cẳng chân?",
+   "options": {
+    "A": "Mạc cẳng chân bám vào toàn bộ mặt trong của xương mác, còn hai vách gian cơ chạy tới bám vào xương chày.",
+    "B": "Mạc cẳng chân bám vào bờ trước và bờ trong của xương chày, còn hai vách gian cơ trước và sau từ mặt sâu mạc cẳng chân chạy tới bám vào xương mác.",
+    "C": "Mạc ngang sâu cẳng chân chia ngăn mạc trước cẳng chân thành hai lớp nông và sâu.",
+    "D": "Mạc cẳng chân tách biệt hoàn toàn với mạc đùi ở ngang mức khớp gối."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Đã đảo ngược chỗ bám của mạc cẳng chân (xương chày) và hai vách gian cơ (xương mác).",
+    "B": "Đúng hoàn toàn theo mục 2.4 (trang 23).",
+    "C": "Sai. Mạc ngang sâu chia ngăn mạc SAU (không phải ngăn trước) thành phần nông và phần sâu.",
+    "D": "Sai. Mạc cẳng chân liên tiếp ở trên với mạc đùi."
+   },
+   "general": "Theo mục 2.4 (trang 23), mạc sâu cẳng chân liên tiếp ở trên với mạc đùi, bám vào các bờ trước và trong của xương chày; hai vách gian cơ trước và sau từ mặt sâu mạc cẳng chân chạy tới bám vào xương mác.",
+   "key": "Mạc cẳng chân bám trực tiếp vào bờ trước và bờ trong xương chày (để lộ mặt trong xương chày sát dưới da), phóng ra vách gian cơ trước và sau bám vào xương mác.",
+   "note": "Mục 2.4. Mạc và các ngăn mạc của cẳng chân (trang 23)."
+  },
+  {
+   "q": "So sánh đặc điểm giải phẫu của hãm gân cơ duỗi trên và hãm gân cơ duỗi dưới ở vùng cổ chân, phát biểu nào sau đây là CHÍNH XÁC?",
+   "options": {
+    "A": "Hãm gân cơ duỗi trên bám vào các bờ trước đầu xa xương chày và xương mác, và tách ra để bao bọc gân cơ chày trước ở gần đầu trong của nó.",
+    "B": "Hãm gân cơ duỗi trên có hình chữ Y với cuống bám vào mặt trên phần trước xương gót.",
+    "C": "Trụ trên của hãm gân cơ duỗi dưới bám vào mắt cá ngoài, còn trụ dưới liên tiếp với gân gót.",
+    "D": "Dưới hãm gân cơ duỗi dưới, tất cả các gân duỗi đi chung trong một bao hoạt dịch duy nhất mà không có vách ngăn."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 2.5 (trang 24).",
+    "B": "Sai. Đặc điểm hình chữ Y với cuống bám mặt trên phần trước xương gót là của hãm gân cơ duỗi DƯỚI.",
+    "C": "Sai. Trụ trên của hãm gân cơ duỗi dưới bám vào mắt cá TRONG, còn trụ dưới liên tiếp với cân gan chân ở bờ trong bàn chân.",
+    "D": "Sai. Các vách sợi từ mặt sâu hãm gân duỗi dưới ngăn cách các gân duỗi, mỗi gân nằm trong một ngăn riêng và được lót bằng bao hoạt dịch."
+   },
+   "general": "Theo mục 2.5 (trang 24), hãm gân cơ duỗi trên là dải mạc dày bám vào các bờ trước đầu xa xương chày và mác, và tách ra để bao bọc gân cơ chày trước ở gần đầu trong của nó.",
+   "key": "Hãm gân duỗi trên: nối bờ trước đầu xa chày – mác, tách bọc gân cơ chày trước. Hãm gân duỗi dưới: hình chữ Y (cuống ở xương gót, trụ trên ở mắt cá trong, trụ dưới nối cân gan chân), chia ngăn riêng cho từng gân.",
+   "note": "Mục 2.5. Các hãm gân của cổ chân (trang 24)."
+  },
+  {
+   "q": "Đối chiếu đặc điểm của hãm gân gấp và hai hãm gân cơ mác ở vùng cổ chân, nhận định nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Hãm gân gấp đi từ mắt cá trong chạy xuống dưới và ra sau bám vào mặt trong xương gót.",
+    "B": "Dưới hãm gân gấp, mỗi gân của các cơ lớp sâu vùng cẳng chân sau nằm trong một ngăn riêng và được bọc bằng bao hoạt dịch.",
+    "C": "Hãm gân cơ mác dưới là dải mạc dày bám vào củ mác và vào xương gót ở trên và ở dưới các gân cơ mác.",
+    "D": "Dưới hãm gân cơ mác trên, hai gân cơ mác dài và cơ mác ngắn được bọc trong hai bao hoạt dịch hoàn toàn tách biệt nhau."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Đúng theo mục 2.5 (trang 24).",
+    "B": "Đúng theo mục 2.5 (trang 24).",
+    "C": "Đúng theo mục 2.5 (trang 24).",
+    "D": "Sai và là đáp án cần chọn. Dưới hãm gân cơ mác trên, hai gân cơ mác dài và ngắn đi chung trong một bao hoạt dịch chung."
+   },
+   "general": "Theo mục 2.5 (trang 24), dưới hãm gân cơ mác trên (đi từ mắt cá ngoài xuống dưới và ra sau tới mặt ngoài xương gót), hai gân cơ mác dài và ngắn được bọc bằng MỘT BAO HOẠT DỊCH CHUNG (khác với hãm gân gấp và hãm gân duỗi dưới chia ngăn riêng cho từng gân).",
+   "key": "Phân biệt bao hoạt dịch dưới các hãm gân cổ chân: hãm gân duỗi dưới và hãm gân gấp → mỗi gân một ngăn/bao hoạt dịch riêng; hãm gân cơ mác trên → gân mác dài và mác ngắn dùng MỘT bao hoạt dịch chung.",
+   "note": "Mục 2.5. Các hãm gân của cổ chân (trang 24)."
+  },
+  {
+   "q": "Một bệnh nhân nam 54 tuổi bị khối máu tụ lớn sau phúc mạc và vùng bẹn phải sau thủ thuật can thiệp mạch qua đường bẹn. Thăm khám thấy bệnh nhân hoàn toàn không thể duỗi cẳng chân phải chống lại trọng lực khi ngồi thõng chân, đồng thời yếu rõ động tác gấp đùi và mất phản xạ gân bánh chè bên phải; tuy nhiên động tác khép đùi vẫn còn giữ được phần lớn sức cơ. Dây thần kinh nào sau đây bị chèn ép?",
+   "options": {
+    "A": "Thần kinh đùi.",
+    "B": "Thần kinh bịt.",
+    "C": "Thần kinh ngồi.",
+    "D": "Thần kinh mác chung."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng. Tổn thương thần kinh đùi giải thích trọn vẹn mất duỗi cẳng chân (cơ tứ đầu đùi), yếu gấp đùi và bảo tồn phần lớn động tác khép đùi.",
+    "B": "Sai. Thần kinh bịt chi phối nhóm cơ khép đùi (trừ cơ lược và một phần cơ khép dài); tổn thương thần kinh bịt gây yếu khép đùi chứ không gây mất duỗi cẳng chân hay mất phản xạ gân bánh chè.",
+    "C": "Sai. Thần kinh ngồi chi phối vùng đùi sau và cẳng chân; tổn thương gây yếu gấp gối, duỗi đùi và liệt cẳng chân chứ không mất duỗi cẳng chân.",
+    "D": "Sai. Thần kinh mác chung chỉ chi phối ngăn trước và ngăn ngoài cẳng chân, không ảnh hưởng đến khớp gối hay cơ tứ đầu đùi."
+   },
+   "general": "Thần kinh đùi đi qua tam giác đùi và chi phối toàn bộ các cơ ngăn mạc trước đùi (cơ tứ đầu đùi, cơ may, cơ thắt lưng - chậu) cùng cơ lược và một phần cơ khép dài. Khi thần kinh đùi bị chèn ép, cơ tứ đầu đùi bị liệt hoàn toàn gây mất duỗi cẳng chân và mất phản xạ gân bánh chè, đồng thời yếu gấp đùi. Động tác khép đùi vẫn còn phần lớn nhờ các cơ khép còn lại do thần kinh bịt chi phối.",
+   "key": "Liệt thần kinh đùi: mất duỗi gối (cơ tứ đầu đùi), mất phản xạ gân bánh chè, yếu gấp đùi, nhưng vẫn khép đùi được nhờ thần kinh bịt.",
+   "note": "Kiến thức từ file: Vị trí thần kinh đùi trong tam giác đùi, vùng chi phối ngăn trước đùi (cơ tứ đầu đùi duỗi cẳng chân, cơ may, cơ thắt lưng - chậu) và phân biệt với thần kinh bịt (Mục 1.2, 1.4, trang 1–2, 10). Kiến thức bổ sung ngoài file: Biến chứng tụ máu bẹn/sau phúc mạc chèn ép thần kinh đùi và dấu hiệu mất phản xạ gân bánh chè. Suy luận: Chèn ép vùng bẹn + mất duỗi gối + yếu gấp đùi + còn khép đùi → tổn thương thần kinh đùi."
+  },
+  {
+   "q": "Một phụ nữ 47 tuổi sau phẫu thuật cắt tử cung và nạo vét hạch chậu bên trái gặp khó khăn rõ rệt khi bắt chéo chân trái qua chân phải và yếu nặng động tác khép đùi trái. Tuy nhiên, bệnh nhân vẫn duỗi cẳng chân trái mạnh bình thường và vẫn còn một phần nhỏ lực khép đùi. Phần lực khép đùi còn sót lại này chủ yếu nhờ các cơ nào vẫn còn nguyên vẹn chi phối thần kinh?",
+   "options": {
+    "A": "Cơ thon và cơ khép ngắn.",
+    "B": "Cơ khép ngắn và cơ khép lớn.",
+    "C": "Cơ lược và một phần cơ khép dài.",
+    "D": "Cơ may và cơ thẳng đùi."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Cả cơ thon và cơ khép ngắn đều do thần kinh bịt chi phối nên bị liệt.",
+    "B": "Sai. Cơ khép ngắn do thần kinh bịt chi phối; cơ khép lớn (theo mục 1.2) nằm trong phần còn lại do thần kinh bịt chi phối.",
+    "C": "Đúng theo quy luật chi phối thần kinh vùng đùi trước trong tài liệu (trang 2): cơ lược và một phần cơ khép dài do thần kinh đùi chi phối.",
+    "D": "Sai. Cơ may có tác dụng giạng đùi chứ không khép đùi; cơ thẳng đùi gấp đùi và duỗi cẳng chân."
+   },
+   "general": "Biểu hiện yếu nặng khép đùi sau phẫu thuật vùng chậu trong khi duỗi cẳng chân bình thường gợi ý tổn thương thần kinh bịt. Theo tài liệu, trong ngăn mạc trong đùi, thần kinh bịt chi phối phần lớn các cơ khép, nhưng cơ lược và một phần cơ khép dài do thần kinh đùi chi phối nên vẫn bảo tồn được một phần lực khép đùi.",
+   "key": "Tổn thương thần kinh bịt làm yếu nặng khép đùi (khó bắt chéo chân), nhưng không mất hoàn toàn nhờ cơ lược và một phần cơ khép dài nhận chi phối từ thần kinh đùi.",
+   "note": "Kiến thức từ file: Quy luật chi phối thần kinh ngăn trong đùi (cơ lược và một phần cơ khép dài do thần kinh đùi, các cơ còn lại do thần kinh bịt) và động tác các cơ khép (Mục 1.2, trang 2–3). Kiến thức bổ sung ngoài file: Nguy cơ tổn thương thần kinh bịt trong phẫu thuật nạo hạch chậu và biểu hiện khó bắt chéo chân. Suy luận: Tổn thương thần kinh bịt → liệt các cơ khép do thần kinh bịt, còn cơ lược và một phần cơ khép dài (thần kinh đùi)."
+  },
+  {
+   "q": "Một bệnh nhân nam 38 tuổi nhập viện vì sốt cao, đau vùng hố chậu và vùng bẹn phải, luôn nằm ở tư thế gấp đùi phải vào bụng để đỡ đau; mỗi khi bác sĩ nhẹ nhàng duỗi thẳng khớp hông phải ra sau thì cơn đau tăng dữ dội. Chụp cắt lớp vi tính cho thấy ổ mủ xuất phát từ đốt sống thắt lưng lan dọc theo bao cơ xuống vùng tam giác đùi đến tận chỗ bám của cơ ở mấu chuyển nhỏ xương đùi. Cơ bị viêm mủ này là:",
+   "options": {
+    "A": "Cơ lược.",
+    "B": "Cơ may.",
+    "C": "Cơ thẳng đùi.",
+    "D": "Cơ thắt lưng - chậu."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Cơ lược bám từ lược xương mu đến đường lược xương đùi, không bám vào cột sống thắt lưng hay mấu chuyển nhỏ.",
+    "B": "Sai. Cơ may bám từ gai chậu trước - trên xuống mặt trong xương chày.",
+    "C": "Sai. Cơ thẳng đùi bám từ gai chậu trước - dưới và viền ổ cối xuống xương bánh chè.",
+    "D": "Đúng. Khớp hoàn toàn đường đi từ cột sống thắt lưng qua hố chậu, sàn tam giác đùi đến mấu chuyển nhỏ xương đùi và chức năng gấp đùi."
+   },
+   "general": "Cơ thắt lưng lớn có nguyên ủy từ thân và mỏm ngang các đốt sống ngực XII đến thắt lưng IV, đi cùng cơ chậu (từ hố chậu, mào chậu, cánh xương cùng) tạo thành cơ thắt lưng - chậu chạy xuống qua sàn tam giác đùi để bám tận vào mấu chuyển nhỏ xương đùi với tác dụng gấp đùi. Khi có ổ áp-xe trong bao cơ này, bệnh nhân giữ tư thế gấp đùi để làm chùng cơ và rất đau khi duỗi hông thụ động làm căng cơ.",
+   "key": "Cơ thắt lưng lớn (N XII – TL IV) hợp cơ chậu → bám tận mấu chuyển nhỏ xương đùi → tạo phần ngoài sàn tam giác đùi → gấp đùi. Áp-xe cơ này gây tư thế gấp đùi giảm đau và đau tăng khi duỗi hông.",
+   "note": "Kiến thức từ file: Nguyên ủy cột sống N XII – TL IV của cơ thắt lưng lớn, nguyên ủy hố chậu của cơ chậu, bám tận mấu chuyển nhỏ xương đùi, động tác gấp đùi và vị trí ở sàn tam giác đùi (Mục 1.2, 1.4, trang 1–2, 10). Kiến thức bổ sung ngoài file: Bệnh cảnh lâm sàng áp-xe cơ thắt lưng - chậu (dấu hiệu căng cơ thắt lưng - chậu khi duỗi hông thụ động). Suy luận: Ổ mủ từ đốt sống thắt lưng lan xuống mấu chuyển nhỏ + đau khi duỗi đùi → cơ thắt lưng - chậu."
+  },
+  {
+   "q": "Một vận động viên chạy bộ 33 tuổi than phiền đau âm ỉ và ấn đau khu trú ở mặt trong đầu trên xương chày (phía dưới khe khớp gối khoảng 5 cm), đau tăng khi leo cầu thang hoặc gấp gối chống lực cản. Bác sĩ chẩn đoán viêm vùng gân bám chung của ba cơ hội tụ từ ba ngăn mạc khác nhau của đùi tại mặt trong đầu trên xương chày. Bộ ba cơ tạo nên điểm bám này gồm:",
+   "options": {
+    "A": "Cơ may, cơ lược và cơ bán màng.",
+    "B": "Cơ thẳng đùi, cơ thon và cơ bán màng.",
+    "C": "Cơ may, cơ thon và cơ bán gân.",
+    "D": "Cơ rộng trong, cơ khép lớn và cơ bán gân."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Cơ lược bám đường lược xương đùi; cơ bán màng bám mặt sau lồi cầu trong xương chày.",
+    "B": "Sai. Cơ thẳng đùi bám vào lồi củ xương chày qua dây chằng bánh chè; cơ bán màng bám mặt sau lồi cầu trong xương chày.",
+    "C": "Đúng. Đây chính là ba cơ bám hội tụ vào mặt trong đầu trên xương chày theo đúng tài liệu.",
+    "D": "Sai. Cơ rộng trong bám xương bánh chè; cơ khép lớn bám lồi củ cơ khép xương đùi."
+   },
+   "general": "Tại phần trên mặt trong xương chày có chỗ bám hội tụ của ba cơ đến từ ba ngăn mạc của đùi (cơ may từ ngăn trước, cơ thon từ ngăn trong và cơ bán gân từ ngăn sau nằm ngay phía sau cơ thon và cơ may). Cả ba cơ này đều có chung tác dụng gấp cẳng chân nên khi vùng gân bám này bị viêm, bệnh nhân đau mặt trong đầu trên xương chày và tăng đau khi gấp gối hoặc leo cầu thang.",
+   "key": "Ba cơ cùng bám mặt trong đầu trên xương chày (cơ may – cơ thon – cơ bán gân) đại diện cho 3 ngăn đùi và đều tham gia gấp cẳng chân.",
+   "note": "Kiến thức từ file: Bám tận tại phần trên mặt trong xương chày của cơ may, cơ thon và cơ bán gân (sau chỗ bám cơ thon và cơ may) cùng động tác gấp cẳng chân (Mục 1.2, 1.3, trang 2–3, 9, 17). Kiến thức bổ sung ngoài file: Bệnh cảnh lâm sàng viêm gân/bao hoạt dịch vùng bám chung mặt trong đầu trên xương chày ở người chạy bộ. Suy luận: Đau điểm bám chung 3 cơ từ 3 ngăn đùi ở mặt trong đầu trên xương chày → cơ may, cơ thon, cơ bán gân."
+  },
+  {
+   "q": "Một cầu thủ bóng đá 16 tuổi đột ngột nghe tiếng 'tách' và đau nhói vùng bẹn - trước khớp hông phải ngay lúc vung chân thực hiện cú sút bóng rất mạnh. Phim X-quang khung chậu cho thấy mảnh xương bong giật rời khỏi gai chậu trước - dưới bên phải. Cơ nào sau đây đã co kéo mạnh gây ra tổn thương bong điểm bám này?",
+   "options": {
+    "A": "Cơ thẳng đùi.",
+    "B": "Cơ may.",
+    "C": "Cơ chậu.",
+    "D": "Cơ lược."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng. Cơ thẳng đùi bám nguyên ủy vào gai chậu trước - dưới và trực tiếp thực hiện động tác sút bóng (gấp đùi + duỗi cẳng chân).",
+    "B": "Sai. Cơ may bám vào gai chậu trước - TRÊN (nếu bong điểm bám cơ may sẽ bong gai chậu trước - trên).",
+    "C": "Sai. Cơ chậu bám rộng ở hố chậu, mào chậu và cánh xương cùng, không bám vào gai chậu trước - dưới.",
+    "D": "Sai. Cơ lược bám vào lược xương mu."
+   },
+   "general": "Đầu thẳng của cơ thẳng đùi (thuộc cơ tứ đầu đùi) bám nguyên ủy trực tiếp vào gai chậu trước - dưới, đồng thời có chức năng kép là gấp đùi và duỗi cẳng chân. Khi thực hiện cú sút bóng mạnh (phối hợp gấp hông và duỗi gối bùng nổ), lực kéo đột ngột của cơ thẳng đùi có thể làm bong mấu xương gai chậu trước - dưới ở thanh thiếu niên khi sụn tăng trưởng chưa đóng kín.",
+   "key": "Gai chậu trước - trên: cơ may. Gai chậu trước - dưới: đầu thẳng cơ thẳng đùi (động tác sút bóng: gấp đùi + duỗi gối).",
+   "note": "Kiến thức từ file: Nguyên ủy gai chậu trước - dưới của đầu thẳng cơ thẳng đùi và động tác gấp đùi, duỗi cẳng chân (Bảng các cơ vùng đùi trước, trang 2). Kiến thức bổ sung ngoài file: Cơ chế gãy bong điểm bám sụn tăng trưởng gai chậu trước - dưới ở cầu thủ trẻ khi sút bóng mạnh. Suy luận: Bong gai chậu trước - dưới + động tác sút bóng → cơ thẳng đùi."
+  },
+  {
+   "q": "Một bác sĩ ngoại khoa chuẩn bị phẫu thuật thắt và lấy tĩnh mạch hiển lớn đoạn đổ vào tĩnh mạch đùi ở bệnh nhân suy giãn tĩnh mạch chi dưới nặng. Để tìm đúng vị trí tĩnh mạch hiển lớn xuyên qua mạc đùi đổ vào sâu, bác sĩ cần xác định lỗ tĩnh mạch hiển nằm ở mốc giải phẫu nào sau đây?",
+   "options": {
+    "A": "Cách gai chậu trước - trên khoảng 4 cm về phía dưới - trong.",
+    "B": "Ngay tại đỉnh của tam giác đùi ở phần ba giữa mặt trong đùi.",
+    "C": "Cách củ mu khoảng 4 cm về phía dưới - ngoài.",
+    "D": "Ngay phía sau lồi cầu trong xương đùi tại lỗ gân cơ khép."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Gai chậu trước - trên nằm ở đầu ngoài dây chằng bẹn, xa vị trí đổ của tĩnh mạch hiển lớn.",
+    "B": "Sai. Đỉnh tam giác đùi là nơi bắt đầu ống cơ khép, nằm thấp hơn nhiều so với lỗ tĩnh mạch hiển.",
+    "C": "Đúng hoàn toàn theo mốc giải phẫu lỗ tĩnh mạch hiển trong mục 1.1 (trang 1).",
+    "D": "Sai. Lỗ gân cơ khép nằm ở 1/3 dưới đùi trên gân cơ khép lớn, nơi mạch đùi đi ra hố khoeo."
+   },
+   "general": "Lỗ tĩnh mạch hiển nằm ở mặt trước đùi trên mạc đùi, cách củ mu khoảng 4 cm về phía dưới - ngoài. Đây là nơi tĩnh mạch hiển lớn đi xuyên qua mạc đùi để đổ vào tĩnh mạch đùi, cùng với các nhánh nhỏ của động mạch đùi và các mạch bạch huyết.",
+   "key": "Mốc định vị lỗ tĩnh mạch hiển trên lâm sàng: cách củ mu 4 cm về phía dưới - ngoài.",
+   "note": "Kiến thức từ file: Vị trí lỗ tĩnh mạch hiển (khoảng 4 cm về phía dưới - ngoài củ mu) và thành phần đi qua (Mục 1.1, trang 1). Kiến thức bổ sung ngoài file: Ứng dụng phẫu thuật bộc lộ quai tĩnh mạch hiển lớn trong điều trị suy giãn tĩnh mạch chi dưới. Suy luận: Cần tìm nơi tĩnh mạch hiển lớn xuyên mạc đùi → mốc lỗ tĩnh mạch hiển 4 cm dưới - ngoài củ mu."
+  },
+  {
+   "q": "Một bác sĩ tim mạch can thiệp tiến hành chọc kim vào tĩnh mạch đùi phải ngay phía dưới dây chằng bẹn trong tam giác đùi để đặt ống thông tĩnh mạch trung tâm. Bác sĩ bắt rõ mạch đập của động mạch đùi ở giữa vùng bẹn làm mốc. Dựa vào thứ tự sắp xếp giải phẫu của bó mạch - thần kinh trong tam giác đùi, bác sĩ cần chọc kim ở vị trí nào so với vị trí bắt được mạch đập của động mạch đùi và cơ nào tạo nên sàn ngay phía sau vùng mạch này?",
+   "options": {
+    "A": "Ở phía NGOÀI động mạch đùi; phía sau vùng mạch có cơ rộng trong tạo sàn tam giác đùi.",
+    "B": "Ở phía TRONG động mạch đùi; phía sau vùng mạch có cơ lược và cơ thắt lưng - chậu tạo sàn tam giác đùi.",
+    "C": "Ở phía NGOÀI động mạch đùi; phía sau vùng mạch có cơ khép lớn tạo sàn tam giác đùi.",
+    "D": "Ở phía TRONG động mạch đùi; phía sau vùng mạch có cơ may tạo sàn tam giác đùi."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Phía ngoài động mạch đùi là thần kinh đùi; cơ rộng trong tạo thành ngoài của ống cơ khép chứ không tạo sàn tam giác đùi.",
+    "B": "Đúng. Phản ánh chính xác thứ tự từ ngoài vào trong (thần kinh – động mạch – tĩnh mạch) và cấu tạo sàn tam giác đùi.",
+    "C": "Sai. Chọc phía ngoài sẽ đâm trúng thần kinh đùi; cơ khép lớn tạo thành sau ống cơ khép.",
+    "D": "Sai. Cơ may tạo bờ NGOÀI của tam giác đùi, không tạo sàn tam giác đùi."
+   },
+   "general": "Trong tam giác đùi (như minh họa ký hiệu N–A–V trên hình tam giác đùi trang 7), các thành phần sắp xếp từ ngoài vào trong là: Thần kinh đùi (ngoài) – Động mạch đùi (giữa) – Tĩnh mạch đùi (trong). Sàn tam giác đùi từ ngoài vào trong do cơ thắt lưng - chậu, cơ lược và cơ khép dài tạo nên. Do đó để chọc tĩnh mạch đùi an toàn (tránh thần kinh đùi ở ngoài), bác sĩ phải chọc ở phía TRONG động mạch đùi.",
+   "key": "Trong tam giác đùi từ ngoài vào trong: Thần kinh đùi → Động mạch đùi → Tĩnh mạch đùi. Sàn từ ngoài vào trong: cơ thắt lưng - chậu, cơ lược, cơ khép dài.",
+   "note": "Kiến thức từ file: Giới hạn, sàn tam giác đùi (cơ thắt lưng - chậu, cơ lược, cơ khép dài) và hình tam giác đùi ghi rõ ký hiệu N-A-V từ ngoài vào trong (Mục 1.4, trang 7, 10). Kiến thức bổ sung ngoài file: Nguyên tắc lâm sàng chọc tĩnh mạch đùi ở phía trong động mạch đùi để tránh tổn thương thần kinh đùi. Suy luận: Tìm tĩnh mạch đùi trong tam giác đùi → phía trong động mạch đùi, nằm trên sàn là cơ lược và cơ thắt lưng - chậu."
+  },
+  {
+   "q": "Một vận động viên bóng đá 25 tuổi bị chấn thương đụng dập mạnh vào mặt trong phần ba giữa đùi phải, sau đó xuất hiện đau nhói và tê bì dọc mặt trong khớp gối lan xuống mặt trong cẳng chân đến tận bờ trong bàn chân, nhưng sức cơ duỗi gối và khép đùi vẫn hoàn toàn bình thường. Khi phẫu thuật thám sát mặt sâu cơ may tại khoang tam giác nằm giữa cơ rộng trong và các cơ khép dài – khép lớn, cấu trúc thần kinh cảm giác nào bị chèn ép trong ống này?",
+   "options": {
+    "A": "Thần kinh ngồi.",
+    "B": "Thần kinh mác nông.",
+    "C": "Thần kinh chày.",
+    "D": "Thần kinh hiển."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Thần kinh ngồi đi ở ngăn sau đùi, không đi trong ống cơ khép.",
+    "B": "Sai. Thần kinh mác nông nằm ở ngăn ngoài cẳng chân, không đi trong ống cơ khép.",
+    "C": "Sai. Thần kinh chày đi ở hố khoeo và cẳng chân sau.",
+    "D": "Đúng. Thần kinh hiển đi trong ống cơ khép và chỉ chi phối cảm giác, không gây yếu cơ."
+   },
+   "general": "Khoang hình tam giác ở mặt trong 1/3 giữa đùi nằm dưới mạc phủ mặt sâu cơ may, giữa cơ rộng trong (thành ngoài) và cơ khép dài – khép lớn (thành sau) chính là ống cơ khép. Ống cơ khép chứa động tĩnh mạch đùi, thần kinh hiển, thần kinh tới cơ rộng trong và phần tận cùng thần kinh bịt. Trong đó, thần kinh hiển là nhánh cảm giác thuần túy chi phối da mặt trong gối và mặt trong cẳng chân; chèn ép thần kinh này gây tê đau mặt trong gối – cẳng chân mà không làm yếu cơ.",
+   "key": "Ống cơ khép (mặt trong 1/3 giữa đùi) chứa mạch đùi và thần kinh hiển; chèn ép thần kinh hiển tại ống cơ khép gây đau tê mặt trong gối và cẳng chân nhưng không yếu cơ.",
+   "note": "Kiến thức từ file: Vị trí, ba thành và các thành phần chứa trong ống cơ khép gồm đoạn xa mạch đùi, thần kinh hiển, thần kinh tới cơ rộng trong và phần tận cùng thần kinh bịt (Mục 1.4, trang 11). Kiến thức bổ sung ngoài file: Chức năng cảm giác thuần túy mặt trong gối – cẳng chân của thần kinh hiển và hội chứng chèn ép ống cơ khép. Suy luận: Chèn ép trong ống cơ khép + rối loạn cảm giác đơn thuần không yếu cơ → thần kinh hiển."
+  },
+  {
+   "q": "Một thanh niên 22 tuổi bị tai nạn xe máy gây gãy chéo một phần ba dưới thân xương đùi trái có mảnh xương di lệch ra sau - trong, ngay tại vị trí mạch máu chính của đùi đi xuyên qua lỗ gân của một cơ khép để chuyển xuống vùng khoeo. Sau tai nạn, bàn chân trái lạnh, nhợt và mất mạch mu chân. Mạch máu lớn bị tổn thương đi qua lỗ gân của cơ nào sau đây?",
+   "options": {
+    "A": "Cơ khép lớn.",
+    "B": "Cơ khép dài.",
+    "C": "Cơ khép ngắn.",
+    "D": "Cơ thon."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng. Theo mục 1.4 (trang 11), lỗ gân cơ khép là lỗ ở gân cơ khép lớn, nơi kết thúc ống cơ khép.",
+    "B": "Sai. Cơ khép dài tạo phần trên thành sau ống cơ khép nhưng không tạo lỗ gân cơ khép ở 1/3 dưới đùi.",
+    "C": "Sai. Cơ khép ngắn nằm ở phần trên đùi.",
+    "D": "Sai. Cơ thon chạy dọc bờ trong đùi xuống bám vào xương chày, không có lỗ cho mạch đùi chui qua."
+   },
+   "general": "Đoạn xa động mạch và tĩnh mạch đùi đi dọc theo ống cơ khép rồi đi qua lỗ gân cơ khép (là lỗ nằm ở gân cơ khép lớn) ngay sát phần dưới xương đùi để đi ra sau vào hố khoeo. Do động mạch đùi bị cố định tương đối tại lỗ gân cơ khép lớn, gãy 1/3 dưới xương đùi di lệch rất dễ làm rách hoặc chèn ép động mạch này gây thiếu máu cấp chi dưới.",
+   "key": "Lỗ gân cơ khép nằm trên gân cơ khép lớn (1/3 dưới đùi), là điểm cố định khiến động mạch đùi dễ tổn thương khi gãy 1/3 dưới xương đùi.",
+   "note": "Kiến thức từ file: Ống cơ khép đi từ đỉnh tam giác đùi tới lỗ gân cơ khép (lỗ ở gân cơ khép lớn), chứa đoạn xa động mạch và tĩnh mạch đùi (Mục 1.4, trang 11). Kiến thức bổ sung ngoài file: Cơ chế gãy 1/3 dưới xương đùi làm tổn thương động mạch đùi tại lỗ gân cơ khép gây thiếu máu cấp chi dưới. Suy luận: Gãy 1/3 dưới đùi + mất mạch chi dưới tại vị trí mạch xuyên lỗ gân → lỗ gân cơ khép lớn."
+  },
+  {
+   "q": "Một vận động viên điền kinh 21 tuổi bị rách hoàn toàn chỗ bám tận của cơ nhị đầu đùi phải vào chỏm xương mác trong một pha tăng tốc mạnh. Sau khi qua giai đoạn đau cấp, bác sĩ đánh giá chức năng các cơ vùng đùi sau ở tư thế gối gấp 90 độ. Động tác nào sau đây bị ảnh hưởng ĐẶC TRƯNG NHẤT do tổn thương cơ nhị đầu đùi (so với tổn thương cơ bán gân hoặc cơ bán màng)?",
+   "options": {
+    "A": "Yếu động tác xoay trong cẳng chân.",
+    "B": "Yếu động tác xoay ngoài cẳng chân.",
+    "C": "Mất hoàn toàn động tác duỗi cẳng chân.",
+    "D": "Mất hoàn toàn động tác gấp đùi."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Xoay trong cẳng chân là tác dụng của cơ bán gân, cơ bán màng và cơ khoeo.",
+    "B": "Đúng. Xoay ngoài cẳng chân là chức năng đặc trưng phân biệt cơ nhị đầu đùi với cơ bán gân và cơ bán màng.",
+    "C": "Sai. Duỗi cẳng chân là tác dụng của cơ tứ đầu đùi (ngăn trước đùi).",
+    "D": "Sai. Gấp đùi do cơ thắt lưng - chậu, cơ thẳng đùi và cơ may đảm nhiệm; cơ nhị đầu đùi (đầu dài) có tác dụng duỗi đùi."
+   },
+   "general": "Cả ba cơ vùng đùi sau đều gấp cẳng chân và duỗi đùi (trừ đầu ngắn cơ nhị đầu), nhưng khác nhau hoàn toàn về động tác xoay cẳng chân khi gối gấp: cơ bán gân và cơ bán màng bám vào phía trong (xương chày) nên xoay TRONG xương chày, còn cơ nhị đầu đùi bám vào phía ngoài (chỏm xương mác) nên là cơ duy nhất vùng đùi sau thực hiện động tác xoay NGOÀI cẳng chân.",
+   "key": "Khi gối gấp: cơ nhị đầu đùi (bám chỏm xương mác) xoay NGOÀI cẳng chân; cơ bán gân và bán màng (bám xương chày) xoay TRONG cẳng chân.",
+   "note": "Kiến thức từ file: Bám tận chỏm xương mác và động tác xoay ngoài cẳng chân của cơ nhị đầu đùi, đối lập với xoay trong xương chày của cơ bán gân và cơ bán màng (Mục 1.3, trang 9). Kiến thức bổ sung ngoài file: Rách gân xa cơ nhị đầu đùi ở vận động viên chạy nước rút và khám đánh giá xoay ngoài cẳng chân ở tư thế gối gấp 90 độ. Suy luận: Đứt bám tận chỏm xương mác → mất chức năng cơ nhị đầu đùi → yếu xoay ngoài cẳng chân."
+  },
+  {
+   "q": "Một cầu thủ bóng đá 27 tuổi bị va chạm trực tiếp vào mặt ngoài đầu trên cẳng chân trái, phim X-quang cho thấy gãy cổ xương mác trái. Khi khám, bàn chân trái của bệnh nhân bị rủ xuống ở tư thế gấp gan chân và hơi nghiêng vào trong; bệnh nhân hoàn toàn không thể gấp mu chân, không duỗi được các ngón chân và không thể nghiêng bàn chân ra ngoài. Tổn thương dây thần kinh nào giải thích đầy đủ toàn bộ các dấu hiệu vận động trên?",
+   "options": {
+    "A": "Thần kinh mác sâu.",
+    "B": "Thần kinh mác chung.",
+    "C": "Thần kinh mác nông.",
+    "D": "Thần kinh chày."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Liệt đơn độc thần kinh mác sâu chỉ gây mất gấp mu chân và duỗi ngón, còn động tác nghiêng ngoài bàn chân vẫn được cơ mác dài và mác ngắn (thần kinh mác nông) đảm nhiệm tốt.",
+    "B": "Đúng. Liệt thần kinh mác chung làm liệt đồng thời cả nhánh mác sâu (mất gấp mu chân, duỗi ngón) và nhánh mác nông (mất nghiêng ngoài bàn chân).",
+    "C": "Sai. Liệt đơn độc thần kinh mác nông chỉ làm yếu nghiêng ngoài bàn chân, không gây mất gấp mu chân hay bàn chân rủ.",
+    "D": "Sai. Thần kinh chày chi phối ngăn sau cẳng chân (gấp gan chân và nghiêng trong); chính sự còn nguyên vẹn của thần kinh chày làm bàn chân bị kéo vào tư thế gấp gan chân và nghiêng trong."
+   },
+   "general": "Thần kinh mác chung (nhánh của thần kinh ngồi) chạy vòng qua cổ xương mác rồi chia thành hai nhánh là thần kinh mác sâu (chi phối ngăn trước: gấp mu chân, duỗi ngón chân) và thần kinh mác nông (chi phối ngăn ngoài: nghiêng ngoài bàn chân, gấp gan chân). Khi gãy cổ xương mác làm đứt hoặc chèn ép thân thần kinh mác chung, cả hai ngăn trước và ngăn ngoài đều liệt, gây mất hoàn toàn cả gấp mu chân (bàn chân rủ) lẫn nghiêng ngoài bàn chân.",
+   "key": "Gãy cổ xương mác → tổn thương thần kinh mác chung → liệt cả ngăn trước (mác sâu) và ngăn ngoài (mác nông) → bàn chân rủ (mất gấp mu) + mất nghiêng ngoài bàn chân.",
+   "note": "Kiến thức từ file: Hình đường đi thần kinh mác chung ở đầu trên cẳng chân (trang 13) và phân bố chi phối của hai nhánh: thần kinh mác sâu (ngăn trước) và thần kinh mác nông (ngăn ngoài) (Mục 2.1, 2.2, trang 12, 15). Kiến thức bổ sung ngoài file: Liên quan sát cổ xương mác của thần kinh mác chung và biến chứng liệt bàn chân rủ khi gãy cổ xương mác. Suy luận: Gãy cổ xương mác + mất cả gấp mu lẫn nghiêng ngoài → tổn thương thần kinh mác chung."
+  },
+  {
+   "q": "Một nam bệnh nhân 29 tuổi bị gãy thân xương chày phải, sau 12 giờ xuất hiện đau cẳng chân dữ dội không đáp ứng thuốc giảm đau và căng cứng mặt trước - ngoài cẳng chân (giữa xương chày, màng gian cốt và vách gian cơ cẳng chân trước). Khi khám, bệnh nhân mất khả năng gấp mu chân và không duỗi được ngón cái cũng như bốn ngón chân ngoài, nhưng VẪN có thể nghiêng bàn chân ra ngoài khá mạnh. Ngăn mạc nào đang bị tăng áp lực chèn ép và dây thần kinh nào bị tổn thương?",
+   "options": {
+    "A": "Ngăn ngoài cẳng chân; thần kinh mác nông.",
+    "B": "Ngăn sau lớp sâu cẳng chân; thần kinh chày.",
+    "C": "Ngăn trước cẳng chân; thần kinh mác nông.",
+    "D": "Ngăn trước cẳng chân; thần kinh mác sâu."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Ngăn ngoài và thần kinh mác nông chi phối cơ mác dài và mác ngắn; bệnh nhân vẫn nghiêng ngoài tốt chứng tỏ ngăn ngoài còn nguyên.",
+    "B": "Sai. Ngăn sau và thần kinh chày đảm nhiệm gấp gan chân và gấp ngón chân.",
+    "C": "Sai. Thần kinh mác nông đi trong ngăn ngoài, không chi phối ngăn trước cẳng chân.",
+    "D": "Đúng. Phù hợp hoàn toàn về giới hạn ngăn trước, 4 cơ mất chức năng và dây thần kinh mác sâu."
+   },
+   "general": "Ngăn trước cẳng chân nằm giữa xương chày, màng gian cốt, xương mác và vách gian cơ cẳng chân trước; chứa bốn cơ (chày trước, duỗi ngón cái dài, duỗi các ngón chân dài, mác ba) do thần kinh mác sâu chi phối. Khi áp lực trong ngăn trước tăng cao chèn ép thần kinh mác sâu, bệnh nhân mất gấp mu chân và mất duỗi các ngón chân, nhưng vẫn nghiêng ngoài bàn chân mạnh nhờ cơ mác dài và cơ mác ngắn (ngăn ngoài, do thần kinh mác nông chi phối) không bị chèn ép.",
+   "key": "Hội chứng chèn ép khoang ngăn trước cẳng chân tổn thương thần kinh mác sâu → liệt 4 cơ ngăn trước (mất gấp mu chân, mất duỗi các ngón) nhưng vẫn còn nghiêng ngoài (mác nông) và gấp gan chân (chày).",
+   "note": "Kiến thức từ file: Giới hạn các ngăn mạc cẳng chân, 4 cơ ngăn trước và chi phối của thần kinh mác sâu so với thần kinh mác nông ở ngăn ngoài (Mục 2, 2.1, 2.2, 2.4, trang 11–12, 15, 23). Kiến thức bổ sung ngoài file: Bệnh cảnh lâm sàng hội chứng chèn ép khoang ngăn trước sau gãy xương chày. Suy luận: Chèn ép ngăn trước + mất gấp mu/duỗi ngón + còn nghiêng ngoài → tổn thương thần kinh mác sâu."
+  },
+  {
+   "q": "Một bệnh nhân nam 35 tuổi bị vết thương sắc cắt sâu vào mặt ngoài phần giữa cẳng chân trái gây đứt hoàn toàn thần kinh mác nông. Sau khi hồi phục vết thương, bệnh nhân bị suy yếu nghiêm trọng động tác nghiêng ngoài bàn chân trái; tuy nhiên, bệnh nhân vẫn gấp mu chân bình thường và vẫn còn một phần rất nhẹ khả năng nghiêng bàn chân ra ngoài khi đang gấp mu chân. Phần lực nghiêng ngoài yếu ớt còn lại này là do cơ nào đảm nhiệm?",
+   "options": {
+    "A": "Cơ mác ba.",
+    "B": "Cơ mác dài.",
+    "C": "Cơ mác ngắn.",
+    "D": "Cơ chày trước."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng. Cơ mác ba thuộc ngăn trước, do thần kinh mác sâu chi phối, có tác dụng gấp mu chân và nghiêng bàn chân ra ngoài.",
+    "B": "Sai. Cơ mác dài do thần kinh mác nông chi phối nên đã bị liệt.",
+    "C": "Sai. Cơ mác ngắn do thần kinh mác nông chi phối nên đã bị liệt.",
+    "D": "Sai. Cơ chày trước gây nghiêng TRONG bàn chân, không nghiêng ngoài."
+   },
+   "general": "Đứt thần kinh mác nông làm liệt cả hai cơ nghiêng ngoài chính là cơ mác dài và cơ mác ngắn (ngăn ngoài). Tuy nhiên, ở ngăn trước cẳng chân có cơ mác ba (do thần kinh mác sâu chi phối) bám tận vào mặt mu nền xương đốt bàn chân V với tác dụng gấp mu chân và nghiêng bàn chân ra ngoài, nên cơ này vẫn giữ lại một phần nhỏ động tác nghiêng ngoài bàn chân.",
+   "key": "Liệt thần kinh mác nông làm liệt mác dài và mác ngắn, nhưng động tác nghiêng ngoài không mất tuyệt đối vì vẫn còn cơ mác ba (ngăn trước, thần kinh mác sâu).",
+   "note": "Kiến thức từ file: Chi phối thần kinh mác nông cho cơ mác dài và mác ngắn; chi phối thần kinh mác sâu và động tác gấp mu + nghiêng ngoài bàn chân của cơ mác ba (Mục 2.1, 2.2, trang 12, 15). Kiến thức bổ sung ngoài file: Phân tích bù trừ vận động lâm sàng khi đứt đơn độc thần kinh mác nông. Suy luận: Đứt thần kinh mác nông → liệt mác dài, mác ngắn → cơ nghiêng ngoài duy nhất còn nguyên là cơ mác ba."
+  },
+  {
+   "q": "Một phụ nữ 30 tuổi mang giày cao gót bị bước hụt khiến cổ chân phải lật mạnh vào trong (nghiêng trong quá mức). Bệnh nhân đau chói dọc bờ ngoài bàn chân, sưng nề và ấn đau ngay tại vị trí xương nhô lên ở mặt ngoài nền xương đốt bàn chân V. Phim X-quang cho thấy gãy bong giật lồi củ xương đốt bàn chân V. Cơ nào sau đây có gân đi sau mắt cá ngoài đã co giật mạnh gây bong mảnh xương này?",
+   "options": {
+    "A": "Cơ mác dài.",
+    "B": "Cơ chày sau.",
+    "C": "Cơ chày trước.",
+    "D": "Cơ mác ngắn."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Gân cơ mác dài đi sau mắt cá ngoài nhưng chui xuống gan chân bám vào nền xương đốt bàn chân I và xương chêm trong, không bám vào đốt bàn chân V.",
+    "B": "Sai. Cơ chày sau đi sau mắt cá trong và bám vào củ xương thuyền, ba xương chêm và nền đốt bàn II–IV.",
+    "C": "Sai. Cơ chày trước bám vào xương chêm trong và nền đốt bàn chân I.",
+    "D": "Đúng. Cơ mác ngắn đi sau mắt cá ngoài và bám tận chính xác vào mặt mu của lồi củ xương đốt bàn chân V."
+   },
+   "general": "Khi cổ chân bị lật mạnh vào trong (nghiêng trong đột ngột), cơ nghiêng ngoài bám trực tiếp vào lồi củ ở mặt ngoài nền xương đốt bàn chân V là cơ mác ngắn (gân đi qua rãnh sau mắt cá ngoài cùng bao gân với cơ mác dài) sẽ phản xạ co giật mạnh để chống lại sự lật cổ chân, dẫn đến kéo bong mảnh xương tại lồi củ xương đốt bàn chân V.",
+   "key": "Gãy bong lồi củ xương đốt bàn chân V khi lật cổ chân vào trong là do lực kéo đột ngột của gân cơ mác ngắn.",
+   "note": "Kiến thức từ file: Đường đi sau mắt cá ngoài và bám tận vào mặt mu lồi củ xương đốt bàn chân V (mặt ngoài nền xương đốt bàn chân V) cùng động tác nghiêng ngoài của cơ mác ngắn (Mục 2.2, trang 15). Kiến thức bổ sung ngoài file: Cơ chế gãy bong giật lồi củ xương đốt bàn chân V khi chấn thương lật cổ chân vào trong. Suy luận: Lật cổ chân vào trong + bong lồi củ đốt bàn V + gân sau mắt cá ngoài → cơ mác ngắn."
+  },
+  {
+   "q": "Một người đàn ông 44 tuổi đang bật nhảy đánh cầu lông đột ngột nghe tiếng 'bụp' sau cổ chân phải, cảm giác như bị ai đá mạnh vào gót chân và không thể đứng kiễng gót trên chân phải. Khi khám bệnh nhân nằm sấp, bác sĩ bóp mạnh vào khối cơ bắp chân phải nhưng bàn chân không hề gấp gan chân xuống. Ngoài ra, ở người bình thường, nếu muốn kiểm tra chủ yếu sức cơ của CƠ DÉP (giảm tối đa sự đóng góp của cơ bụng chân) khi gấp gan chân, bệnh nhân nên được đặt ở tư thế nào?",
+   "options": {
+    "A": "Duỗi thẳng hoàn toàn khớp gối, vì cơ dép bám vào xương đùi nên chỉ co mạnh khi khớp gối duỗi.",
+    "B": "Gấp khớp gối 90 độ, vì cơ bụng chân bám vào xương đùi sẽ bị chùng lại còn cơ dép chỉ bám ở xương chày và xương mác nên vẫn hoạt động hiệu quả.",
+    "C": "Gấp khớp hông 90 độ và duỗi thẳng khớp gối, vì cơ dép đi qua cả khớp hông và khớp gối.",
+    "D": "Nghiêng trong tối đa bàn chân, vì cơ dép không đổ vào gân gót mà bám vào củ xương thuyền."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Cơ dép KHÔNG bám vào xương đùi; khi duỗi thẳng gối thì cả cơ bụng chân lẫn cơ dép cùng phát huy lực tối đa.",
+    "B": "Đúng. Giải thích chính xác sự khác biệt sinh cơ học giữa cơ bụng chân (2 khớp) và cơ dép (1 khớp).",
+    "C": "Sai. Cơ dép không đi qua khớp hông hay khớp gối.",
+    "D": "Sai. Cơ dép hợp với cơ bụng chân và cơ gan chân tạo thành gân gót bám vào mặt sau xương gót (bám củ xương thuyền là cơ chày sau)."
+   },
+   "general": "Cơ bụng chân có nguyên ủy ở xương đùi (lồi cầu ngoài và diện khoeo trên lồi cầu trong) nên đi qua cả khớp gối và khớp cổ chân; còn cơ dép chỉ có nguyên ủy ở xương mác và xương chày nên chỉ đi qua khớp cổ chân (cả hai cùng hợp vào gân gót bám mặt sau xương gót). Khi gấp khớp gối 90 độ, cơ bụng chân bị rút ngắn/chùng lại làm giảm lực co, nhờ đó động tác gấp gan chân lúc này chủ yếu phản ánh sức cơ của cơ dép.",
+   "key": "Gân gót do cơ bụng chân + cơ dép + cơ gan chân tạo nên. Để cô lập khám cơ dép, cho bệnh nhân gấp gối 90 độ để làm chùng cơ bụng chân.",
+   "note": "Kiến thức từ file: Nguyên ủy trên xương đùi của cơ bụng chân, nguyên ủy trên xương chày/mác của cơ dép, bám tận chung qua gân gót vào mặt sau xương gót và tác dụng gấp gan chân, kiễng chân (Mục 2.3, trang 17–18). Kiến thức bổ sung ngoài file: Bệnh cảnh đứt gân gót cấp (nghiệm pháp bóp bắp chân) và kỹ thuật gấp gối 90 độ để đánh giá riêng cơ dép. Suy luận: Cơ bụng chân qua khớp gối, cơ dép không qua khớp gối → gấp gối 90 độ làm chùng cơ bụng chân để khám cơ dép."
+  },
+  {
+   "q": "Một vận động viên trượt tuyết 28 tuổi bị chấn thương xoắn vặn mặt sau - ngoài khớp gối phải, chụp cộng hưởng từ phát hiện rách gân một cơ nhỏ nằm sâu ở vùng khoeo có nguyên ủy bám vào mặt ngoài lồi cầu ngoài xương đùi và sụn chêm ngoài, bám tận vào mặt sau xương chày ở phía trên đường cơ dép. Sau chấn thương, bệnh nhân gặp khó khăn khi bắt đầu gấp gối từ tư thế duỗi thẳng hoàn toàn (mở khóa khớp gối). Cơ bị tổn thương là:",
+   "options": {
+    "A": "Cơ gan chân.",
+    "B": "Cơ khoeo.",
+    "C": "Cơ bán màng.",
+    "D": "Cơ dép."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Cơ gan chân bám vào đầu dưới đường trên lồi cầu ngoài và dây chằng khoeo chéo, gân mảnh chạy dài xuống hợp vào gân gót.",
+    "B": "Đúng. Khớp hoàn toàn nguyên ủy (lồi cầu ngoài xương đùi + sụn chêm ngoài), bám tận (mặt sau xương chày trên đường cơ dép) và chức năng gấp, xoay trong cẳng chân.",
+    "C": "Sai. Cơ bán màng thuộc vùng đùi sau, bám từ ụ ngồi đến mặt sau lồi cầu trong xương chày.",
+    "D": "Sai. Cơ dép bám từ xương mác và đường cơ dép xương chày xuống gân gót, không bám vào xương đùi hay sụn chêm ngoài."
+   },
+   "general": "Cơ khoeo là cơ nhỏ lớp sâu vùng cẳng chân sau, bám nguyên ủy vào mặt ngoài lồi cầu ngoài xương đùi và sụn chêm ngoài, chạy chếch xuống dưới và vào trong bám tận vào mặt sau xương chày ở phía trên đường cơ dép. Với tác dụng gấp và xoay trong cẳng chân (hoặc xoay ngoài xương đùi trên xương chày khi bàn chân cố định), cơ khoeo giữ vai trò 'mở khóa' khớp gối ở giai đoạn khởi đầu động tác gấp gối và kéo sụn chêm ngoài ra sau tránh kẹt khớp.",
+   "key": "Cơ khoeo: bám mặt ngoài lồi cầu ngoài xương đùi + sụn chêm ngoài → bám tận mặt sau xương chày trên đường cơ dép → gấp và xoay trong cẳng chân (mở khóa khớp gối).",
+   "note": "Kiến thức từ file: Nguyên ủy (mặt ngoài lồi cầu ngoài xương đùi và sụn chêm ngoài), bám tận (mặt sau xương chày trên đường cơ dép) và động tác gấp, xoay trong cẳng chân của cơ khoeo (Bảng các cơ vùng cẳng chân sau, trang 18). Kiến thức bổ sung ngoài file: Vai trò lâm sàng 'mở khóa' khớp gối của cơ khoeo khi bắt đầu gấp gối. Suy luận: Bám lồi cầu ngoài + sụn chêm ngoài + trên đường cơ dép + mở khóa khớp gối → cơ khoeo."
+  },
+  {
+   "q": "Một nhân viên bán hàng 46 tuổi phải đứng nhiều giờ mỗi ngày đến khám vì đau rát và tê bì vùng gan bàn chân phải, đau tăng lên khi gõ nhẹ vào rãnh nằm ngay phía sau - dưới mắt cá trong. Bác sĩ chẩn đoán hội chứng chèn ép thần kinh trong ống cổ chân dưới dải mạc dày chạy từ mắt cá trong xuống dưới và ra sau bám vào mặt trong xương gót (hãm gân gấp). Ngoài dây thần kinh bị chèn ép, ba gân cơ nào của lớp sâu cẳng chân sau cùng đi dưới hãm gân gấp này?",
+   "options": {
+    "A": "Cơ chày trước, cơ duỗi các ngón chân dài và cơ duỗi ngón chân cái dài (đi cùng thần kinh mác sâu).",
+    "B": "Cơ mác dài, cơ mác ngắn và cơ mác ba (đi cùng thần kinh mác nông).",
+    "C": "Cơ bụng chân, cơ dép và cơ gan chân (đi cùng thần kinh chày).",
+    "D": "Cơ chày sau, cơ gấp các ngón chân dài và cơ gấp ngón chân cái dài (đi cùng thần kinh chày)."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Đây là các gân ngăn trước cẳng chân đi ở mặt TRƯỚC cổ chân dưới hãm gân duỗi trên và dưới.",
+    "B": "Sai. Cơ mác dài và mác ngắn đi sau mắt cá NGOÀI dưới hãm cơ mác trên; cơ mác ba đi mặt trước cổ chân.",
+    "C": "Sai. Ba cơ này hợp thành gân gót bám vào mặt sau xương gót, không đi dưới hãm gân gấp.",
+    "D": "Đúng hoàn toàn về ba gân lớp sâu cẳng chân sau và thần kinh chày đi sau mắt cá trong dưới hãm gân gấp."
+   },
+   "general": "Hãm gân gấp đi từ mắt cá trong xuống dưới và ra sau bám vào mặt trong xương gót, giữ sát ba gân cơ dài lớp sâu vùng cẳng chân sau là cơ chày sau, cơ gấp các ngón chân dài và cơ gấp ngón chân cái dài (mỗi gân có ngăn riêng và bao hoạt dịch riêng) cùng thần kinh chày đi xuống gan bàn chân. Chèn ép tại đường hầm này gây hội chứng ống cổ chân với biểu hiện tê đau gan bàn chân.",
+   "key": "Dưới hãm gân gấp (sau mắt cá trong) có 3 gân lớp sâu cẳng chân sau (chày sau, gấp các ngón chân dài, gấp ngón chân cái dài) và thần kinh chày.",
+   "note": "Kiến thức từ file: Cấu tạo hãm gân gấp (từ mắt cá trong xuống mặt trong xương gót giữ các gân lớp sâu cẳng chân sau), ba cơ lớp sâu và thần kinh chày (Mục 2.3, 2.5, hình trang 18, 24). Kiến thức bổ sung ngoài file: Bệnh cảnh lâm sàng hội chứng ống cổ chân (chèn ép thần kinh chày dưới hãm gân gấp gây tê đau gan chân). Suy luận: Chèn ép dưới hãm gân gấp sau mắt cá trong → thần kinh chày + 3 gân lớp sâu cẳng chân sau."
+  },
+  {
+   "q": "Một phụ nữ 58 tuổi đến khám vì đau sưng dọc phía sau mắt cá trong chân trái kéo dài, gần đây nhận thấy vòm dọc trong bàn chân trái xẹp dần xuống (bàn chân bẹt), không thể đứng kiễng một chân bên trái và yếu rõ động tác nghiêng trong bàn chân khi đang gấp gan chân. Khám thấy ấn đau ngay tại điểm bám chính của gân cơ này vào củ xương thuyền. Cơ nào sau đây đang bị rối loạn chức năng?",
+   "options": {
+    "A": "Cơ chày sau.",
+    "B": "Cơ chày trước.",
+    "C": "Cơ mác dài.",
+    "D": "Cơ gấp các ngón chân dài."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng. Cơ chày sau là cơ duy nhất có điểm bám chính tại củ xương thuyền (cùng 3 xương chêm và nền đốt bàn II–IV) và gây gấp gan chân + nghiêng trong.",
+    "B": "Sai. Cơ chày trước đi ở mặt trước cổ chân, bám vào xương chêm trong và nền đốt bàn I, gây gấp MU chân (không phải gấp gan chân).",
+    "C": "Sai. Cơ mác dài đi sau mắt cá ngoài và gây nghiêng NGOÀI bàn chân.",
+    "D": "Sai. Cơ gấp các ngón chân dài bám vào nền đốt xa bốn ngón chân ngoài, không bám vào củ xương thuyền."
+   },
+   "general": "Cơ chày sau thuộc lớp sâu ngăn sau cẳng chân, đi sau mắt cá trong xuống bám tận vào củ xương thuyền, ba xương chêm và nền các xương đốt bàn chân II, III, IV. Cơ này có tác dụng gấp gan chân và nghiêng trong bàn chân, đóng vai trò then chốt nâng đỡ vòm dọc trong bàn chân. Rối loạn chức năng gân cơ chày sau gây đau sau mắt cá trong lan tới củ xương thuyền, yếu nghiêng trong khi gấp gan chân và sập vòm bàn chân.",
+   "key": "Cơ chày sau bám củ xương thuyền + 3 xương chêm + nền đốt bàn II–IV → gấp gan chân + nghiêng trong bàn chân → giữ vòm dọc trong bàn chân.",
+   "note": "Kiến thức từ file: Đường đi sau mắt cá trong, bám tận củ xương thuyền – ba xương chêm – nền đốt bàn II, III, IV và động tác gấp gan chân, nghiêng trong bàn chân của cơ chày sau (Mục 2.3, trang 18–19). Kiến thức bổ sung ngoài file: Bệnh cảnh suy chức năng gân cơ chày sau gây bàn chân bẹt mắc phải ở người trung niên và đau củ xương thuyền. Suy luận: Đau sau mắt cá trong + đau củ xương thuyền + yếu gấp gan chân/nghiêng trong → cơ chày sau."
+  },
+  {
+   "q": "Trong một bài giảng về sinh cơ học vòm bàn chân, giảng viên chỉ ra hai cơ nằm ở hai ngăn mạc khác nhau của vùng cẳng chân trước có chỗ bám tận gần như trùng khớp nhau tại xương chêm trong và nền xương đốt bàn chân I (tạo thành cấu trúc như một chiếc bàn đạp ôm lấy gan chân), nhưng lại có động tác HOÀN TOÀN ĐỐI LẬP nhau cả về gấp mu – gấp gan lẫn nghiêng trong – nghiêng ngoài. Cặp cơ này là:",
+   "options": {
+    "A": "Cơ chày trước và cơ chày sau.",
+    "B": "Cơ mác dài và cơ mác ngắn.",
+    "C": "Cơ chày sau và cơ mác ba.",
+    "D": "Cơ chày trước và cơ mác dài."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Cơ chày trước và cơ chày sau cùng nghiêng trong bàn chân (không đối lập nghiêng trong – nghiêng ngoài), và cơ chày sau không bám vào nền đốt bàn I.",
+    "B": "Sai. Cơ mác dài và cơ mác ngắn cùng động tác (gấp gan chân + nghiêng ngoài) và bám tận ở hai bờ khác nhau (đốt bàn I vs đốt bàn V).",
+    "C": "Sai. Hai cơ này không có chung chỗ bám tận (chày sau ở củ xương thuyền/đốt bàn II–IV, mác ba ở nền đốt bàn V).",
+    "D": "Đúng hoàn toàn về chỗ bám tận chung (xương chêm trong + nền đốt bàn I) và hai cặp động tác đối lập hoàn toàn."
+   },
+   "general": "Cơ chày trước (ngăn trước, thần kinh mác sâu) bám tận vào các mặt trong và dưới xương chêm trong và nền xương đốt bàn chân I, gây gấp MU chân và nghiêng TRONG bàn chân. Cơ mác dài (ngăn ngoài, thần kinh mác nông) chạy chếch qua gan chân cũng tới bám tận vào nền xương đốt bàn chân I và xương chêm trong, nhưng gây gấp GAN chân và nghiêng NGOÀI bàn chân. Cả hai hợp thành một 'bàn đạp' giải phẫu hoàn hảo đối lập nhau giúp cân bằng và giữ vững vòm bàn chân.",
+   "key": "Cặp cơ 'bàn đạp' cùng bám xương chêm trong + nền đốt bàn I nhưng đối lập hoàn toàn: Cơ chày trước (gấp mu + nghiêng trong) vs Cơ mác dài (gấp gan + nghiêng ngoài).",
+   "note": "Kiến thức từ file: Bám tận và động tác của cơ chày trước (xương chêm trong, nền đốt bàn I; gấp mu + nghiêng trong) và cơ mác dài (xương chêm trong, nền đốt bàn I; gấp gan + nghiêng ngoài, giữ vòm gan chân) (Mục 2.1, 2.2, trang 12, 15). Kiến thức bổ sung ngoài file: Khái niệm sinh cơ học 'bàn đạp' (vòng treo vòm bàn chân) do hai cơ đối lập tạo nên. Suy luận: Cùng bám xương chêm trong + nền đốt bàn I và đối lập cả hai chiều vận động → cơ chày trước và cơ mác dài."
+  },
+  {
+   "q": "Một nữ vũ công múa ba-lê 20 tuổi thường xuyên đứng trên đầu mũi chân (gấp gan chân tối đa) đến khám vì đau sâu phía sau mắt cá trong chân phải, đau tăng rõ khi bác sĩ yêu cầu bệnh nhân gập mạnh đốt xa ngón chân cái chống lại lực cản hoặc khi kéo duỗi thụ động ngón chân cái. Bác sĩ chẩn đoán viêm bao gân cơ gấp ngón chân cái dài. Khi siêu âm tìm bụng cơ tương ứng ở vùng cẳng chân sau để đánh giá mức độ phù nề, bác sĩ cần đặt đầu dò ở vị trí giải phẫu nào?",
+   "options": {
+    "A": "Hai phần ba dưới mặt sau xương mác và phần dưới màng gian cốt (ở lớp sâu phía ngoài cẳng chân sau).",
+    "B": "Nửa trong phần ba giữa mặt sau xương chày ở phía dưới đường cơ dép (ở lớp sâu phía trong cẳng chân sau).",
+    "C": "Nửa trên mặt ngoài xương chày (ở ngăn trước cẳng chân).",
+    "D": "Hai phần ba dưới mặt ngoài xương mác (ở ngăn ngoài cẳng chân)."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo bảng các cơ vùng cẳng chân sau (trang 18–19).",
+    "B": "Sai. Đây là vị trí nguyên ủy của cơ gấp các ngón chân dài (vận động 4 ngón ngoài nhưng lại bám ở xương chày phía trong).",
+    "C": "Sai. Đây là vị trí của cơ chày trước ở ngăn trước cẳng chân.",
+    "D": "Sai. Đây là vị trí nguyên ủy của cơ mác ngắn ở ngăn ngoài cẳng chân."
+   },
+   "general": "Dù ngón chân cái nằm ở bờ trong bàn chân và gân cơ gấp ngón chân cái dài chạy sau mắt cá trong xuống bám tận vào nền đốt xa ngón chân cái, bụng cơ của nó lại có nguyên ủy ở phía NGOÀI lớp sâu vùng cẳng chân sau: hai phần ba dưới mặt sau xương mác và phần dưới màng gian cốt. Đây là chi tiết giải phẫu quan trọng cần nắm khi thăm khám hoặc siêu âm cơ này.",
+   "key": "Ghi nhớ quy tắc bắt chéo ngược: Bụng cơ gấp ngón chân cái dài nằm ở phía NGOÀI (2/3 dưới mặt sau xương mác), rồi gân bắt chéo vào trong đi sau mắt cá trong bám nền đốt xa ngón cái.",
+   "note": "Kiến thức từ file: Nguyên ủy (2/3 dưới mặt sau xương mác và phần dưới màng gian cốt), bám tận (nền đốt xa ngón chân cái) và động tác của cơ gấp ngón chân cái dài (Bảng và hình lớp sâu vùng cẳng chân sau, trang 18–19). Kiến thức bổ sung ngoài file: Bệnh cảnh lâm sàng viêm gân cơ gấp ngón chân cái dài ở vũ công múa ba-lê khi đứng mũi chân. Suy luận: Viêm gân cơ gấp ngón chân cái dài → tìm bụng cơ theo đúng nguyên ủy 2/3 dưới mặt sau xương mác."
+  }
+ ]
+}
