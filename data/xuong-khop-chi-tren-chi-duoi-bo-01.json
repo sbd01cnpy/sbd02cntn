@@ -1,0 +1,957 @@
+{
+ "title": "Xương khớp chi trên, chi dưới - Bộ 01",
+ "description": "50 câu: 30 câu giải phẫu (1-30), 20 câu lâm sàng (31-50)",
+ "subject": "Giải phẫu học",
+ "questions": [
+  {
+   "q": "Khi khảo sát các mốc giải phẫu và chỗ bám cơ ở đầu gần xương cánh tay, nhận định nào sau đây là chính xác nhất?",
+   "options": {
+    "A": "Mặt sau trên củ lớn từ trên xuống dưới lần lượt có diện bám của cơ trên gai, cơ tròn bé và cơ dưới gai. (CƠ TRÊN GAI, CƠ DƯỚI GAI, CƠ TRÒN BÉ)",
+    "B": "Mép trong rãnh gian củ còn gọi là mào củ bé và là nơi bám tận của gân cơ lưng rộng. (CƠ DƯỚI VAI)",
+    "C": "Mép ngoài rãnh gian củ liên tiếp xuống dưới với bờ trước thân xương và là nơi bám của gân cơ ngực lớn.",
+    "D": "Bao khớp vai bám trọn vẹn dọc theo toàn bộ chu vi cổ giải phẫu kể cả ở mặt trong và tại rãnh gian củ. (PHÍA DƯỚI TRONG, BAO KHỚP ĐI XUỐNG THẤP HƠN 1CM)"
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Thứ tự ba diện bám trên mặt sau trên củ lớn từ trên xuống dưới lần lượt là cơ trên gai, cơ dưới gai và cuối cùng mới đến cơ tròn bé.",
+    "B": "Sai. Mép trong rãnh gian củ (mào củ bé) là chỗ bám của gân cơ tròn lớn, còn gân cơ lưng rộng bám vào đáy rãnh gian củ.",
+    "C": "Đúng. Tài liệu nêu rõ ở mặt trước củ lớn có mào củ lớn hay mép ngoài của rãnh gian củ, nơi có gân cơ ngực lớn bám, đồng thời bờ trước thân xương liên tiếp ở trên với mào củ lớn.",
+    "D": "Sai. Bao khớp vai bám vào cổ giải phẫu nhưng trừ chỗ có rãnh gian củ (nơi gân cơ nhị đầu đi qua) và ở mặt trong, nơi bao khớp bám thấp hơn cổ giải phẫu."
+   },
+   "general": "Ở đầu gần xương cánh tay, mào củ lớn chính là mép ngoài của rãnh gian củ, là nơi bám của gân cơ ngực lớn, và ở phần thân xương bờ trước liên tiếp ở trên với mào củ lớn.",
+   "key": "Mép ngoài rãnh gian củ (mào củ lớn) bám cơ ngực lớn và nối tiếp bờ trước; đáy rãnh bám cơ lưng rộng; mép trong (mào củ bé) bám cơ tròn lớn; củ lớn từ trên xuống bám trên gai – dưới gai – tròn bé.",
+   "note": "Mục 1.1. Xương cánh tay (Đầu gần và Thân xương)."
+  },
+  {
+   "q": "Về đặc điểm hình thể, các mặt và các bờ của thân xương cánh tay, phát biểu nào sau đây không đúng?",
+   "options": {
+    "A": "Mặt sau thân xương là mặt rộng nhất, có rãnh thần kinh quay chạy chếch xuống dưới và ra ngoài.",
+    "B": "Lỗ nuôi xương cánh tay nằm hơi trên điểm giữa của mặt trước ngoài và dẫn vào một ống chếch lên trên. (CHẾCH XUỐNG DƯỚI)",
+    "C": "Mặt trước ngoài từ trên xuống lần lượt có chỗ bám cho cơ delta, cơ cánh tay và cơ cánh tay quay.",
+    "D": "Trên rãnh thần kinh quay có mào xương bám đầu ngoài cơ tam đầu, còn diện tam giác dưới rãnh bám đầu trong cơ tam đầu."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Đúng với tài liệu: mặt sau rộng nhất, giới hạn bởi bờ ngoài và bờ trong, có rãnh nông chạy chếch xuống dưới và ra ngoài gọi là rãnh thần kinh quay.",
+    "B": "Sai. Lỗ nuôi xương nằm hơi dưới điểm giữa mặt trong và dẫn vào một ống chếch xuống dưới.",
+    "C": "Đúng với tài liệu: mặt trước ngoài từ trên xuống có các chỗ bám cho các cơ delta, cánh tay và cánh tay quay.",
+    "D": "Đúng với tài liệu: trên rãnh có mào xương là chỗ bám cho đầu ngoài cơ tam đầu, diện xương rộng hình tam giác ở dưới rãnh là chỗ bám của đầu trong cơ tam đầu."
+   },
+   "general": "Theo tài liệu, lỗ nuôi xương cánh tay nằm hơi dưới điểm giữa của mặt trong (mặt trước trong) thân xương và dẫn vào một ống chếch xuống dưới, không phải nằm trên điểm giữa mặt trước ngoài và chếch lên trên.",
+   "key": "Lỗ nuôi xương cánh tay nằm hơi dưới điểm giữa mặt trong và chếch xuống dưới; mặt sau rộng nhất chứa rãnh thần kinh quay ngăn cách chỗ bám đầu ngoài (trên) và đầu trong (dưới) cơ tam đầu.",
+   "note": "Mục 1.1. Xương cánh tay (Thân xương)."
+  },
+  {
+   "q": "Nhận định nào sau đây mô tả chính xác nhất về cấu trúc và sự tiếp khớp ở đầu xa xương cánh tay?",
+   "options": {
+    "A": "Bờ ngoài ròng rọc là phần nhô xuống thấp nhất của xương cánh tay và dài hơn sườn trong.",
+    "B": "Khi cẳng tay duỗi hết, chỏm xương quay tiếp khớp với mặt dưới chỏm con còn khuyết ròng rọc xương trụ tiếp xúc với mặt sau và mặt dưới ròng rọc.",
+    "C": "Hố quay nằm ở mặt trước, ở phía trong hố vẹt và ngay phía trên ròng rọc để tiếp nhận bờ chỏm xương quay khi gấp khuỷu. (PHÍA NGOÀI)",
+    "D": "Mỏm trên lồi cầu ngoài lồi hơn mỏm trên lồi cầu trong và mặt sau của nó có rãnh cho thần kinh trụ đi qua. (MỎM TRÊN LCT LỒI HƠN VÀ CÓ RÃNH CHO THẦN KINH TRỤ ĐI QUA)"
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Sườn trong của ròng rọc dài hơn sườn ngoài và bờ trong ròng rọc mới là phần nhô xuống thấp nhất của xương cánh tay.",
+    "B": "Đúng. Tài liệu mô tả chính xác sự tiếp xúc này ở tư thế duỗi; khi gấp khuỷu, chỏm quay trượt lên mặt trước chỏm con và khuyết ròng rọc trượt lên mặt trước ròng rọc, rời khỏi mặt sau.",
+    "C": "Sai. Hố quay nằm ở phía ngoài hố vẹt và ngay trên chỏm con, không nằm phía trong hố vẹt và trên ròng rọc (hố vẹt mới nằm ngay trên ròng rọc).",
+    "D": "Sai. Mỏm trên lồi cầu ngoài không lồi bằng mỏm trên lồi cầu trong, và rãnh thần kinh trụ nằm ở mặt sau mỏm trên lồi cầu trong."
+   },
+   "general": "Khi duỗi khuỷu, chỏm xương quay tiếp khớp với mặt dưới của chỏm con, còn khi cẳng tay duỗi hết, khuyết ròng rọc xương trụ tiếp xúc với mặt sau và mặt dưới ròng rọc.",
+   "key": "Bờ trong ròng rọc nhô thấp nhất; hố quay ở ngoài hố vẹt và trên chỏm con; khi duỗi khuỷu, khớp tiếp xúc mặt dưới chỏm con và mặt sau – dưới ròng rọc.",
+   "note": "Mục 1.1. Xương cánh tay (Đầu xa)."
+  },
+  {
+   "q": "Đối chiếu các vị trí bám cơ ở thân và đầu xa xương cánh tay theo tài liệu, ghép cặp nào sau đây là chính xác?",
+   "options": {
+    "A": "Mặt trước và mặt ngoài mỏm trên lồi cầu ngoài – nhóm cơ nông của các cơ duỗi cẳng tay.",
+    "B": "Mặt trước trong thân xương – cơ quạ cánh tay ở trên và cơ cánh tay quay ở dưới.",
+    "C": "Phần trên mặt sau mỏm trên lồi cầu trong – các cơ gấp ở lớp nông của cẳng tay trước.",
+    "D": "Diện xù xì hình chữ V nằm dưới điểm giữa bờ ngoài thân xương – lồi củ delta."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng. Tài liệu nêu rõ mặt ngoài và mặt trước của mỏm trên lồi cầu ngoài là chỗ bám cho nhóm cơ nông của các cơ duỗi của cẳng tay.",
+    "B": "Sai. Mặt trước trong thân xương là chỗ bám cho cơ quạ cánh tay ở trên và cơ cánh tay ở dưới; cơ cánh tay quay bám ở mặt trước ngoài.",
+    "C": "Sai. Các cơ gấp lớp nông cẳng tay trước bám vào phần dưới mặt trước mỏm trên lồi cầu trong, còn mặt sau của mỏm này có rãnh thần kinh trụ.",
+    "D": "Sai. Lồi củ delta là diện xù xì hình chữ V nằm hơi ở trên điểm giữa của bờ ngoài thân xương, không phải dưới điểm giữa."
+   },
+   "general": "Mặt ngoài và mặt trước của mỏm trên lồi cầu ngoài xương cánh tay là chỗ bám cho nhóm cơ nông của các cơ duỗi cẳng tay.",
+   "key": "Mỏm trên lồi cầu ngoài (mặt ngoài và trước) bám nhóm cơ nông duỗi cẳng tay; mỏm trên lồi cầu trong (phần dưới mặt trước) bám cơ gấp lớp nông cẳng tay trước; lồi củ delta nằm hơi trên điểm giữa bờ ngoài.",
+   "note": "Mục 1.1. Xương cánh tay (Thân xương và Đầu xa)."
+  },
+  {
+   "q": "Phát biểu nào sau đây đúng khi mô tả các đặc điểm giải phẫu của đầu gần và thân xương quay?",
+   "options": {
+    "A": "Mặt ngoài thân xương quay lồi, mặt trước lõm và gần giữa mặt trước thân xương có lỗ nuôi xương.",
+    "B": "Trên thân xương quay, bờ trước chỉ dễ xác định ở phần ba giữa còn bờ sau chỉ rõ ở hai đầu xương. (NGƯỢC LẠI)",
+    "C": "Lồi củ xương quay nằm ngay dưới phần ngoài của cổ xương quay và là nơi bám tận của cơ cánh tay. (PHẦN TRONG - CƠ NHỊ ĐẦU)",
+    "D": "Vành khớp bao quanh chỏm xương quay tiếp khớp trực tiếp với chỏm con của xương cánh tay. (XƯƠNG TRỤ)"
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng. Hoàn toàn khớp với mô tả thân xương quay trong tài liệu.",
+    "B": "Sai. Bị tráo đổi đặc điểm hai bờ: ở xương quay, bờ trước chỉ rõ ở hai đầu (tròn và khó xác định ở giữa), còn bờ sau mới chỉ dễ xác định ở phần ba giữa.",
+    "C": "Sai. Lồi củ xương quay nằm ngay dưới phần trong của cổ xương quay và là nơi bám của cơ nhị đầu (cơ cánh tay bám vào lồi củ xương trụ).",
+    "D": "Sai. Vành khớp bao quanh chỏm xương quay tiếp khớp với khuyết quay của xương trụ; mặt gần lõm nông của chỏm mới tiếp khớp với chỏm con xương cánh tay."
+   },
+   "general": "Thân xương quay có mặt ngoài lồi, mặt trước lõm và gần giữa mặt trước thân xương có lỗ nuôi xương.",
+   "key": "Lồi củ xương quay ở dưới phần trong cổ, bám cơ nhị đầu; bờ trước rõ ở hai đầu, bờ sau rõ ở 1/3 giữa; mặt ngoài lồi, mặt trước lõm có lỗ nuôi xương gần giữa.",
+   "note": "Mục 1.2. Xương quay (Đầu gần và Thân)."
+  },
+  {
+   "q": "Khi mô tả đầu xa xương quay (có bốn mặt trên mặt cắt ngang và một mặt xa), nhận định nào sau đây là không đúng?",
+   "options": {
+    "A": "Mặt trong có khuyết trụ là một mặt khớp lõm tiếp khớp với chỏm xương trụ.",
+    "B": "Mặt ngoài nhô ra xa tạo thành mỏm trâm quay, bình thường nằm thấp hơn mỏm trâm trụ.",
+    "C": "Mặt xa là mặt khớp cổ tay nhẵn, được một gờ chia thành diện ngoài hình tam giác và diện trong hình tứ giác.",
+    "D": "Mặt sau nhẵn không có gờ xương, còn mặt trước có củ lưng và các rãnh cho gân cơ gấp."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Đúng theo tài liệu: mặt trong đầu xa xương quay có khuyết trụ lõm tiếp khớp với chỏm xương trụ.",
+    "B": "Đúng theo tài liệu: mặt ngoài nhô ra xa thành mỏm trâm quay; kết hợp mục 1.3 mỏm trâm trụ nằm trên mỏm trâm quay khoảng 1 cm.",
+    "C": "Đúng theo tài liệu: mặt xa là mặt khớp cổ tay nhẵn được một gờ chia thành diện ngoài hình tam giác (khớp xương thuyền) và diện trong hình tứ giác (khớp xương nguyệt).",
+    "D": "Sai. Tài liệu nêu mặt trước nhẵn, còn mặt sau có củ lưng và rãnh cho các gân cơ duỗi."
+   },
+   "general": "Ở đầu xa xương quay, mặt trước mới là mặt nhẵn, còn mặt sau có củ lưng và rãnh cho các gân cơ duỗi.",
+   "key": "Đầu xa xương quay: mặt trước nhẵn, mặt sau có củ lưng và rãnh gân duỗi, mặt trong có khuyết trụ, mặt ngoài có mỏm trâm quay, mặt xa chia diện ngoài tam giác và diện trong tứ giác.",
+   "note": "Mục 1.2. Xương quay (Đầu xa) và Mục 1.3. Xương trụ (Đầu xa)."
+  },
+  {
+   "q": "Điểm khác biệt giải phẫu chính xác giữa thân xương quay và thân xương trụ theo tài liệu là gì?",
+   "options": {
+    "A": "Thân xương quay nhỏ dần khi xuống đầu xa, còn thân xương trụ to ra nhanh khi xuống đầu xa.",
+    "B": "Thân xương quay có ba mặt là trước, sau và trong, còn thân xương trụ có ba mặt là trước, sau và ngoài.",
+    "C": "Thân xương trụ có hình lăng trụ tam giác ở ba phần tư phía gần và hình trụ ở một phần tư phía xa.",
+    "D": "Lỗ nuôi xương của cả xương quay và xương trụ đều nằm trên mặt sau ở phần ba dưới thân xương."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Ngược lại hoàn toàn: thân xương quay to ra nhanh khi xuống gần đầu xa, còn thân xương trụ nhỏ dần từ trên xuống.",
+    "B": "Sai. Bị tráo đổi mặt thứ ba: xương quay có mặt trước, sau và ngoài; xương trụ có mặt trước, sau và trong.",
+    "C": "Đúng. Tài liệu mô tả chính xác thân xương trụ hình lăng trụ tam giác ở 3/4 phía gần và hình trụ ở 1/4 phía xa.",
+    "D": "Sai. Lỗ nuôi xương của xương quay nằm gần giữa mặt trước thân xương, còn lỗ nuôi xương trụ nằm trên điểm giữa của mặt trước."
+   },
+   "general": "Thân xương trụ có hình lăng trụ tam giác ở ba phần tư phía gần và chuyển thành hình trụ ở một phần tư phía xa, đồng thời nhỏ dần từ trên xuống.",
+   "key": "Xương quay: mặt ngoài, to dần xuống dưới; Xương trụ: mặt trong, nhỏ dần xuống dưới, 3/4 gần lăng trụ tam giác và 1/4 xa hình trụ; lỗ nuôi cả hai đều ở mặt trước.",
+   "note": "Mục 1.2. Xương quay (Thân) và Mục 1.3. Xương trụ (Thân)."
+  },
+  {
+   "q": "Nhận định nào sau đây là chính xác về các thành phần giải phẫu ở đầu gần xương trụ?",
+   "options": {
+    "A": "Khuyết quay là một khuyết nông hình bầu dục nằm ở dưới và ngoài khuyết ròng rọc để tiếp khớp với vành chỏm xương quay.",
+    "B": "Mặt trước mỏm khuỷu tạo nên phần trước của khuyết ròng rọc, còn mặt sau mỏm vẹt tạo nên phần sau của khuyết này. (NGƯỢC RỒI)",
+    "C": "Mặt trước mỏm vẹt có hình tam giác với phần trên là lồi củ xương trụ, nơi bám tận của gân cơ nhị đầu cánh tay. (Ở DƯỚI, CƠ CÁNH TAY)",
+    "D": "Khi cẳng tay gấp, mỏm khuỷu nằm trên cùng đường thẳng nối hai mỏm trên lồi cầu xương cánh tay. (TẠO HÌNH TAM GIÁC)"
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng. Mô tả hoàn toàn trùng khớp với mục đầu gần xương trụ trong tài liệu.",
+    "B": "Sai. Mặt trước mỏm khuỷu tạo nên phần sau của khuyết ròng rọc, còn mặt sau mỏm vẹt tạo nên phần trước của khuyết ròng rọc.",
+    "C": "Sai. Lồi củ xương trụ nằm ở phần dưới (không phải phần trên) mặt trước mỏm vẹt và là nơi bám tận của cơ cánh tay (không phải cơ nhị đầu).",
+    "D": "Sai. Khi cẳng tay duỗi thì mỏm khuỷu nằm gần đường nối hai mỏm trên lồi cầu; khi cẳng tay gấp thì nó đi xuống để ba mỏm xương tạo thành một tam giác cân."
+   },
+   "general": "Ở đầu gần xương trụ, khuyết quay nằm ở dưới và ngoài khuyết ròng rọc, là một khuyết nông hình bầu dục tiếp khớp với vành của chỏm xương quay.",
+   "key": "Mặt trước mỏm khuỷu = phần sau khuyết ròng rọc; mặt sau mỏm vẹt = phần trước khuyết ròng rọc; khuyết quay ở dưới và ngoài khuyết ròng rọc; duỗi = thẳng hàng, gấp = tam giác cân.",
+   "note": "Mục 1.3. Xương trụ (Đầu gần) và Mục 1.2 (ghi chú chỗ bám cơ)."
+  },
+  {
+   "q": "Xét về bờ gian cốt và đầu xa xương trụ, phát biểu nào sau đây đúng?",
+   "options": {
+    "A": "Mỏm trâm trụ là một mỏm dài, nhọn và có thể sờ thấy ở dưới mỏm trâm quay khoảng 1 cm. (CAO HƠN)",
+    "B": "Mặt xa của chỏm xương trụ tiếp khớp trực tiếp với xương nguyệt và xương tháp mà không có cấu trúc ngăn cách. (NGĂN CÁCH BỞI ĐĨA KHỚP)",
+    "C": "Bờ gian cốt xương trụ hiện rõ ở hai phần tư giữa như một mào, biến đi ở phần xa và ở phía gần trở thành mào cơ ngửa.",
+    "D": "Bờ gian cốt xương trụ hiện rõ nhất ở phần tư xa, tạo thành gờ sắc để khớp trực tiếp với mỏm trâm quay."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Mỏm trâm trụ là một mỏm ngắn, tròn và có thể sờ thấy ở trên (cao hơn) mỏm trâm quay khoảng 1 cm.",
+    "B": "Sai. Tài liệu nêu rõ mặt xa của chỏm xương trụ được ngăn cách với xương cổ tay bằng một đĩa khớp.",
+    "C": "Đúng theo mô tả nguyên văn về thân xương trụ trong tài liệu.",
+    "D": "Sai. Bờ gian cốt xương trụ biến đi ở phần xa và đầu xa chỉ tiếp khớp qua vành khớp với khuyết trụ xương quay."
+   },
+   "general": "Bờ gian cốt xương trụ hiện rõ ở hai phần tư giữa như một mào, mờ dần và biến đi ở phần xa, còn ở phía gần thì trở thành mào cơ ngửa.",
+   "key": "Bờ gian cốt xương trụ rõ ở 2/4 giữa, biến đi ở phần xa, phía gần thành mào cơ ngửa; đầu xa có đĩa khớp ngăn cách xương cổ tay; mỏm trâm trụ ngắn tròn, cao hơn mỏm trâm quay khoảng 1 cm.",
+   "note": "Mục 1.3. Xương trụ (Thân và Đầu xa)."
+  },
+  {
+   "q": "Phát biểu nào sau đây không đúng khi mô tả các mặt khớp và sụn khớp của khớp ổ chảo cánh tay?",
+   "options": {
+    "A": "Ổ chảo chỉ tiếp nhận chưa đến một phần ba diện tích chỏm xương cánh tay ở bất kỳ tư thế nào.",
+    "B": "Khớp vai đạt độ chặt và đồng dạng hoàn toàn khi xương cánh tay ở tư thế khép sát thân và xoay trong. (GIẠNG VÀ XOAY NGOÀI)",
+    "C": "Sụn trong phủ chỏm xương cánh tay dày nhất ở trung tâm và mỏng ở ngoại vi, còn trên ổ chảo thì ngược lại.",
+    "D": "Bán kính đường cong của ổ chảo ở mặt phẳng đứng ngang lớn hơn bán kính của chỏm xương cánh tay."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Đúng theo tài liệu: diện tích chỏm vượt quá ổ chảo nhiều nên ổ chảo tiếp nhận chưa đến 1/3 chỏm ở bất kỳ tư thế nào.",
+    "B": "Sai. Khớp vai chỉ chặt (đồng dạng hoàn toàn) khi xương cánh tay giạng và xoay ngoài, không phải khép và xoay trong.",
+    "C": "Đúng theo tài liệu: sụn trong ở chỏm dày trung tâm – mỏng ngoại vi, còn ở ổ chảo mỏng trung tâm – dày ngoại vi.",
+    "D": "Đúng theo tài liệu: bán kính đường cong ổ chảo ở mặt phẳng đứng ngang lớn hơn bán kính chỏm xương cánh tay."
+   },
+   "general": "Ở hầu hết các tư thế, độ cong các mặt khớp vai không đồng dạng hoàn toàn; khớp chỉ chặt (đồng dạng hoàn toàn) khi xương cánh tay giạng và xoay ngoài.",
+   "key": "Khớp vai: ổ chảo nhận <1/3 chỏm; sụn chỏm dày ở giữa, sụn ổ chảo dày ở viền; khớp chặt nhất khi giạng và xoay ngoài.",
+   "note": "Mục 1.4.2. Các mặt khớp (Khớp vai)."
+  },
+  {
+   "q": "Về đặc điểm bám, độ căng và các lỗ của bao khớp vai, nhận định nào sau đây là chính xác?",
+   "options": {
+    "A": "Về phía ngoài, bao khớp bám dọc cổ giải phẫu, trừ ở phía trên ngoài đi xuống thấp hơn cổ 1 cm. (DƯỚI TRONG)",
+    "B": "Bao khớp vai căng khi cánh tay khép sát thân và trở nên chùng khi cánh tay giạng ra.",
+    "C": "Bao khớp thường có hai lỗ: một lỗ dưới mỏm quạ thông với túi hoạt dịch dưới vai và một lỗ giữa hai củ cho gân cơ nhị đầu đi qua.",
+    "D": "Về phía trong, bao khớp bám sát bờ trong viền ổ chảo và không bao quanh chỗ bám gân đầu dài cơ nhị đầu."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Ngoại lệ đi xuống thấp hơn cổ giải phẫu 1 cm bám vào thân xương nằm ở phía dưới trong, không phải phía trên ngoài.",
+    "B": "Sai. Tài liệu nêu rõ bao khớp chùng khi khép cánh tay và trở nên căng khi giạng cánh tay.",
+    "C": "Đúng. Mô tả chính xác hai lỗ tự nhiên của bao khớp vai theo tài liệu.",
+    "D": "Sai. Về phía trong, bao khớp bám vào cổ xương vai ở bên ngoài viền ổ chảo và lấn lên rễ mỏm quạ để bao quanh cả chỗ bám của gân đầu dài cơ nhị đầu."
+   },
+   "general": "Bao khớp vai thường có hai lỗ: một lỗ ở bên dưới mỏm quạ nối thông ổ hoạt dịch khớp với túi hoạt dịch dưới vai (sau gân cơ dưới vai) và một lỗ ở giữa hai củ xương cánh tay cho gân cơ nhị đầu cùng bao hoạt dịch của nó đi qua.",
+   "key": "Bao khớp vai xuống thấp 1 cm ở phía dưới trong; chùng khi khép, căng khi giạng; có 2 lỗ (dưới mỏm quạ thông túi dưới vai; giữa hai củ cho gân nhị đầu).",
+   "note": "Mục 1.4.4. Bao khớp (Khớp vai)."
+  },
+  {
+   "q": "Khi so sánh vị trí bám và chức năng của các dây chằng khớp vai, phát biểu nào sau đây chính xác nhất?",
+   "options": {
+    "A": "Dây chằng quạ cánh tay tăng cường cho phần dưới bao khớp, đi từ mỏm quạ đến phần dưới mép trong rãnh gian củ.",
+    "B": "Dây chằng ổ chảo cánh tay giữa đi từ củ trên ổ chảo và phần trên bờ trước ổ chảo đến củ bé, giúp giữ vững mặt trước khi giạng 45 độ và 60 độ.",
+    "C": "Dây chằng ổ chảo cánh tay dưới đi từ bờ sau ổ chảo đến mặt ngoài củ lớn xương cánh tay.",
+    "D": "Dây chằng ngang cánh tay là dây chằng nội tại nối củ trên ổ chảo với đỉnh củ bé để tăng cường mặt trước bao khớp."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Dây chằng quạ cánh tay tăng cường cho phần trên bao khớp, đi từ mặt ngoài nền mỏm quạ tới phần cổ giải phẫu liền kề củ lớn.",
+    "B": "Đúng hoàn toàn theo mục 1.4.5 trong tài liệu.",
+    "C": "Sai. Dây chằng ổ chảo cánh tay dưới đi từ phần dưới bờ trước ổ chảo tới mặt trong thân xương cánh tay, dưới cổ giải phẫu.",
+    "D": "Sai. Mô tả đó thuộc về dây chằng ổ chảo cánh tay trên; dây chằng ngang cánh tay là cầu sợi băng qua phần trên rãnh gian củ tạo ống chứa gân đầu dài cơ nhị đầu."
+   },
+   "general": "Dây chằng ổ chảo cánh tay giữa xuất phát từ củ trên ổ chảo kéo dài xuống phần trên bờ trước ổ chảo, chạy chếch xuống dưới ngoài tới bám vào củ bé (phần dưới mép trong rãnh gian củ) và giữ vững mặt trước lúc giạng 45° và 60°.",
+   "key": "Dây chằng ổ chảo cánh tay trên/giữa bám vào củ bé (mép trong rãnh gian củ), dây chằng giữa giữ vững khi giạng 45–60°; dây chằng dưới bám mặt trong thân dưới cổ giải phẫu; quạ cánh tay tăng cường phần trên.",
+   "note": "Mục 1.4.5. Các dây chằng (Khớp vai)."
+  },
+  {
+   "q": "Nhận định nào sau đây không đúng về các cấu trúc tăng cường, túi hoạt dịch, mạch máu và thần kinh của khớp vai?",
+   "options": {
+    "A": "Đai xoay gồm gân cơ trên gai ở trên, gân các cơ dưới gai và tròn bé ở sau, và gân cơ dưới vai ở trước.",
+    "B": "Túi hoạt dịch dưới mỏm cùng vai luôn thông thương tự nhiên với ổ hoạt dịch khớp vai qua một lỗ ở mặt trên bao khớp.",
+    "C": "Cung cùng quạ gồm mỏm quạ, mỏm cùng và dây chằng cùng quạ có nền bám vào bờ ngoài mỏm quạ, đỉnh bám vào mỏm cùng vai.",
+    "D": "Khớp vai được cấp máu bởi các động mạch mũ cánh tay trước, sau và động mạch trên vai; chi phối thần kinh bởi thần kinh nách, trên vai và ngực ngoài."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Đúng theo tài liệu về bốn cơ tạo nên đai xoay và vị trí của chúng quanh bao khớp.",
+    "B": "Sai. Túi hoạt dịch dưới mỏm cùng vai thường không thông với ổ khớp vai; túi thông với ổ khớp vai qua một lỗ của bao khớp là túi hoạt dịch dưới vai.",
+    "C": "Đúng theo tài liệu về cấu tạo cung cùng quạ và hình thể dây chằng cùng quạ.",
+    "D": "Đúng hoàn toàn theo mục 1.4.7 về mạch máu và thần kinh khớp vai."
+   },
+   "general": "Túi hoạt dịch dưới mỏm cùng vai bình thường không thông với ổ khớp vai (chỉ thông khi có rách đai xoay kèm rách bao khớp); túi thông tự nhiên với ổ khớp là túi hoạt dịch dưới vai.",
+   "key": "Túi dưới vai thông ổ khớp vai; túi dưới mỏm cùng vai thường không thông (chỉ thông khi rách đai xoay + bao khớp). Mạch khớp vai: mũ cánh tay trước/sau, trên vai; Thần kinh: nách, trên vai, ngực ngoài.",
+   "note": "Mục 1.4.6, 1.4.7 và 1.4.8 (Khớp vai)."
+  },
+  {
+   "q": "Xét về cấu tạo mặt khớp và các cơ thực hiện cử động tại khớp khuỷu, phát biểu nào sau đây là chính xác?",
+   "options": {
+    "A": "Trong bao khớp của khớp khuỷu chứa ba khớp là khớp cánh tay trụ, khớp cánh tay quay và khớp quay trụ gần.",
+    "B": "Cơ gấp chính của khớp khuỷu là cơ nhị đầu cánh tay, còn cơ cánh tay chỉ đóng vai trò cơ gấp phụ.",
+    "C": "Các mặt khớp của khớp khuỷu tiếp xúc nhau đầy đủ nhất khi cẳng tay ngửa hoàn toàn và duỗi thẳng 180 độ.",
+    "D": "Cơ cánh tay quay chỉ tham gia động tác gấp khuỷu và không có vai trò trong động tác duỗi khuỷu."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng. Tài liệu liệt kê rõ ba khớp nằm trong bao khớp khuỷu khiến khớp khuỷu được gọi là khớp phức hợp.",
+    "B": "Sai. Theo tài liệu, cơ gấp chính của khuỷu là cơ cánh tay; cơ nhị đầu thuộc nhóm các cơ khác cũng gấp khuỷu.",
+    "C": "Sai. Các mặt khớp tiếp xúc nhau đầy đủ nhất khi cẳng tay ở tư thế giữa sấp và ngửa và gấp vuông góc với cánh tay.",
+    "D": "Sai. Tài liệu liệt kê cơ cánh tay quay ở cả hai nhóm: các cơ gấp khuỷu khác và các cơ duỗi khuỷu khác (cùng cơ khuỷu)."
+   },
+   "general": "Khớp khuỷu là khớp phức hợp vì trong cùng bao khớp có ba khớp: khớp cánh tay trụ, khớp cánh tay quay và khớp quay trụ gần.",
+   "key": "Khớp khuỷu gồm 3 khớp trong 1 bao khớp; tiếp xúc đầy đủ nhất khi cẳng tay trung gian (giữa sấp và ngửa) và gấp 90°; cơ gấp chính là cơ cánh tay, cơ duỗi chính là cơ tam đầu.",
+   "note": "Mục 1.5.1 và 1.5.2 (Khớp khuỷu)."
+  },
+  {
+   "q": "Về bao khớp và các dây chằng của khớp khuỷu, nhận định nào sau đây là không đúng?",
+   "options": {
+    "A": "Ở đầu xa, lớp xơ bao khớp bám vào các bờ khuyết ròng rọc, bờ trước mỏm vẹt và dây chằng vòng.",
+    "B": "Dây chằng vòng xương quay đi từ bờ trước đến bờ sau khuyết quay xương trụ và có mặt trong được phủ bằng sụn sợi.",
+    "C": "Dây chằng bên trụ có phần trước như một thừng bám vào củ trên mỏm vẹt và phần sau hình quạt bám vào bờ trong mỏm khuỷu.",
+    "D": "Dây chằng bên quay có đỉnh bám vào mỏm trên lồi cầu ngoài và nền bám trực tiếp vào cổ xương quay."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Đúng theo tài liệu về chỗ bám đầu xa của lớp xơ bao khớp khuỷu.",
+    "B": "Đúng theo tài liệu về đường đi và lớp sụn sợi phủ mặt trong của dây chằng vòng xương quay.",
+    "C": "Đúng theo tài liệu về cấu tạo hai phần trước – sau (nối bởi dải chéo) của dây chằng bên trụ.",
+    "D": "Sai. Nền dây chằng bên quay hòa lẫn với dây chằng vòng của xương quay, không bám trực tiếp vào cổ xương quay."
+   },
+   "general": "Dây chằng bên quay có đỉnh bám vào mỏm trên lồi cầu ngoài xương cánh tay, còn nền của nó hòa lẫn với dây chằng vòng của xương quay chứ không bám trực tiếp vào cổ xương quay (để xương quay tự do xoay).",
+   "key": "Dây chằng bên quay hòa lẫn vào dây chằng vòng (không bám trực tiếp xương quay); dây chằng bên trụ bám mỏm vẹt (phần trước) và bờ trong mỏm khuỷu (phần sau); dây chằng vòng có sụn sợi lót mặt trong.",
+   "note": "Mục 1.5.3. Bao khớp và dây chằng (Khớp khuỷu)."
+  },
+  {
+   "q": "Đối chiếu vị trí giải phẫu của các túi hoạt dịch quanh khớp khuỷu, phát biểu nào sau đây chính xác nhất?",
+   "options": {
+    "A": "Túi hoạt dịch mỏm khuỷu dưới gân nằm giữa da và mặt sau mỏm khuỷu, dễ bị viêm do ma sát nhất.",
+    "B": "Túi hoạt dịch quay trụ nằm trước cơ ngửa, phía trong gân cơ nhị đầu và phía ngoài xương trụ.",
+    "C": "Túi hoạt dịch nhị đầu quay nằm giữa gân cơ cánh tay và mặt trước lồi củ xương trụ.",
+    "D": "Túi hoạt dịch quay trụ nằm giữa cơ duỗi các ngón, cơ ngửa và khớp cánh tay quay, ở phía sau cơ ngửa và phía ngoài gân cơ nhị đầu."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Túi nằm trong mô dưới da và dễ bị viêm do ma sát nhất là túi mỏm khuỷu dưới da; túi mỏm khuỷu dưới gân nằm giữa gân cơ tam đầu và mỏm khuỷu.",
+    "B": "Sai. Bị đảo ngược toàn bộ các mốc liên quan (túi nằm sau cơ ngửa, ngoài gân nhị đầu, trong xương trụ).",
+    "C": "Sai. Túi hoạt dịch nhị đầu quay nằm giữa gân cơ nhị đầu và phần trước của lồi củ xương quay.",
+    "D": "Đúng. Mô tả chính xác vị trí và liên quan của túi hoạt dịch quay trụ theo tài liệu."
+   },
+   "general": "Túi hoạt dịch quay trụ nằm giữa cơ duỗi các ngón, cơ ngửa và khớp cánh tay quay; cụ thể nằm sau cơ ngửa, ngoài gân cơ nhị đầu và trong xương trụ.",
+   "key": "Túi quay trụ: giữa cơ duỗi các ngón – cơ ngửa – khớp cánh tay quay (sau cơ ngửa, ngoài gân nhị đầu); túi nhị đầu quay: giữa gân nhị đầu và phần trước lồi củ quay.",
+   "note": "Mục 1.5.4. Các túi hoạt dịch quanh khớp khuỷu."
+  },
+  {
+   "q": "Nhận định nào sau đây đúng về màng hoạt dịch, cấp máu và chi phối thần kinh của khớp khuỷu?",
+   "options": {
+    "A": "Khớp khuỷu được cấp máu bởi các nhánh bên quay, bên trụ, bên giữa của động mạch cánh tay và các nhánh quặt ngược từ động mạch quay và trụ.",
+    "B": "Thần kinh chi phối cho khớp khuỷu chủ yếu đến từ thần kinh giữa và thần kinh trụ, ít khi từ thần kinh quay.",
+    "C": "Màng hoạt dịch khớp khuỷu tách biệt hoàn toàn với ổ khớp quay trụ gần nhờ dây chằng vòng.",
+    "D": "Ở phía xương cánh tay, màng hoạt dịch chỉ lót hố vẹt và hố khuỷu mà không lót lên hố quay."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 1.5.5 trong tài liệu.",
+    "B": "Sai. Thần kinh cho khớp khuỷu chủ yếu đến từ thần kinh cơ bì và thần kinh quay; các thần kinh giữa và trụ có thể cũng phân nhánh cho khớp.",
+    "C": "Sai. Tài liệu nêu rõ màng hoạt dịch khớp khuỷu liên tục vào khớp quay trụ gần.",
+    "D": "Sai. Màng hoạt dịch lật lên xương cánh tay lót lên cả ba hố: hố quay và hố vẹt ở trước, hố khuỷu ở sau."
+   },
+   "general": "Khớp khuỷu được cấp máu bởi các nhánh bên (bên quay, bên trụ, bên giữa) của động mạch cánh tay kết hợp với các nhánh quặt ngược từ động mạch quay và động mạch trụ.",
+   "key": "Màng hoạt dịch khớp khuỷu liên tục vào khớp quay trụ gần và lót cả 3 hố; TK chủ yếu: cơ bì và quay; ĐM: nhánh bên ĐM cánh tay và nhánh quặt ngược ĐM quay, trụ.",
+   "note": "Mục 1.5.3 và 1.5.5 (Khớp khuỷu)."
+  },
+  {
+   "q": "Về sự phát triển cốt hóa và đặc điểm giải phẫu đầu gần xương đùi, phát biểu nào sau đây không đúng?",
+   "options": {
+    "A": "Cổ xương đùi thực chất là một phần của thân xương, phát triển từ trung tâm cốt hóa nguyên phát.",
+    "B": "Góc nghiêng cổ – thân trung bình khoảng 135 độ, rộng nhất lúc sinh, giảm dần tới tuổi vị thành niên và ở nữ lớn hơn ở nam.",
+    "C": "Chỏm xương đùi có mặt lồi lớn hơn một nửa khối cầu, hướng lên trên, vào trong và hơi ra trước.",
+    "D": "Đỉnh mấu chuyển lớn nằm trên cùng một mặt phẳng nằm ngang với trung tâm chỏm xương đùi và củ mu."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Đúng theo tài liệu: chỏm, mấu chuyển lớn và mấu chuyển bé từ 3 trung tâm cốt hóa thứ phát, còn cổ phát triển từ trung tâm cốt hóa nguyên phát.",
+    "B": "Sai. Góc cổ – thân ở nữ nhỏ hơn, không phải lớn hơn (tránh nhầm với độ nghiêng thân xương đùi ở nữ lớn hơn).",
+    "C": "Đúng theo tài liệu về hình dạng và hướng của chỏm xương đùi (khác với chỏm xương cánh tay chưa đến một nửa khối cầu).",
+    "D": "Đúng theo tài liệu về mốc bề mặt của đỉnh mấu chuyển lớn."
+   },
+   "general": "Góc nghiêng cổ – thân xương đùi ở nữ nhỏ hơn ở nam (còn độ nghiêng của thân xương đùi ở nữ thì lớn hơn do bề ngang chậu hông lớn hơn và xương đùi ngắn hơn).",
+   "key": "Phân biệt: ở nữ, độ nghiêng thân xương đùi lớn hơn, nhưng góc cổ – thân lại nhỏ hơn. Cổ xương đùi cốt hóa từ trung tâm nguyên phát. Chỏm đùi >1/2 khối cầu.",
+   "note": "Mục 2.1. Xương đùi (Đầu gần)."
+  },
+  {
+   "q": "Khi so sánh mặt trước và mặt sau vùng chuyển tiếp cổ – thân xương đùi, nhận định nào sau đây chính xác nhất?",
+   "options": {
+    "A": "Đường gian mấu nằm ở mặt sau cổ xương đùi và mang củ cơ vuông đùi ở hơi trên điểm giữa.",
+    "B": "Hõm dây chằng chỏm nằm ở phía trước và trên trung tâm chỏm xương đùi.",
+    "C": "Mào gian mấu đi từ góc sau trên mấu chuyển lớn xuống dưới và vào trong tới mấu chuyển bé, hơi trên điểm giữa có củ cơ vuông đùi.",
+    "D": "Lồi củ cơ mông nằm ở phía trong mấu chuyển bé, đôi khi lồi rõ nên được gọi là mấu chuyển thứ ba."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Đường gian mấu nằm ở mặt trước cổ xương đùi và không mang củ cơ vuông đùi.",
+    "B": "Sai. Hõm dây chằng chỏm nằm ở sau và dưới trung tâm của chỏm xương đùi.",
+    "C": "Đúng hoàn toàn theo mô tả đầu gần xương đùi trong tài liệu.",
+    "D": "Sai. Lồi củ cơ mông nằm ở phía ngoài mấu chuyển bé và phần dưới mào gian mấu, dưới mấu chuyển lớn."
+   },
+   "general": "Mào gian mấu nằm ở mặt sau, đi từ góc sau trên mấu chuyển lớn xuống dưới và vào trong tới mấu chuyển bé, với củ cơ vuông đùi nằm hơi ở trên điểm giữa của mào.",
+   "key": "Mặt trước: đường gian mấu; Mặt sau: mào gian mấu (có củ cơ vuông đùi hơi trên điểm giữa). Hõm dây chằng chỏm ở sau – dưới trung tâm chỏm. Lồi củ cơ mông ở ngoài mấu chuyển bé.",
+   "note": "Mục 2.1. Xương đùi (Đầu gần)."
+  },
+  {
+   "q": "Nhận định nào sau đây đúng khi mô tả cấu trúc các đường gờ trên thân xương đùi theo tài liệu?",
+   "options": {
+    "A": "Ở phần ba trên mặt sau, đường xoắn hay đường lược liên tiếp ở phía gần với đường gian mấu và ở phía xa với mép trong đường ráp.",
+    "B": "Trục dọc thân xương đùi tạo với đường thẳng đứng một góc khoảng 5 đến 7 độ và lệch 10 độ so với trục dọc xương chày.",
+    "C": "Lồi củ cơ mông liên tiếp ở đầu gần với mấu chuyển bé và ở đầu xa với mép trong đường ráp.",
+    "D": "Mặt khoeo có hình tam giác ở giữa hai đường trên lồi cầu và tạo nên nửa xa của sàn hố khoeo."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng theo mô tả nguyên văn mục thân xương đùi trong tài liệu.",
+    "B": "Sai. Bị tráo đổi hai giá trị góc: trục dọc thân xương đùi tạo với đường thẳng đứng một góc khoảng 10° và lệch đi 5–7° so với trục dọc xương chày.",
+    "C": "Sai. Lồi củ cơ mông liên tiếp ở đầu gần với mấu chuyển lớn và ở đầu xa với mép ngoài đường ráp.",
+    "D": "Sai. Mặt khoeo tạo nên nửa gần (không phải nửa xa) của sàn hố khoeo."
+   },
+   "general": "Theo tài liệu, ở phần ba trên thân xương đùi, đường xoắn hay đường lược liên tiếp ở phía gần với đường gian mấu và ở phía xa với mép trong đường ráp.",
+   "key": "Góc thân đùi với đường đứng = 10°, với trục chày = 5–7°. Mép trong đường ráp nối đường xoắn/lược; mép ngoài nối lồi củ cơ mông. Mặt khoeo tạo nửa gần sàn hố khoeo.",
+   "note": "Mục 2.1. Xương đùi (Thân xương)."
+  },
+  {
+   "q": "Về các chi tiết giải phẫu ở đầu xa xương đùi, phát biểu nào sau đây không đúng?",
+   "options": {
+    "A": "Trên mặt bánh chè, phần tiếp khớp của lồi cầu ngoài rộng hơn phần tiếp khớp của lồi cầu trong.",
+    "B": "Bên dưới mỏm trên lồi cầu ngoài có rãnh cho cơ khoeo, còn ở sau trên mỏm trên lồi cầu trong có củ cơ khép.",
+    "C": "Thành ngoài hố gian lồi cầu mang ấn phẳng ở phía sau trên là chỗ bám đầu gần dây chằng bắt chéo trước.",
+    "D": "Thành trong hố gian lồi cầu mang ấn bám của dây chằng bắt chéo sau nằm ở phía sau hơn nhiều so với ấn của dây chằng bắt chéo trước và có nhiều lỗ mạch."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Đúng theo tài liệu về mặt bánh chè của đầu xa xương đùi.",
+    "B": "Đúng theo tài liệu: dưới mỏm trên lồi cầu ngoài có rãnh cơ khoeo; sau trên mỏm trên lồi cầu trong có củ cơ khép (bám gân cơ khép lớn).",
+    "C": "Đúng theo tài liệu: thành ngoài hố (mặt trong lồi cầu ngoài) có ấn ở phía sau trên cho đầu gần dây chằng bắt chéo trước.",
+    "D": "Sai ở hai điểm: diện bám dây chằng bắt chéo sau nằm ở phía trước hơn nhiều (không phải sau hơn) và cả hai ấn bám đều nhẵn, không có lỗ mạch."
+   },
+   "general": "Thành trong hố gian lồi cầu (mặt ngoài lồi cầu trong) có diện bám đầu gần dây chằng bắt chéo sau nằm ở phía trước hơn nhiều so với ấn dây chằng bắt chéo trước, và cả hai ấn này đều nhẵn, không có lỗ mạch như phần còn lại của hố.",
+   "key": "Hố gian lồi cầu: thành ngoài (sau trên) bám chéo trước; thành trong (trước hơn nhiều) bám chéo sau; cả hai ấn đều nhẵn không lỗ mạch. Mặt bánh chè lồi cầu ngoài rộng hơn.",
+   "note": "Mục 2.1. Xương đùi (Đầu xa)."
+  },
+  {
+   "q": "Khi khảo sát đầu gần và thân xương chày, nhận định nào sau đây là chính xác?",
+   "options": {
+    "A": "Mặt khớp mác để tiếp khớp với chỏm xương mác nằm trên mặt trước ngoài của lồi cầu ngoài xương chày.",
+    "B": "Thân xương chày hẹp nhất ở chỗ nối phần ba giữa và phần ba dưới, còn đường cơ dép ở phần trên mặt sau chạy chếch xuống dưới và vào trong.",
+    "C": "Củ Gerdy nằm ở mặt sau dưới lồi cầu ngoài xương chày và là chỗ bám tận của gân cơ bán màng.",
+    "D": "Lồi củ chày thuộc về đầu gần xương chày vì nằm hoàn toàn ở phía gần của tấm tăng trưởng đầu gần."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Mặt khớp mác nằm trên mặt sau dưới của lồi cầu ngoài xương chày.",
+    "B": "Đúng hoàn toàn theo mục thân xương chày trong tài liệu.",
+    "C": "Sai. Củ Gerdy nằm ở mặt trước ngoài của lồi cầu ngoài xương chày và là chỗ bám của đầu xa dải chậu chày.",
+    "D": "Sai. Tài liệu giải thích rõ lồi củ chày thuộc về thân xương vì một đường đi ngang qua đây ngang mức giới hạn xa của tấm tăng trưởng đầu gần xương chày."
+   },
+   "general": "Thân xương chày hẹp nhất ở chỗ nối các phần ba giữa và dưới, rộng dần về hai đầu; ở phần trên mặt sau có đường cơ dép chạy chếch xuống dưới và vào trong.",
+   "key": "Lồi cầu ngoài xương chày: mặt trước ngoài có củ Gerdy (dải chậu chày), mặt sau dưới có mặt khớp mác. Thân xương hẹp nhất ở chỗ nối 1/3 giữa – 1/3 dưới; đường cơ dép chạy chếch xuống dưới vào trong.",
+   "note": "Mục 2.2. Xương chày (Đầu gần và Thân xương)."
+  },
+  {
+   "q": "Phát biểu nào sau đây không đúng khi mô tả đầu xa xương chày?",
+   "options": {
+    "A": "So với đầu gần, đầu xa xương chày xoay ngoài khoảng 30 độ, gọi là hiện tượng xoắn chày.",
+    "B": "Mặt ngoài đầu xa có khuyết mác hình tam giác, hai bờ của khuyết gặp nhau ở trên tại đầu xa bờ gian cốt.",
+    "C": "Đỉnh mắt cá trong nằm thấp hơn đỉnh mắt cá ngoài và mặt ngoài mắt cá trong có mặt khớp hình tam giác khớp với xương sên.",
+    "D": "Mặt sau đầu xa và mặt sau mắt cá trong có rãnh cho gân cơ chày sau đi qua."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Đúng theo tài liệu: đầu xa xoay ngoài (xoắn chày) khoảng 30° so với đầu gần.",
+    "B": "Đúng theo tài liệu về khuyết mác hình tam giác ở mặt ngoài đầu xa xương chày.",
+    "C": "Sai ở cả hai chi tiết: đỉnh mắt cá trong cao hơn đỉnh mắt cá ngoài, và mặt khớp ở mặt ngoài mắt cá trong có hình liềm (hình tam giác là ở mắt cá ngoài xương mác).",
+    "D": "Đúng theo tài liệu: mặt sau đầu xa có rãnh dọc và mặt sau mắt cá trong có rãnh mắt cá cho gân cơ chày sau."
+   },
+   "general": "Đỉnh mắt cá trong ở cao hơn đỉnh mắt cá ngoài, và mặt ngoài mắt cá trong có mặt khớp hình liềm tiếp khớp với mặt trong xương sên (mặt khớp hình tam giác nằm ở mặt trong mắt cá ngoài).",
+   "key": "Đầu xa xương chày: xoắn ngoài 30°, mặt ngoài có khuyết mác tam giác, mặt ngoài mắt cá trong có diện khớp hình liềm, đỉnh mắt cá trong cao hơn đỉnh mắt cá ngoài.",
+   "note": "Mục 2.2. Xương chày (Đầu xa) và Mục 2.3. Xương mác."
+  },
+  {
+   "q": "Nhận định nào sau đây là chính xác về hình thể và chức năng của xương mác?",
+   "options": {
+    "A": "Xương mác tham gia trực tiếp tiếp khớp với lồi cầu ngoài xương đùi để chia sẻ trọng lực cùng xương chày.",
+    "B": "Thân xương mác có ba mặt là mặt trước, mặt trong và mặt ngoài, được giới hạn bởi các bờ nằm ngay dưới da.",
+    "C": "Ở đầu xa xương mác, hố mắt cá nằm ngay phía trước mặt khớp sên và là nơi có gân các cơ mác đi qua.",
+    "D": "Đỉnh chỏm xương mác nằm khoảng 2 cm dưới khớp gối, và mặt trên trong chỏm có mặt khớp với lồi cầu ngoài xương chày."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Xương mác không tiếp khớp với xương đùi và không trực tiếp chống chịu trọng lực, mà đóng vai trò thanh giằng giúp xương chày chống lực bẻ cong và xoắn.",
+    "B": "Sai. Thân xương mác có ba mặt là trong, ngoài và sau (không có mặt trước) và có các cơ che phủ (chỉ chỏm và mắt cá ngoài sờ/nhìn thấy ngay dưới da).",
+    "C": "Sai. Hố mắt cá nằm ở sau mặt khớp sên (chứa các lỗ mạch), còn gân các cơ mác đi qua rãnh mắt cá ở mặt sau mắt cá ngoài.",
+    "D": "Đúng hoàn toàn theo mô tả đầu gần xương mác trong tài liệu."
+   },
+   "general": "Chỏm xương mác có đỉnh nằm khoảng 2 cm dưới khớp gối và mặt trên trong mang mặt khớp tiếp khớp với mặt khớp mác ở mặt sau dưới lồi cầu ngoài xương chày.",
+   "key": "Xương mác là thanh giằng chống bẻ cong/xoắn; đỉnh chỏm cách khớp gối 2 cm; thân có 3 mặt (trong, ngoài, sau); mắt cá ngoài có diện khớp sên tam giác, sau đó là hố mắt cá (có lỗ mạch), mặt sau có rãnh gân cơ mác.",
+   "note": "Mục 2.3. Xương mác."
+  },
+  {
+   "q": "Về các chi tiết ở đầu xa xương mác và ứng dụng lâm sàng được đề cập trong tài liệu, phát biểu nào sau đây đúng?",
+   "options": {
+    "A": "Ở phía dưới mặt khớp với xương sên của mắt cá ngoài là vùng bám của dây chằng chày mác gian cốt.",
+    "B": "Do có mạch nuôi kém và mảnh khảnh, xương mác không được dùng làm mảnh ghép xương trong phẫu thuật tái tạo.",
+    "C": "Xương mác thường chỉ bị gãy ở vị trí cổ xương mác, hiếm khi gãy ở đoạn cách đầu xa mắt cá ngoài 2 đến 5 cm.",
+    "D": "Mặt trong mắt cá ngoài có mặt khớp với xương sên hình tam giác với đỉnh hướng xuống dưới."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Vùng bám của dây chằng chày mác gian cốt (nơi xương mác tiếp xúc khuyết mác xương chày) nằm ở trên mặt khớp sên, không phải ở dưới.",
+    "B": "Sai. Tài liệu nhấn mạnh xương mác là nguồn cung cấp mảnh ghép xương có mạch nuôi quan trọng (ví dụ tái tạo thân và ngành xương hàm dưới sau cắt bỏ ung thư).",
+    "C": "Sai. Tài liệu nêu rõ xương mác hay bị gãy ở 2–5 cm trên đầu xa mắt cá ngoài.",
+    "D": "Đúng theo mô tả nguyên văn về mắt cá ngoài trong tài liệu."
+   },
+   "general": "Mặt trong mắt cá ngoài xương mác có mặt khớp với xương sên hình tam giác với đỉnh hướng xuống dưới.",
+   "key": "Mắt cá ngoài: mặt khớp sên hình tam giác đỉnh xuống dưới; phía trên nó là vùng bám dây chằng chày mác gian cốt; hay gãy 2–5 cm trên đầu xa mắt cá ngoài; là nguồn mảnh ghép xương có mạch nuôi.",
+   "note": "Mục 2.3. Xương mác."
+  },
+  {
+   "q": "Khi so sánh đặc điểm giải phẫu giữa sụn chêm trong và sụn chêm ngoài của khớp gối, phát biểu nào sau đây đúng?",
+   "options": {
+    "A": "Sụn chêm trong gần như hình tròn và được ngăn cách với dây chằng bên chày bởi gân cơ khoeo.",
+    "B": "Sụn chêm ngoài hình chữ C và có bờ chu vi dính chặt vào dây chằng bên mác.",
+    "C": "Sụn chêm ngoài được ngăn cách với dây chằng bên mác bởi gân cơ khoeo và có dây chằng sụn chêm – đùi sau nối nó cùng dây chằng bắt chéo sau với lồi cầu trong xương đùi.",
+    "D": "Phần sau của hai sụn chêm được nối với nhau bởi dây chằng ngang gối và bờ trong của sụn chêm dày hơn bờ ngoại vi."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Sụn chêm trong hình chữ C và có bờ chu vi dính chặt vào dây chằng bên chày, không bị ngăn cách bởi gân cơ khoeo.",
+    "B": "Sai. Bị tráo đổi với sụn chêm trong: sụn chêm ngoài gần như tròn và không dính vào dây chằng bên mác.",
+    "C": "Đúng hoàn toàn theo mục 2.5.1 về mặt khớp và sụn chêm của khớp gối.",
+    "D": "Sai ở hai điểm: dây chằng ngang gối nối phần trước (không phải phần sau) của hai sụn chêm, và bờ ngoại vi dày hơn (bám vào lớp xơ bao khớp) còn bờ trong mỏng."
+   },
+   "general": "Sụn chêm ngoài gần như tròn, được ngăn cách với dây chằng bên mác bởi gân cơ khoeo, và có dây chằng sụn chêm – đùi sau nối sụn chêm ngoài và dây chằng bắt chéo sau với lồi cầu trong xương đùi.",
+   "key": "Sụn chêm trong: hình chữ C, dính chặt dây chằng bên chày. Sụn chêm ngoài: gần tròn, ngăn cách dây chằng bên mác bởi gân cơ khoeo, có dây chằng sụn chêm – đùi sau. Dây chằng ngang gối nối phần trước hai sụn chêm.",
+   "note": "Mục 2.5.1. Mặt khớp (Khớp gối)."
+  },
+  {
+   "q": "Nhóm túi hoạt dịch nào sau đây bao gồm toàn bộ các túi hoạt dịch có thông thương với ổ hoạt dịch khớp gối theo tài liệu?",
+   "options": {
+    "A": "Túi trên bánh chè, túi trước bánh chè dưới da, túi cơ khoeo và túi cơ bụng chân.",
+    "B": "Túi trên bánh chè, túi dưới bánh chè sâu, túi cơ bụng chân và túi cơ bán màng.",
+    "C": "Túi trên bánh chè, túi cơ khoeo, túi cơ bụng chân và túi cơ bán màng.",
+    "D": "Túi trước bánh chè dưới da, túi dưới bánh chè dưới da, túi dưới bánh chè sâu và túi cơ khoeo."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Túi trước bánh chè dưới da nằm giữa da và mặt trước xương bánh chè, không thông với ổ khớp.",
+    "B": "Sai. Túi dưới bánh chè sâu nằm giữa dây chằng bánh chè và mặt trước xương chày, không thông với ổ khớp.",
+    "C": "Đúng. Liệt kê chính xác cả 4 túi hoạt dịch thông với ổ hoạt dịch khớp gối theo mục 2.5.3.",
+    "D": "Sai. Ba túi đầu tiên (trước bánh chè dưới da, dưới bánh chè dưới da, dưới bánh chè sâu) đều là các túi không thông với ổ khớp."
+   },
+   "general": "Theo tài liệu, có 4 túi hoạt dịch thông với ổ hoạt dịch khớp gối: túi hoạt dịch trên bánh chè (ở trên) và 3 túi ở phía sau gồm túi hoạt dịch cơ khoeo, túi hoạt dịch cơ bụng chân và túi hoạt dịch cơ bán màng.",
+   "key": "4 túi thông ổ khớp gối: trên bánh chè (mở rộng 8 cm trên nền bánh chè), cơ khoeo, cơ bụng chân, cơ bán màng. 3 túi không thông: trước bánh chè dưới da, dưới bánh chè dưới da, dưới bánh chè sâu.",
+   "note": "Mục 2.5.3. Bao khớp (Khớp gối)."
+  },
+  {
+   "q": "Về hệ thống dây chằng của khớp gối, nhận định nào sau đây là không đúng?",
+   "options": {
+    "A": "Dây chằng khoeo chéo là phần mở rộng của gân cơ bán màng, chạy từ mặt sau lồi cầu trong xương chày quặt lên trên và ra ngoài.",
+    "B": "Dây chằng bắt chéo trước là dây to hơn trong hai dây chằng bắt chéo, chạy lên trên, ra trước và vào trong để bám vào lồi cầu trong xương đùi.",
+    "C": "Các dây chằng bên chày và bên mác đều chùng khi gấp cẳng chân và căng khi duỗi cẳng chân.",
+    "D": "Hai dây chằng bắt chéo nằm ở trong bao khớp nhưng nằm ở ngoài ổ hoạt dịch khớp gối."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Đúng theo tài liệu về nguồn gốc và hướng đi của dây chằng khoeo chéo.",
+    "B": "Sai. Đã tráo đổi đặc điểm của dây chằng bắt chéo sau gán cho dây chằng bắt chéo trước.",
+    "C": "Đúng theo tài liệu: các dây chằng bên chùng khi gấp cẳng chân và căng khi duỗi cẳng chân.",
+    "D": "Đúng theo tài liệu: các dây chằng bắt chéo ở trong bao khớp nhưng ở ngoài ổ hoạt dịch."
+   },
+   "general": "Dây chằng bắt chéo trước là dây yếu hơn, chạy từ diện gian lồi cầu trước lên trên, ra sau và ra ngoài để bám vào phần sau mặt trong lồi cầu ngoài xương đùi; mô tả to hơn và bám lồi cầu trong thuộc về dây chằng bắt chéo sau.",
+   "key": "Dây chằng bắt chéo trước: yếu hơn, đi lên trên – ra sau – ra ngoài tới lồi cầu ngoài, căng khi duỗi. Dây chằng bắt chéo sau: to hơn, đi lên trên – ra trước tới lồi cầu trong, căng khi gấp.",
+   "note": "Mục 2.5.4. Các dây chằng (Khớp gối)."
+  },
+  {
+   "q": "Phát biểu nào sau đây đúng nhất về sự vững chắc, cấp máu và chi phối thần kinh của khớp gối?",
+   "options": {
+    "A": "Sự vững chắc của khớp gối phụ thuộc chủ yếu vào cấu trúc lồng khớp xương chặt chẽ, còn cơ tứ đầu chỉ có vai trò thứ yếu.",
+    "B": "Động mạch gối giữa xuyên qua bao sợi của khớp gối để cấp máu cho các dây chằng bắt chéo, màng hoạt dịch và bờ của các sụn chêm.",
+    "C": "Khớp gối chỉ nhận các nhánh thần kinh chi phối từ thần kinh đùi và thần kinh chày.",
+    "D": "Khớp gối chỉ được cấp máu bởi các nhánh gối xuất phát từ động mạch chày trước và động mạch mũ đùi ngoài."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Khớp gối vững chắc nhờ các dây chằng và nhất là nhờ các cơ, trong đó cơ tứ đầu đùi là quan trọng nhất.",
+    "B": "Đúng hoàn toàn theo mục 2.5.6 trong tài liệu.",
+    "C": "Sai. Các nhánh thần kinh chi phối khớp gối đến từ 4 nguồn: thần kinh bịt, thần kinh đùi, thần kinh chày và thần kinh mác chung.",
+    "D": "Sai. Tài liệu nêu khớp gối được cấp máu bởi các nhánh gối của động mạch đùi và động mạch khoeo."
+   },
+   "general": "Động mạch gối giữa xuyên qua bao sợi của khớp gối để cấp máu cho các dây chằng bắt chéo, màng hoạt dịch và bờ của các sụn chêm.",
+   "key": "Khớp gối vững nhất nhờ cơ tứ đầu; ĐM gối giữa xuyên bao sợi nuôi dây chằng bắt chéo, màng hoạt dịch, bờ sụn chêm; 4 thần kinh chi phối: bịt, đùi, chày, mác chung.",
+   "note": "Mục 2.5.5 và 2.5.6 (Khớp gối)."
+  },
+  {
+   "q": "Khi xác định thứ tự và vị trí bám của các cấu trúc trên mặt trên đầu gần xương chày, nhận định nào sau đây chính xác?",
+   "options": {
+    "A": "Dây chằng bắt chéo trước bám vào diện gian lồi cầu trước xương chày, ngay trước chỗ bám của sụn chêm trong.",
+    "B": "Bao xơ khớp gối bám ở phía sau xương đùi vào mặt khoeo và ở phía dưới bám vào đường cơ dép xương chày.",
+    "C": "Diện gian lồi cầu sau là nơi bám của đầu xa dây chằng bắt chéo trước và đầu gần dây chằng bánh chè.",
+    "D": "Lồi gian lồi cầu ngăn cách mặt trên hai lồi cầu xương chày và bị một rãnh tách đôi thành củ gian lồi cầu trong và củ gian lồi cầu ngoài."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Theo mục 2.5.4.2, dây chằng bắt chéo trước bám vào diện gian lồi cầu trước xương chày, ngay sau (không phải ngay trước) chỗ bám của sụn chêm trong.",
+    "B": "Sai. Bao xơ khớp gối bám ở trên vào xương đùi ngay phía gần bờ mặt khớp các lồi cầu và đường gian lồi cầu ở phía sau; ở dưới bám vào các bờ mặt khớp của xương chày.",
+    "C": "Sai. Diện gian lồi cầu sau là nơi bám của đầu xa dây chằng bắt chéo sau; dây chằng bánh chè bám vào lồi củ chày ở mặt trước.",
+    "D": "Đúng theo mô tả nguyên văn mục 2.2 đầu gần xương chày."
+   },
+   "general": "Mặt trên hai lồi cầu xương chày được ngăn cách nhau bằng lồi gian lồi cầu, và lồi này bị một rãnh tách đôi thành củ gian lồi cầu trong và củ gian lồi cầu ngoài.",
+   "key": "Lồi gian lồi cầu tách đôi thành củ trong và củ ngoài; dây chằng bắt chéo trước bám diện gian lồi cầu trước ngay sau chỗ bám sụn chêm trong; dây chằng bắt chéo sau bám diện gian lồi cầu sau.",
+   "note": "Mục 2.2. Xương chày (Đầu gần), Mục 2.5.3 và 2.5.4.2 (Khớp gối)."
+  },
+  {
+   "q": "Một người đàn ông 58 tuổi bị ngã đập vai phải xuống nền cứng. Chụp phim X-quang cho thấy đường gãy ngang đi qua chỗ tiếp nối giữa đầu gần và thân xương cánh tay, ngay dưới củ lớn và củ bé. Khám lâm sàng ghi nhận bệnh nhân yếu rõ động tác giạng cánh tay từ 15 đến 90 độ và giảm cảm giác vùng da mặt ngoài phần trên cánh tay. Thần kinh nào sau đây nhiều khả năng bị tổn thương nhất?",
+   "options": {
+    "A": "Thần kinh quay.",
+    "B": "Thần kinh cơ bì.",
+    "C": "Thần kinh trên vai.",
+    "D": "Thần kinh nách."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Thần kinh quay nằm trong rãnh thần kinh quay ở giữa thân xương cánh tay, thường tổn thương khi gãy 1/3 giữa thân xương dưới chỗ bám cơ delta, gây yếu duỗi cổ tay và các ngón.",
+    "B": "Sai. Thần kinh cơ bì chi phối các cơ vùng cánh tay trước (gấp khuỷu) và cảm giác mặt ngoài cẳng tay, không giải thích biểu hiện yếu giạng vai và tê vùng cơ delta.",
+    "C": "Sai. Thần kinh trên vai đi qua khuyết trên vai chi phối cơ trên gai (khởi phát giạng 0–15 độ) và cơ dưới gai, không chi phối cảm giác da mặt ngoài cánh tay và ít liên quan trực tiếp cổ phẫu thuật.",
+    "D": "Đúng. Thần kinh nách liên quan mật thiết với cổ phẫu thuật xương cánh tay, chi phối vận động cơ delta và cảm giác vùng da mặt ngoài phần trên cánh tay."
+   },
+   "general": "Vị trí gãy nằm tại cổ phẫu thuật xương cánh tay (nơi tiếp nối đầu gần với thân xương). Gãy đầu gần thân xương/cổ phẫu thuật dễ làm tổn thương thần kinh nách chạy vòng quanh cổ phẫu thuật, gây yếu cơ delta (giạng cánh tay 15–90 độ) và mất cảm giác vùng da phủ cơ delta.",
+   "key": "Gãy cổ phẫu thuật / đầu gần thân xương cánh tay → tổn thương thần kinh nách → yếu cơ delta (giạng 15–90°) và tê vùng da mặt ngoài vai.",
+   "note": "Từ file: Mục 1.1 (cổ phẫu thuật dễ gãy; gãy đầu gần thân xương có thể làm tổn thương thần kinh nách). Bổ sung ngoài file: chức năng vận động cơ delta (giạng 15–90°) và vùng cảm giác da của thần kinh nách."
+  },
+  {
+   "q": "Một thanh niên 24 tuổi bị tai nạn xe máy, chụp phim xác định gãy chéo xoắn ở đoạn giữa thân xương cánh tay trái, ngay dưới lồi củ delta. Khám thấy bệnh nhân không thể duỗi cổ tay và không duỗi được các khớp bàn ngón tay bên trái, nhưng vẫn còn khả năng duỗi khuỷu dù hơi yếu. Cấu trúc mạch máu nào sau đây đi cùng thần kinh bị tổn thương tại rãnh xương ở vị trí gãy này?",
+   "options": {
+    "A": "Động mạch bên trụ trên.",
+    "B": "Động mạch mũ cánh tay sau.",
+    "C": "Động mạch cánh tay sâu.",
+    "D": "Động mạch quặt ngược quay."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Động mạch bên trụ trên đi cùng thần kinh trụ dọc mặt trong cánh tay xuống sau mỏm trên lồi cầu trong.",
+    "B": "Sai. Động mạch mũ cánh tay sau đi cùng thần kinh nách quanh cổ phẫu thuật xương cánh tay, ở cao hơn vị trí gãy giữa thân xương.",
+    "C": "Đúng. Tài liệu nêu rõ rãnh thần kinh quay ở mặt sau thân xương cánh tay là nơi thần kinh quay cùng động mạch cánh tay sâu đi qua.",
+    "D": "Sai. Động mạch quặt ngược quay nằm ở vùng khớp khuỷu (phía ngoài đầu xa), không đi trong rãnh thần kinh quay ở thân xương."
+   },
+   "general": "Gãy giữa thân xương cánh tay dưới chỗ bám cơ delta làm tổn thương thần kinh quay đi trong rãnh thần kinh quay ở mặt sau thân xương (gây liệt nhóm cơ duỗi cổ tay và ngón tay nhưng thường còn giữ các nhánh cho cơ tam đầu tách ra ở trên cao). Đi cùng thần kinh quay trong rãnh này là động mạch cánh tay sâu.",
+   "key": "Rãnh thần kinh quay ở mặt sau giữa thân xương cánh tay chứa thần kinh quay và động mạch cánh tay sâu; gãy vị trí này gây bàn tay rủ (mất duỗi cổ tay và các khớp bàn ngón).",
+   "note": "Từ file: Mục 1.1 (rãnh thần kinh quay có thần kinh quay cùng động mạch cánh tay sâu đi qua; gãy giữa thân xương dưới chỗ bám cơ delta có thể tổn thương thần kinh quay). Bổ sung ngoài file: biểu hiện lâm sàng liệt thần kinh quay (mất duỗi cổ tay, khớp bàn ngón nhưng còn nhánh cho cơ tam đầu tách ở trên)."
+  },
+  {
+   "q": "Một bé trai 7 tuổi ngã từ xà đơn trong tư thế chống bàn tay xuống đất. Phim X-quang cho thấy gãy trên lồi cầu xương cánh tay phải với đoạn gãy phía gần di lệch mạnh ra trước. Khi thăm khám cấp cứu, bác sĩ cần đặc biệt kiểm tra mạch quay và cảm giác mặt gan các ngón 1, 2, 3 vì đoạn gãy phía gần có nguy cơ cao làm tổn thương cặp cấu trúc nào sau đây?",
+   "options": {
+    "A": "Động mạch trụ và thần kinh trụ.",
+    "B": "Động mạch cánh tay sâu và thần kinh quay.",
+    "C": "Động mạch cánh tay và thần kinh giữa.",
+    "D": "Động mạch quay và thần kinh cơ bì."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Thần kinh trụ chạy sau mỏm trên lồi cầu trong, chi phối ngón út và nửa trong ngón nhẫn; động mạch trụ tách ra ở dưới hố khuỷu.",
+    "B": "Sai. Động mạch cánh tay sâu và thần kinh quay nằm ở mặt sau giữa thân xương cánh tay, không phải cặp cấu trúc chính bị đầu gãy gần đe dọa khi di lệch ra trước ở gãy trên lồi cầu (và không chi phối mặt gan các ngón 1–3).",
+    "C": "Đúng. Tài liệu khẳng định ở trẻ em hay gặp gãy trên lồi cầu và đầu gãy phía gần đôi khi có thể làm tổn thương động mạch cánh tay hoặc thần kinh giữa.",
+    "D": "Sai. Thần kinh cơ bì chi phối mặt ngoài cẳng tay chứ không chi phối mặt gan các ngón tay; động mạch quay tách ra ở dưới mức gãy trên lồi cầu."
+   },
+   "general": "Ở trẻ em hay gặp gãy trên lồi cầu xương cánh tay; đầu gãy phía gần di lệch ra trước có thể chọc hoặc chèn ép trực tiếp vào động mạch cánh tay (gây giảm hoặc mất mạch quay) và thần kinh giữa (gây rối loạn cảm giác mặt gan các ngón 1, 2, 3 và nửa ngoài ngón 4).",
+   "key": "Gãy trên lồi cầu xương cánh tay ở trẻ em: đầu gãy phía gần dễ làm tổn thương động mạch cánh tay và thần kinh giữa.",
+   "note": "Từ file: Mục 1.1 (gãy trên lồi cầu hay gặp ở trẻ em, đầu gãy phía gần có thể làm tổn thương động mạch cánh tay hoặc thần kinh giữa). Bổ sung ngoài file: biểu hiện mạch quay yếu và vùng cảm giác mặt gan ngón 1–3 của thần kinh giữa."
+  },
+  {
+   "q": "Một nam sinh 13 tuổi ngã chống bàn tay xuống sân trong tư thế cẳng tay duỗi thẳng, tạo ra cử động giạng cẳng tay bất thường rất mạnh tại khớp khuỷu. Sau ngã, em đau chói mặt trong khuỷu kèm tê bì ngón út và nửa trong ngón nhẫn, yếu động tác khép các ngón tay. Cơ chế giải phẫu nào sau đây giải thích chính xác nhất tình trạng này?",
+   "options": {
+    "A": "Lực kéo của dây chằng bên quay làm gãy chỏm xương quay và chèn ép thần kinh quay.",
+    "B": "Rách gân cơ tam đầu làm vỡ mỏm khuỷu và đụng dập thần kinh trụ tại hố khuỷu.",
+    "C": "Trật chỏm xương quay ra khỏi dây chằng vòng gây căng giãn thần kinh giữa ở phía trước khuỷu.",
+    "D": "Lực kéo trên dây chằng bên trụ làm bứt tách mỏm trên lồi cầu trong chưa cốt hóa hoàn toàn, gây tổn thương thần kinh trụ đi ở phía sau mỏm này."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Giạng cẳng tay bất thường làm căng mặt trong (dây chằng bên trụ), không gây lực kéo trên dây chằng bên quay; tê ngón út là dấu hiệu của thần kinh trụ.",
+    "B": "Sai. Thần kinh trụ nằm trong rãnh sau mỏm trên lồi cầu trong, không nằm trong hố khuỷu; cơ chế chấn thương cũng không phải do co giật cơ tam đầu.",
+    "C": "Sai. Trật chỏm quay ở mặt ngoài khuỷu không giải thích triệu chứng tổn thương thần kinh trụ (tê ngón út, yếu khép ngón).",
+    "D": "Đúng. Kết hợp chính xác mốc tuổi cốt hóa (nam 16 tuổi, nữ 14 tuổi), vai trò lực kéo dây chằng bên trụ và đường đi thần kinh trụ sau mỏm trên lồi cầu trong."
+   },
+   "general": "Ở nam giới dưới 16 tuổi (nữ dưới 14 tuổi), mỏm trên lồi cầu trong chưa dính hoàn toàn vào đầu xa xương cánh tay. Cử động giạng cẳng tay bất thường làm căng mạnh dây chằng bên trụ, bứt tách mỏm trên lồi cầu trong và làm tổn thương thần kinh trụ chạy trong rãnh ở mặt sau mỏm này (gây tê ngón út, nửa trong ngón nhẫn và yếu khép ngón).",
+   "key": "Mỏm trên lồi cầu trong dính vào đầu xa ở 14 tuổi (nữ) và 16 tuổi (nam). Giạng khuỷu quá mức ở trẻ nhỏ → dây chằng bên trụ bứt mỏm trên lồi cầu trong → tổn thương thần kinh trụ.",
+   "note": "Từ file: Mục 1.1 (rãnh thần kinh trụ sau mỏm trên lồi cầu trong) và Mục 1.5.6 (bứt tách mỏm trên lồi cầu trong trước 14 tuổi ở nữ và 16 tuổi ở nam do dây chằng bên trụ kéo). Bổ sung ngoài file: triệu chứng tê ngón út, nửa trong ngón nhẫn và yếu khép ngón do tổn thương thần kinh trụ."
+  },
+  {
+   "q": "Một phụ nữ 62 tuổi trượt chân ngã chống bàn tay xuống đất. Khi thăm khám cổ tay phải, bác sĩ sờ nắn hai mốc xương ở bờ ngoài và bờ trong cổ tay, nhận thấy mỏm xương ở phía ngoài nằm ở mức cao hơn (gần khuỷu hơn) so với mỏm xương ở phía trong. Nhận định nào sau đây về mối liên quan giải phẫu bình thường và tổn thương hiện tại là đúng nhất?",
+   "options": {
+    "A": "Bình thường mỏm trâm quay nằm cao hơn mỏm trâm trụ 1 cm, nên đây là dấu hiệu của gãy đầu xa xương trụ.",
+    "B": "Bình thường mỏm trâm trụ nằm cao hơn mỏm trâm quay khoảng 1 cm, nên việc mỏm trâm quay nằm cao hơn gợi ý gãy đầu dưới xương quay có di lệch ngắn trục.",
+    "C": "Bình thường hai mỏm trâm nằm ngang mức nhau tuyệt đối, nên dấu hiệu này chỉ xuất hiện khi trật khớp quay trụ gần.",
+    "D": "Dấu hiệu này chứng tỏ xương trụ đã tiếp khớp trực tiếp với xương thuyền do rách đĩa khớp cổ tay."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Đảo ngược tương quan giải phẫu bình thường giữa hai mỏm trâm.",
+    "B": "Đúng. Tài liệu nêu rõ mỏm trâm trụ sờ thấy ở trên mỏm trâm quay khoảng 1 cm, và khi đầu dưới xương quay bị gãy sẽ làm cho mỏm trâm quay cao hơn mỏm trâm trụ.",
+    "C": "Sai. Hai mỏm trâm không ngang mức nhau ở người bình thường và dấu hiệu này đặc trưng cho gãy đầu dưới xương quay, không phải trật khớp quay trụ gần.",
+    "D": "Sai. Xương thuyền tiếp khớp với diện ngoài hình tam giác của mặt xa xương quay, không tiếp khớp với xương trụ."
+   },
+   "general": "Ở người bình thường, mỏm trâm trụ nằm cao hơn (gần hơn) mỏm trâm quay khoảng 1 cm. Khi bị gãy đầu dưới xương quay (làm ngắn chiều dài xương quay), mỏm trâm quay bị đẩy lên cao hơn mỏm trâm trụ.",
+   "key": "Bình thường mỏm trâm trụ cao hơn mỏm trâm quay ~1 cm. Khi gãy đầu dưới xương quay, mỏm trâm quay bị đẩy lên cao hơn mỏm trâm trụ.",
+   "note": "Từ file: Mục 1.2 (gãy đầu dưới xương quay làm mỏm trâm quay cao hơn mỏm trâm trụ) và Mục 1.3 (mỏm trâm trụ sờ thấy ở trên mỏm trâm quay khoảng 1 cm). Bổ sung ngoài file: cơ chế ngã chống bàn tay gây gãy ngắn trục đầu xa xương quay."
+  },
+  {
+   "q": "Một bệnh nhân nam 30 tuổi bị chấn thương vùng khuỷu sau ngã xe đạp. Bác sĩ kiểm tra ba mốc xương dưới da gồm mỏm trên lồi cầu trong, mỏm trên lồi cầu ngoài và đỉnh mỏm khuỷu. Khi khuỷu gấp 90 độ, ba mốc này không còn tạo thành hình tam giác cân như bên lành mà mỏm khuỷu bị nhô lùi hẳn ra sau và lên trên. Kiến thức giải phẫu nào sau đây là cơ sở của nghiệm pháp thăm khám này?",
+   "options": {
+    "A": "Ở người bình thường, ba mốc xương này tạo thành một đường thẳng khi gấp khuỷu 90 độ và tạo thành tam giác cân khi duỗi thẳng khuỷu.",
+    "B": "Đỉnh mỏm khuỷu nằm trong hố vẹt khi gấp khuỷu 90 độ nên không thể sờ thấy từ phía sau.",
+    "C": "Sự thay đổi hình dạng tam giác này xảy ra trong gãy trên lồi cầu xương cánh tay nhưng vẫn luôn giữ nguyên khi trật khớp khuỷu ra sau.",
+    "D": "Ở người bình thường, khi cẳng tay duỗi thì mỏm khuỷu nằm gần đường nối hai mỏm trên lồi cầu, còn khi gấp thì mỏm khuỷu đi xuống tạo thành tam giác cân với hai mỏm trên lồi cầu."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Bị đảo ngược hoàn toàn giữa hai tư thế duỗi và gấp khuỷu.",
+    "B": "Sai. Đỉnh mỏm khuỷu nằm trong hố khuỷu ở mặt sau khi duỗi, và mặt sau mỏm khuỷu nằm ngay dưới da nên luôn sờ thấy rõ; hố vẹt tiếp nhận mỏm vẹt.",
+    "C": "Sai. Trong gãy trên lồi cầu xương cánh tay, cả khối lồi cầu và mỏm khuỷu di lệch cùng nhau nên tam giác cân thường vẫn bảo tồn; ngược lại, trật khớp khuỷu ra sau mới làm phá vỡ tam giác cân.",
+    "D": "Đúng. Phản ánh chính xác quy luật tương quan ba mốc xương khuỷu trong tài liệu và giá trị phân biệt chấn thương tại khớp khuỷu."
+   },
+   "general": "Ở người bình thường, khi cẳng tay duỗi, mỏm khuỷu nằm gần đường nối hai mỏm trên lồi cầu; khi cẳng tay gấp, mỏm khuỷu đi xuống để ba mốc tạo thành một tam giác cân. Trong trật khớp khuỷu ra sau (hoặc gãy mỏm khuỷu di lệch), tương quan của ba mốc này bị đảo lộn.",
+   "key": "Duỗi khuỷu → 3 mốc thẳng hàng; Gấp khuỷu → 3 mốc tạo tam giác cân. Phá vỡ tam giác cân gợi ý trật khớp khuỷu hoặc gãy nội khớp/mỏm khuỷu, giúp phân biệt với gãy trên lồi cầu.",
+   "note": "Từ file: Mục 1.3 (tương quan mỏm khuỷu với hai mỏm trên lồi cầu khi duỗi và gấp; mặt sau mỏm khuỷu nằm ngay dưới da). Bổ sung ngoài file: ứng dụng lâm sàng phân biệt trật khớp khuỷu với gãy trên lồi cầu."
+  },
+  {
+   "q": "Một vận động viên bóng ném 21 tuổi đang ở tư thế giơ cao tay chuẩn bị ném bóng thì bị đối thủ kéo giật mạnh cánh tay làm xương cánh tay bị duỗi và xoay ngoài quá mức. Bệnh nhân lập tức đau dữ dội, mất tròn vai và giữ tay hơi giạng. Tổn thương giải phẫu nào sau đây là hậu quả trực tiếp thường gặp nhất của cơ chế chấn thương này?",
+   "options": {
+    "A": "Chỏm xương cánh tay trượt lên trên làm đứt dây chằng cùng quạ và vỡ mỏm cùng vai.",
+    "B": "Đứt đơn thuần dây chằng ngang cánh tay làm gân đầu dài cơ nhị đầu trượt vào trong ổ khớp.",
+    "C": "Chỏm xương cánh tay trượt ra sau làm đứt dây chằng quạ cánh tay và gãy củ lớn xương cánh tay.",
+    "D": "Chỏm xương cánh tay trượt ra trước làm sụn viền ổ chảo và bao khớp bị bứt khỏi bờ viền phía trước của ổ chảo."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Phía trên khớp vai có cung cùng quạ rất vững chắc ngăn chỏm trật lên trên, cơ chế duỗi – xoay ngoài không đẩy chỏm lên trên.",
+    "B": "Sai. Đứt dây chằng ngang cánh tay làm bán trật gân đầu dài cơ nhị đầu ra khỏi rãnh gian củ, không gây biến dạng mất tròn vai của trật khớp vai.",
+    "C": "Sai. Trật khớp vai ra sau hiếm gặp hơn và thường liên quan đến tư thế khép – xoay trong (như co giật, điện giật), không phải duỗi – xoay ngoài quá mức.",
+    "D": "Đúng. Hoàn toàn phù hợp với cơ chế và tổn thương giải phẫu của trật khớp vai ra trước được trình bày trong tài liệu."
+   },
+   "general": "Cơ chế duỗi và xoay ngoài quá mức xương cánh tay (thường kèm giạng) là cơ chế kinh điển gây trật khớp vai ra trước. Khi chỏm xương cánh tay trượt ra trước, nó làm bứt sụn viền ổ chảo và bao khớp khỏi bờ viền phía trước của ổ chảo.",
+   "key": "Duỗi + xoay ngoài quá mức → trật khớp vai ra trước → chỏm trượt ra trước bứt sụn viền ổ chảo và bao khớp khỏi bờ trước ổ chảo.",
+   "note": "Từ file: Mục 1.4.8 (trật khớp vai ra trước do duỗi và xoay ngoài quá mức; chỏm trượt ra trước làm bứt sụn viền ổ chảo và bao khớp khỏi bờ trước ổ chảo). Bổ sung ngoài file: dấu hiệu lâm sàng mất tròn vai và tư thế giữ tay khi trật khớp vai ra trước."
+  },
+  {
+   "q": "Một vận động viên bơi lội 34 tuổi đau vai phải kéo dài và yếu động tác khởi phát giạng cánh tay. Bác sĩ chỉ định chụp khớp vai có bơm thuốc cản quang trực tiếp vào trong ổ hoạt dịch khớp ổ chảo cánh tay. Kết quả ghi nhận thuốc cản quang thoát lên khoang rộng nằm ngay dưới cơ delta và cung cùng quạ. Dấu hiệu này chứng tỏ bệnh nhân đã bị tổn thương nào sau đây?",
+   "options": {
+    "A": "Rách toàn phần đai xoay (đặc biệt gân cơ trên gai) kèm rách bao khớp làm ổ khớp thông với túi hoạt dịch dưới mỏm cùng vai.",
+    "B": "Tăng kích thước sinh lý của lỗ dưới mỏm quạ nối ổ khớp với túi hoạt dịch dưới vai.",
+    "C": "Rách màng hoạt dịch bọc quanh gân đầu dài cơ nhị đầu trong rãnh gian củ.",
+    "D": "Đứt dây chằng ổ chảo cánh tay dưới làm thuốc cản quang tràn vào ngách nách."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng. Tài liệu nêu rõ túi hoạt dịch dưới mỏm cùng vai bình thường không thông với ổ khớp vai, và rách đai xoay kèm rách bao khớp sẽ làm ổ khớp thông với túi này.",
+    "B": "Sai. Lỗ dưới mỏm quạ thông với túi hoạt dịch dưới vai nằm ở phía trước (giữa gân cơ dưới vai và cổ xương vai), không nằm dưới cung cùng quạ và cơ delta.",
+    "C": "Sai. Bao hoạt dịch gân đầu dài cơ nhị đầu vốn thông với ổ khớp dọc theo rãnh gian củ ở mặt trước xương cánh tay, không đổ vào khoang dưới cơ delta – cung cùng quạ.",
+    "D": "Sai. Đứt dây chằng ổ chảo cánh tay dưới gây thoát thuốc xuống phía dưới về phía hố nách, không tràn lên khoang dưới mỏm cùng vai."
+   },
+   "general": "Bình thường túi hoạt dịch dưới mỏm cùng vai (nằm giữa cung cùng quạ, cơ delta ở nông và gân cơ trên gai, bao khớp ở sâu) không thông với ổ khớp vai. Khi bệnh nhân bị rách đai xoay kèm rách bao khớp, thuốc cản quang bơm vào ổ khớp sẽ tràn trực tiếp lên túi hoạt dịch dưới mỏm cùng vai.",
+   "key": "Bình thường chỉ túi hoạt dịch dưới vai thông ổ khớp vai; thấy thuốc cản quang từ ổ khớp lên túi hoạt dịch dưới mỏm cùng vai là dấu hiệu kinh điển của rách đai xoay kèm rách bao khớp.",
+   "note": "Từ file: Mục 1.4.6 (vị trí và tính không thông của túi hoạt dịch dưới mỏm cùng vai) và Mục 1.4.8 (rách đai xoay kèm rách bao khớp làm ổ khớp thông với túi dưới mỏm cùng vai). Bổ sung ngoài file: nguyên lý chụp khớp có thuốc cản quang và vai trò cơ trên gai khởi phát giạng vai."
+  },
+  {
+   "q": "Một bệnh nhân nam 26 tuổi than phiền cảm giác lỏng khớp vai phía trước sau nhiều lần chơi bóng chuyền. Khi khám chuyên biệt để đánh giá độ vững mặt trước khớp vai ở tư thế cánh tay giạng khoảng 45 độ đến 60 độ, bác sĩ ghi nhận chỏm xương cánh tay trượt ra trước bất thường rõ rệt. Dây chằng nội tại nào của bao khớp vai chịu trách nhiệm chính giữ vững mặt trước ở tầm góc giạng này?",
+   "options": {
+    "A": "Dây chằng ổ chảo cánh tay trên.",
+    "B": "Dây chằng quạ cánh tay.",
+    "C": "Dây chằng ổ chảo cánh tay giữa.",
+    "D": "Dây chằng ngang cánh tay."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Dây chằng ổ chảo cánh tay trên nhỏ hơn, đi từ củ trên ổ chảo tới đỉnh củ bé, không phải dây chằng chính giữ vững mặt trước khi giạng 45–60 độ.",
+    "B": "Sai. Dây chằng quạ cánh tay là dây chằng khỏe tăng cường cho phần trên bao khớp (không phải mặt trước khi giạng 45–60°).",
+    "C": "Đúng. Tài liệu ghi cụ thể dây chằng ổ chảo cánh tay giữa giữ vững mặt trước lúc giạng 45° và 60°.",
+    "D": "Sai. Dây chằng ngang cánh tay chỉ giữ gân đầu dài cơ nhị đầu trong rãnh gian củ, không giữ vững mặt trước khớp ổ chảo cánh tay."
+   },
+   "general": "Trong ba dây chằng ổ chảo cánh tay (là các dây chằng nội tại tăng cường mặt trước và dưới bao khớp vai), dây chằng ổ chảo cánh tay giữa có thể rộng tới 2 cm và dày tới 4 mm, đảm nhiệm vai trò giữ vững mặt trước khớp vai lúc cánh tay giạng 45 độ và 60 độ.",
+   "key": "Dây chằng ổ chảo cánh tay giữa rộng tới 2 cm, dày tới 4 mm, giữ vững mặt trước khớp vai lúc giạng 45° và 60°.",
+   "note": "Từ file: Mục 1.4.5 (đặc điểm và chức năng giữ vững mặt trước lúc giạng 45° và 60° của dây chằng ổ chảo cánh tay giữa). Bổ sung ngoài file: thăm khám lâm sàng mất vững khớp vai phía trước theo góc giạng."
+  },
+  {
+   "q": "Một thợ sơn 48 tuổi thường xuyên phải giơ tay quá đầu làm việc, đến khám vì đau vùng vai phải khi giạng cánh tay, đặc biệt đau tăng ở tầm giữa của động tác giạng. Khám nghi ngờ tình trạng viêm và chèn ép gân cơ trên gai cùng túi hoạt dịch dưới mỏm cùng vai khi chúng trượt qua ngay bên dưới một vòm xương – dây chằng chắn phía trên chỏm xương cánh tay. Vòm cấu trúc này được tạo thành bởi những thành phần nào?",
+   "options": {
+    "A": "Mỏm quạ, đầu ngoài xương đòn và dây chằng quạ đòn.",
+    "B": "Gai vai, củ lớn xương cánh tay và dây chằng quạ cánh tay.",
+    "C": "Mỏm quạ, mỏm cùng vai và dây chằng cùng quạ.",
+    "D": "Ổ chảo xương vai, viền ổ chảo và dây chằng ổ chảo cánh tay trên."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Dây chằng quạ đòn nối mỏm quạ với xương đòn để giữ khớp cùng đòn, không tạo thành vòm chắn ngay trên gân cơ trên gai.",
+    "B": "Sai. Dây chằng quạ cánh tay tăng cường phần trên bao khớp và bám vào cổ giải phẫu, không phải thành phần tạo cung cùng quạ.",
+    "C": "Đúng. Tài liệu mô tả rõ cung cùng quạ gồm mỏm quạ, mỏm cùng và dây chằng cùng quạ, với gân cơ trên gai đi bên dưới và ngăn cách bởi túi hoạt dịch dưới mỏm cùng vai.",
+    "D": "Sai. Các cấu trúc này thuộc mặt khớp và bao khớp phía trong – trước, không tạo vòm phía trên ngăn chỏm trật lên trên."
+   },
+   "general": "Cung cùng quạ chắn ở phía trên chỏm xương cánh tay, ngăn không cho chỏm trật lên trên, được tạo nên bởi mỏm quạ, mỏm cùng vai và dây chằng cùng quạ. Gân cơ trên gai và túi hoạt dịch dưới mỏm cùng vai đi ngay dưới cung này nên dễ bị chèn ép khi giạng vai lặp đi lặp lại.",
+   "key": "Cung cùng quạ = mỏm quạ + mỏm cùng vai + dây chằng cùng quạ, chắn trên chỏm xương cánh tay; gân cơ trên gai và túi hoạt dịch dưới mỏm cùng vai nằm ngay dưới cung này.",
+   "note": "Từ file: Mục 1.4.6 (cấu tạo cung cùng quạ, vị trí gân cơ trên gai và túi hoạt dịch dưới mỏm cùng vai). Bổ sung ngoài file: cơ chế lâm sàng hội chứng chèn ép dưới mỏm cùng khi lao động giơ tay quá đầu."
+  },
+  {
+   "q": "Một người chơi quần vợt phong trào 36 tuổi đến khám vì đau âm ỉ vùng ngoài khớp khuỷu phải suốt 3 tuần. Bệnh nhân cho biết cơn đau xuất hiện rõ nhất mỗi khi thực hiện cú đánh ve trái với động tác duỗi mạnh cổ tay lặp đi lặp lại trong khi cẳng tay đang ở tư thế sấp. Cấu trúc túi hoạt dịch nào sau đây nhiều khả năng bị viêm nhất trong tình huống này?",
+   "options": {
+    "A": "Túi hoạt dịch quay trụ.",
+    "B": "Túi hoạt dịch mỏm khuỷu dưới gân.",
+    "C": "Túi hoạt dịch mỏm khuỷu dưới da.",
+    "D": "Túi hoạt dịch nhị đầu quay."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng. Hoàn toàn khớp với cơ chế bệnh sinh của viêm túi hoạt dịch quay trụ được nêu rõ trong tài liệu.",
+    "B": "Sai. Túi hoạt dịch mỏm khuỷu dưới gân nằm giữa gân cơ tam đầu và mỏm khuỷu ở mặt sau, liên quan động tác duỗi khuỷu quá mức.",
+    "C": "Sai. Túi hoạt dịch mỏm khuỷu dưới da nằm ở mặt sau khuỷu và thường viêm do tỳ đè, ma sát trực tiếp lên mỏm khuỷu.",
+    "D": "Sai. Viêm túi hoạt dịch nhị đầu quay gây đau ở mặt trước sâu vùng khuỷu khi cẳng tay gấp và ngửa."
+   },
+   "general": "Túi hoạt dịch quay trụ nằm giữa cơ duỗi các ngón, cơ ngửa và khớp cánh tay quay. Viêm túi này xảy ra điển hình trong động tác duỗi mạnh cổ tay hoặc duỗi cổ tay lặp đi lặp lại khi cẳng tay ở tư thế sấp, như khi đánh cú ve trái trong môn quần vợt.",
+   "key": "Duỗi mạnh cổ tay lặp lại khi cẳng tay sấp (cú ve trái quần vợt) → viêm túi hoạt dịch quay trụ (giữa cơ duỗi các ngón, cơ ngửa và khớp cánh tay quay).",
+   "note": "Từ file: Mục 1.5.4 (vị trí và cơ chế viêm túi hoạt dịch quay trụ trong cú ve trái đánh tennis). Bổ sung ngoài file: biểu hiện đau vùng ngoài khuỷu trong bệnh cảnh thể thao."
+  },
+  {
+   "q": "Một công nhân cơ khí 41 tuổi thường xuyên phải dùng tua vít vặn ốc mạnh bằng tay phải, đến khám vì đau sâu ở hố khuỷu phía trước ngoài. Khi thăm khám, cơn đau tái xuất hiện dữ dội mỗi khi bệnh nhân thực hiện động tác gấp khuỷu kết hợp ngửa cẳng tay có kháng lực. Siêu âm phát hiện một túi dịch viêm nằm kẹp giữa gân cơ nhị đầu cánh tay và phần trước lồi củ xương quay. Chẩn đoán giải phẫu phù hợp nhất là viêm cấu trúc nào?",
+   "options": {
+    "A": "Túi hoạt dịch mỏm khuỷu dưới gân.",
+    "B": "Túi hoạt dịch quay trụ.",
+    "C": "Túi hoạt dịch nhị đầu quay.",
+    "D": "Màng hoạt dịch khớp cánh tay trụ."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Túi này nằm ở mặt sau khuỷu giữa gân cơ tam đầu và mỏm khuỷu, không liên quan động tác ngửa cẳng tay.",
+    "B": "Sai. Túi hoạt dịch quay trụ nằm sau cơ ngửa và ngoài gân cơ nhị đầu, đau tăng khi duỗi cổ tay ở tư thế cẳng tay sấp.",
+    "C": "Đúng. Tài liệu mô tả chính xác vị trí túi hoạt dịch nhị đầu quay và đặc điểm đau do viêm túi này xảy ra khi cẳng tay gấp và ngửa.",
+    "D": "Sai. Màng hoạt dịch khớp cánh tay trụ bao quanh ròng rọc và khuyết ròng rọc ở phía trong, không nằm giữa gân nhị đầu và lồi củ xương quay."
+   },
+   "general": "Túi hoạt dịch nhị đầu quay nằm giữa gân cơ nhị đầu cánh tay và phần trước của lồi củ xương quay. Khi cẳng tay gấp và ngửa (hai động tác chính của cơ nhị đầu), túi này bị ép giữa gân cơ nhị đầu và lồi củ quay nên gây đau rõ rệt.",
+   "key": "Túi hoạt dịch nhị đầu quay nằm giữa gân cơ nhị đầu và phần trước lồi củ xương quay; viêm túi gây đau khi gấp và ngửa cẳng tay.",
+   "note": "Từ file: Mục 1.2 (lồi củ quay bám cơ nhị đầu) và Mục 1.5.4 (vị trí và biểu hiện đau khi gấp – ngửa cẳng tay của viêm túi hoạt dịch nhị đầu quay). Bổ sung ngoài file: yếu tố nghề nghiệp vặn ốc và nghiệm pháp kháng lực gấp – ngửa."
+  },
+  {
+   "q": "Một bé gái 10 tuổi trượt ngã trên cầu thang và chống bàn tay xuống bậc thang trong tư thế khớp khuỷu đang gấp. Sau chấn thương, khuỷu tay sưng biến dạng nặng, mỏm khuỷu nhô cao bất thường ra phía sau còn đầu xa xương cánh tay gồ lên ở mặt trước. Đặc điểm giải phẫu nào của bao khớp khuỷu tạo điều kiện thuận lợi cho kiểu trật khớp này xảy ra?",
+   "options": {
+    "A": "Lớp xơ bao khớp khuỷu yếu ở mặt trước và mặt sau, cho phép đầu xa xương cánh tay trượt qua mặt trước yếu của bao khớp trong khi đầu gần hai xương cẳng tay trượt ra sau.",
+    "B": "Bao khớp khuỷu rất dày ở mặt trước và mặt sau nhưng lại rất mỏng yếu ở hai bên trong và ngoài.",
+    "C": "Dây chằng vòng xương quay bị yếu bẩm sinh ở mặt sau nên kéo xương trụ trượt ra sau xương cánh tay.",
+    "D": "Màng hoạt dịch khớp khuỷu không thông với khớp quay trụ gần làm tăng áp lực đột ngột đẩy xương trụ ra sau."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng. Khớp hoàn toàn với cơ chế trật khớp khuỷu ra sau và đặc điểm bao khớp trong tài liệu.",
+    "B": "Sai. Trái ngược với cấu tạo thực tế: bao khớp khuỷu yếu ở trước và sau, dày chắc ở hai bên nhờ các dây chằng bên.",
+    "C": "Sai. Dây chằng vòng chỉ giữ chỏm xương quay trong khuyết quay xương trụ, không phải nguyên nhân đẩy cả hai xương cẳng tay trật ra sau.",
+    "D": "Sai. Màng hoạt dịch khớp khuỷu có liên tục vào khớp quay trụ gần, và cơ chế trật khớp là do lực cơ học chứ không phải tăng áp lực dịch."
+   },
+   "general": "Lớp xơ bao khớp khuỷu dày lên ở hai bên tạo thành các dây chằng bên chắc chắn nhưng lại yếu ở mặt trước và mặt sau. Khi trẻ ngã chống bàn tay ở tư thế gấp khuỷu, đầu xa xương cánh tay trượt qua mặt trước yếu của bao khớp còn đầu gần xương quay và xương trụ trượt ra sau gây trật khớp khuỷu ra sau.",
+   "key": "Bao khớp khuỷu yếu ở trước – sau, chắc ở hai bên; ngã chống tay tư thế gấp khuỷu → đầu xa xương cánh tay trượt qua mặt trước yếu bao khớp, hai xương cẳng tay trượt ra sau.",
+   "note": "Từ file: Mục 1.5.3 (bao khớp yếu ở trước và sau) và Mục 1.5.6 (cơ chế trật khớp khuỷu ra sau khi trẻ ngã chống bàn tay ở tư thế gấp khuỷu). Bổ sung ngoài file: biểu hiện lâm sàng biến dạng gồ phía trước và nhô mỏm khuỷu phía sau."
+  },
+  {
+   "q": "Một phụ nữ 70 tuổi bị trượt chân nhẹ trong phòng tắm, sau ngã không thể đứng dậy, chân phải ngắn hơn chân trái và bàn chân đổ xoay ngoài. Phim X-quang xác định gãy cổ xương đùi phải. Xét về mặt giải phẫu và dịch tễ học được đề cập, yếu tố nào sau đây góp phần làm tăng nguy cơ gãy cổ xương đùi ở nhóm đối tượng này?",
+   "options": {
+    "A": "Cổ xương đùi hẹp nhất ở phần giữa, góc cổ – thân ở nữ nhỏ hơn và tình trạng loãng xương sau mãn kinh làm giảm sức bền xương.",
+    "B": "Góc nghiêng cổ – thân xương đùi ở nữ lớn hơn ở nam và tăng dần theo tuổi tác.",
+    "C": "Gãy cổ xương đùi hầu như chỉ xảy ra do lực va đập trực tiếp cực mạnh vào thân xương đùi.",
+    "D": "Cổ xương đùi phát triển từ trung tâm cốt hóa thứ phát riêng biệt nên không bao giờ gắn liền hoàn toàn với thân xương."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng. Kết hợp chính xác các đặc điểm giải phẫu cổ xương đùi và liên hệ lâm sàng loãng xương sau mãn kinh từ tài liệu.",
+    "B": "Sai. Góc cổ – thân rộng nhất lúc sinh, giảm dần tới tuổi vị thành niên và ở nữ nhỏ hơn (không lớn hơn) ở nam.",
+    "C": "Sai. Tài liệu nêu rõ gãy cổ xương đùi thường do lực va đập gián tiếp, còn gãy thân xương mới thường do chấn thương mạnh tác động trực tiếp.",
+    "D": "Sai. Cổ xương đùi thực chất là một phần của thân xương, phát triển từ trung tâm cốt hóa nguyên phát."
+   },
+   "general": "Cổ xương đùi dài khoảng 5 cm và hẹp nhất ở phần giữa. Ở nữ, góc nghiêng cổ – thân nhỏ hơn (làm tăng mô-men uốn lên cổ xương), kết hợp với loãng xương sau mãn kinh khiến cổ xương đùi rất dễ gãy ngay cả khi chịu lực va đập gián tiếp nhẹ.",
+   "key": "Gãy cổ xương đùi hay gặp ở nữ sau mãn kinh do loãng xương + góc cổ – thân nhỏ hơn + cổ hẹp nhất ở giữa; thường do lực gián tiếp.",
+   "note": "Từ file: Mục 2.1 (cổ xương đùi hẹp nhất ở giữa, góc cổ – thân ở nữ nhỏ hơn, gãy cổ xương đùi do lực gián tiếp và hay gặp ở nữ sau mãn kinh do loãng xương). Bổ sung ngoài file: dấu hiệu lâm sàng ngắn chi và xoay ngoài bàn chân trong gãy cổ xương đùi."
+  },
+  {
+   "q": "Một bệnh nhân nam 35 tuổi bị tai nạn giao thông gây gãy ngang phần đầu xa thân xương đùi trái (cách bờ trên xương bánh chè khoảng 5 cm), không có đường gãy lan trực tiếp xuống sụn khớp hai lồi cầu. Tuy nhiên, vài giờ sau nhập viện, khớp gối trái sưng căng to và chọc hút ổ khớp gối ra nhiều máu không đông. Cấu trúc giải phẫu nào sau đây giải thích cơ chế tràn máu khớp gối trong trường hợp này?",
+   "options": {
+    "A": "Túi hoạt dịch trước bánh chè dưới da thông trực tiếp với ống tủy thân xương đùi.",
+    "B": "Túi hoạt dịch trên bánh chè mở rộng lên trên nền xương bánh chè tới 8 cm ở giữa xương đùi và gân cơ tứ đầu, thông trực tiếp với ổ hoạt dịch khớp gối.",
+    "C": "Động mạch gối giữa bị rách tại hố gian lồi cầu do mảnh gãy ở mặt khoeo đâm xuyên.",
+    "D": "Màng hoạt dịch khớp gối bám lên tới tận đường ráp ở giữa thân xương đùi."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Túi trước bánh chè dưới da nằm trước xương bánh chè và không thông với ổ khớp gối.",
+    "B": "Đúng. Giải thích hoàn toàn chính xác khoảng cách 8 cm trên nền xương bánh chè và cơ chế gãy đầu xa thân xương đùi gây tràn máu khớp gối trong tài liệu.",
+    "C": "Sai. Đường gãy cách bờ trên xương bánh chè 5 cm không đi vào hố gian lồi cầu nên không giải thích bằng cơ chế rách động mạch gối giữa tại hố này.",
+    "D": "Sai. Màng hoạt dịch khớp gối không bám lên tới đường ráp ở giữa thân xương đùi."
+   },
+   "general": "Túi hoạt dịch trên bánh chè là phần mở rộng lên trên của ổ hoạt dịch khớp gối nằm giữa xương đùi và gân cơ tứ đầu, kéo dài lên trên nền xương bánh chè tới 8 cm. Do đó, gãy đầu xa thân xương đùi trong phạm vi này có thể làm rách thành sau túi hoạt dịch trên bánh chè và gây tràn máu trực tiếp vào ổ khớp gối.",
+   "key": "Túi hoạt dịch trên bánh chè mở rộng lên trên nền xương bánh chè tới 8 cm và thông ổ khớp gối → gãy đầu xa thân xương đùi dễ gây tràn máu khớp gối.",
+   "note": "Từ file: Mục 2.5.3 (túi hoạt dịch trên bánh chè mở rộng tới trên nền xương bánh chè 8 cm; gãy đầu xa thân xương đùi có thể dẫn đến tràn máu khớp gối). Bổ sung ngoài file: biểu hiện lâm sàng sưng căng gối và chọc hút ra máu không đông."
+  },
+  {
+   "q": "Một cầu thủ bóng đá 22 tuổi thực hiện pha chuồi bóng khiến bàn chân phải bị giữ cố định xuống mặt cỏ trong khi toàn thân đang xoay vặn mạnh. Anh nghe tiếng rắc ở cẳng chân và không thể tự đứng dậy. Dựa trên đặc điểm hình thể giải phẫu của xương chày, đường gãy xoắn nhiều khả năng nằm ở vị trí nào nhất?",
+   "options": {
+    "A": "Ngay dưới hai lồi cầu xương chày ngang mức lồi củ chày.",
+    "B": "Ở chỗ nối giữa phần ba giữa và phần ba dưới thân xương chày.",
+    "C": "Ở chỗ nối giữa phần ba trên và phần ba giữa thân xương chày.",
+    "D": "Ở ngay phía trên mặt khớp dưới đầu xa xương chày."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Vùng đầu gần xương chày phình to và chắc, không phải vị trí đặc trưng của gãy xoắn do lực gián tiếp.",
+    "B": "Đúng. Tài liệu nêu rõ thân xương chày hẹp nhất ở chỗ nối 1/3 giữa – 1/3 dưới và lực xoắn gián tiếp (chuồi bóng, trượt tuyết) gây gãy xoắn tại đúng vị trí này.",
+    "C": "Sai. Chỗ nối phần ba trên và phần ba giữa có thiết diện xương rộng hơn nhiều so với chỗ nối phần ba giữa và phần ba dưới.",
+    "D": "Sai. Đầu xa xương chày hơi to hơn đầu dưới thân xương, vị trí hẹp nhất nằm ở chỗ nối phần ba giữa và phần ba dưới."
+   },
+   "general": "Thân xương chày hẹp nhất ở chỗ nối các phần ba giữa và dưới, rộng dần từ đây về hai đầu. Vì đây là vị trí mảnh và yếu nhất về mặt cơ học, lực xoắn gián tiếp khi bàn chân cố định còn toàn thân xoay (như chuồi bóng, trượt tuyết) rất hay gây gãy xoắn xương chày tại đúng chỗ nối phần ba giữa và phần ba dưới.",
+   "key": "Thân xương chày hẹp nhất ở chỗ nối 1/3 giữa và 1/3 dưới → vị trí hay gặp nhất của gãy xoắn xương chày do lực gián tiếp (bàn chân cố định, thân xoay).",
+   "note": "Từ file: Mục 2.2 (thân xương chày hẹp nhất ở chỗ nối 1/3 giữa và 1/3 dưới; cơ chế gãy xoắn khi chuồi bóng hoặc trượt tuyết tại vị trí này). Bổ sung ngoài file: bối cảnh lâm sàng chấn thương thể thao."
+  },
+  {
+   "q": "Một người đi bộ 45 tuổi bị thanh cản trước của xe ô tô va đập trực tiếp vào vùng cẳng chân trái. Khi đưa vào cấp cứu, bác sĩ nhận thấy ngay có vết rách da chảy máu và đầu xương gãy nhô ra ngoài (gãy hở). Đặc điểm giải phẫu nào của xương chày khiến xương này có tỷ lệ gãy hở cao nhất trong các xương dài khi bị chấn thương trực tiếp?",
+   "options": {
+    "A": "Mặt sau thân xương chày nằm ngay dưới da vì đường cơ dép không có cơ bám.",
+    "B": "Mặt trong và bờ trước thân xương chày nằm hầu như hoàn toàn ngay dưới da, không có lớp cơ dày che phủ.",
+    "C": "Mặt ngoài thân xương chày nằm hoàn toàn dưới da do xương mác che chắn phía trong.",
+    "D": "Xương chày không có màng xương bao bọc ở phần ba giữa nên dễ chọc thủng da."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Mặt sau thân xương chày được bao phủ bởi khối cơ dày vùng cẳng chân sau (cơ dép, cơ bụng chân...).",
+    "B": "Đúng. Tài liệu giải thích trực tiếp rằng vì mặt trong xương chày nằm ngay dưới da nên va đập trực tiếp từ thanh cản ô tô thường gây rách da làm các đầu gãy hở ra.",
+    "C": "Sai. Xương mác nằm ở phía ngoài xương chày (không phải phía trong), và mặt ngoài xương chày có các cơ khu cẳng chân trước che phủ.",
+    "D": "Sai. Xương chày vẫn có màng xương bình thường; nguyên nhân gây gãy hở là do vị trí nằm nông ngay dưới da của mặt trong và bờ trước."
+   },
+   "general": "Ở thân xương chày, mặt trong hầu như hoàn toàn nằm ngay dưới da và bờ trước cũng có thể sờ thấy trực tiếp dưới da từ lồi củ chày tới mắt cá trong. Do thiếu lớp cơ đệm bảo vệ, lực va đập trực tiếp (như thanh cản ô tô) rất dễ gây rách da và làm lộ đầu xương gãy (gãy hở).",
+   "key": "Mặt trong và bờ trước xương chày nằm ngay dưới da → va đập trực tiếp rất dễ gây gãy hở xương chày.",
+   "note": "Từ file: Mục 2.2 (bờ trước sờ thấy dưới da, mặt trong hầu như hoàn toàn dưới da; va đập trực tiếp từ thanh cản ô tô gây rách da làm đầu gãy hở ra). Bổ sung ngoài file: khái niệm lâm sàng gãy hở xương dài."
+  },
+  {
+   "q": "Một người đàn ông 39 tuổi bị trượt chân trên bậc thềm khiến bàn chân bị vặn ngược mạnh ra ngoài (lật nghiêng xương sên). Phim X-quang cổ chân cho thấy hình ảnh gãy xương – trật khớp kiểu gãy Pott gồm bứt gãy mắt cá trong và gãy đầu xa xương mác. Cơ chế giải phẫu chính xác gây ra hai tổn thương xương này là gì?",
+   "options": {
+    "A": "Lực kéo mạnh của dây chằng delta làm bứt mắt cá trong khỏi xương chày, đồng thời xương sên lật nghiêng ép mạnh đẩy mắt cá ngoài ra ngoài gây gãy xương mác ở đoạn 2 đến 5 cm trên đầu xa mắt cá ngoài.",
+    "B": "Dây chằng bên mác kéo bứt mắt cá ngoài và xương sên đâm thẳng lên làm vỡ mặt khớp dưới xương chày.",
+    "C": "Lực co đột ngột của gân cơ chày sau kéo bứt mắt cá trong và làm gãy cổ xương mác.",
+    "D": "Dây chằng chày mác gian cốt kéo bứt khuyết mác xương chày làm cả hai mắt cá gãy đồng thời ở ngang mức đỉnh chỏm mác."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng. Tổng hợp chính xác cơ chế gãy mắt cá trong (do dây chằng delta kéo bứt) và gãy xương mác 2–5 cm trên đầu xa mắt cá ngoài trong gãy Pott theo mục 2.2 và 2.3.",
+    "B": "Sai. Dây chằng bên mác thuộc khớp gối, không thuộc cổ chân.",
+    "C": "Sai. Mắt cá trong bị bứt do dây chằng delta chứ không do gân cơ chày sau; vị trí gãy xương mác trong gãy Pott là 2–5 cm trên đầu xa mắt cá ngoài, không phải cổ xương mác.",
+    "D": "Sai. Đỉnh chỏm mác nằm gần khớp gối, không liên quan đến vị trí gãy hai mắt cá ở cổ chân."
+   },
+   "general": "Trong gãy xương – trật khớp cổ chân (gãy Pott), khi bàn chân bị vặn ngược quá mức, lực kéo cực mạnh của dây chằng delta (ở mặt trong cổ chân) bứt mắt cá trong khỏi xương chày, đồng thời xương sên bị lật nghiêng ép lên mắt cá ngoài và đẩy nó ra ngoài, làm gãy xương mác ở vị trí đặc trưng 2–5 cm trên đầu xa mắt cá ngoài.",
+   "key": "Gãy Pott: dây chằng delta kéo bứt mắt cá trong + xương sên lật nghiêng ép đẩy ra ngoài gây gãy xương mác cách đầu xa mắt cá ngoài 2–5 cm.",
+   "note": "Từ file: Mục 2.2 (gãy Pott: mắt cá trong bị bứt khỏi xương chày do lực kéo mạnh của dây chằng delta) và Mục 2.3 (xương mác hay gãy 2–5 cm trên đầu xa mắt cá ngoài trong gãy Pott khi xương sên lật nghiêng ép đẩy ra ngoài). Bổ sung ngoài file: bối cảnh chấn thương vặn cổ chân."
+  },
+  {
+   "q": "Một cầu thủ bóng đá 25 tuổi đang đứng trụ chân phải thì bị đối phương đạp mạnh từ phía ngoài vào mặt ngoài khớp gối phải. Sau chấn thương, khớp gối sưng đau dữ dội, ấn đau chói khe khớp trong và khám nghiệm pháp lâm sàng ghi nhận xương chày trượt bất thường ra trước khi kéo cẳng chân ra trước (dấu hiệu ngăn kéo trước dương tính). Bộ ba cấu trúc giải phẫu nào sau đây nhiều khả năng bị tổn thương phối hợp nhất?",
+   "options": {
+    "A": "Dây chằng bên chày, sụn chêm trong và dây chằng bắt chéo trước.",
+    "B": "Dây chằng bên mác, sụn chêm ngoài và dây chằng bắt chéo sau.",
+    "C": "Dây chằng bên chày, sụn chêm ngoài và dây chằng khoeo chéo.",
+    "D": "Dây chằng bên mác, sụn chêm trong và dây chằng bắt chéo trước."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng. Hoàn toàn phù hợp với liên hệ giải phẫu (dây chằng bên chày dính sụn chêm trong) và cơ chế đứt dây chằng bắt chéo trước gây dấu hiệu ngăn kéo trước được trình bày trong tài liệu.",
+    "B": "Sai. Đòn đánh vào mặt ngoài gây căng mặt trong (dây chằng bên chày), không gây căng mặt ngoài (dây chằng bên mác); ngoài ra dấu hiệu ngăn kéo trước chứng tỏ đứt dây chằng bắt chéo trước chứ không phải sau.",
+    "C": "Sai. Dây chằng bên chày dính chặt sụn chêm trong chứ không dính sụn chêm ngoài; dây chằng khoeo chéo không gây dấu hiệu ngăn kéo trước.",
+    "D": "Sai. Dây chằng bên mác nằm ở mặt ngoài gối (phía chịu lực nén khi bị đánh từ ngoài), không bị kéo đứt trong cơ chế này."
+   },
+   "general": "Một đòn đánh mạnh vào mặt ngoài gối làm mở rộng khe khớp trong đột ngột, kéo đứt dây chằng bên chày. Vì các sợi sâu của dây chằng bên chày dính chặt vào bờ chu vi sụn chêm trong nên sụn chêm trong cũng bị rách theo. Khi lực tiếp tục lớn, dây chằng bắt chéo trước cũng bị đứt, biểu hiện bằng dấu hiệu ngăn kéo trước dương tính.",
+   "key": "Đòn đánh mạnh mặt ngoài gối → đứt dây chằng bên chày + rách sụn chêm trong (do dính chặt nhau) + đứt dây chằng bắt chéo trước (dấu hiệu ngăn kéo trước dương tính).",
+   "note": "Từ file: Mục 2.5.1, 2.5.4.1 và 2.5.4.2 (đòn đánh mặt ngoài gối làm đứt dây chằng bên chày kèm rách sụn chêm trong và có thể đứt dây chằng bắt chéo trước gây dấu hiệu ngăn kéo trước). Bổ sung ngoài file: thăm khám đau khe khớp trong và khái niệm bộ ba tổn thương gối."
+  },
+  {
+   "q": "Một hành khách 32 tuổi ngồi ghế trước ô tô không thắt dây an toàn. Khi xe phanh gấp va chạm, mặt trước phần trên cẳng chân phải đập mạnh trực tiếp vào bảng điều khiển trong lúc khớp gối đang gấp 90 độ. Khám lâm sàng sau chấn thương ghi nhận đầu trên xương chày tụt lùi ra sau khi gối gấp và nghiệm pháp ngăn kéo sau dương tính. Phát biểu nào sau đây mô tả đúng vị trí bám và chức năng của dây chằng bị đứt?",
+   "options": {
+    "A": "Bám từ diện gian lồi cầu trước xương chày chạy lên trên, ra sau và ra ngoài tới lồi cầu ngoài xương đùi; căng khi duỗi gối đầy đủ.",
+    "B": "Bám từ mặt sau lồi cầu trong xương chày quặt lên trên và ra ngoài tới mặt sau bao khớp gối; căng khi duỗi gối.",
+    "C": "Bám từ mỏm trên lồi cầu ngoài xương đùi tới chỏm xương mác; ngăn cản xương chày trượt ra sau lúc gấp gối.",
+    "D": "Bám từ diện gian lồi cầu sau xương chày chạy lên trên và ra trước, bắt chéo mặt trong dây chằng bắt chéo trước tới bám vào phần trước mặt ngoài lồi cầu trong xương đùi; căng lúc gấp gối."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Đây là đường đi và chức năng của dây chằng bắt chéo trước, đứt dây này gây dấu hiệu ngăn kéo trước.",
+    "B": "Sai. Đây là mô tả của dây chằng khoeo chéo, không phải dây chằng chịu lực chính ngăn dấu hiệu ngăn kéo sau.",
+    "C": "Sai. Đây là vị trí bám của dây chằng bên mác (chùng khi gấp gối và căng khi duỗi gối).",
+    "D": "Đúng. Mô tả chính xác đường đi, chỗ bám và trạng thái căng lúc gấp gối của dây chằng bắt chéo sau theo tài liệu."
+   },
+   "general": "Đòn đánh trực tiếp vào phần trên xương chày lúc gối đang gấp (chấn thương bảng điều khiển) đẩy xương chày trượt mạnh ra sau, làm đứt dây chằng bắt chéo sau (dây chằng căng lúc gấp gối để ngăn xương chày dịch chuyển ra sau hay xương đùi dịch chuyển ra trước), biểu hiện bằng dấu hiệu ngăn kéo sau dương tính.",
+   "key": "Đòn đánh vào phần trên xương chày lúc gối gấp → đứt dây chằng bắt chéo sau → dấu hiệu ngăn kéo sau dương tính. Chéo sau đi từ diện gian lồi cầu sau lên trên – ra trước tới phần trước mặt ngoài lồi cầu trong xương đùi.",
+   "note": "Từ file: Mục 2.5.4.2 (đường đi, chỗ bám, chức năng căng lúc gấp gối và cơ chế đứt dây chằng bắt chéo sau gây dấu hiệu ngăn kéo sau). Bổ sung ngoài file: tình huống chấn thương bảng điều khiển ô tô."
+  }
+ ]
+}
