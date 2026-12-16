@@ -6,6 +6,7 @@ $('#theme').onclick=()=>{const t=document.documentElement.dataset.t==='dark'?'li
 const hash=s=>{let h=5381;for(const c of s)h=(h*33^c.codePointAt(0))>>>0;return h.toString(36)};
 const state=f=>({ans:{},pos:0,time:0,last:null,...get('q:'+f)});
 const stats=(l,s)=>{let done=0,ok=0;for(const q of l.questions){const a=s.ans[q.id];if(a){done++;if(a===q.answer)ok++}}return{n:l.questions.length,done,ok,bad:done-ok,pct:done?Math.round(ok*100/done):0}};
+const meter=t=>`<div class="stats"><span class="chip ok">✓ Đúng ${t.ok}</span><span class="chip no">✗ Sai ${t.bad}</span><span class="chip">Còn lại ${t.n-t.done}</span></div><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${t.n}" aria-valuenow="${t.done}"><i class="g" style="width:${t.n?t.ok*100/t.n:0}%"></i><i class="r" style="width:${t.n?t.bad*100/t.n:0}%"></i></div>`;
 const clock=t=>`${Math.floor(t/60)} phút ${t%60} giây`;
 async function files(){const set=new Set();
  try{const m=await(await fetch('data/manifest.json',{cache:'no-cache'})).json();m.forEach(f=>set.add(f))}catch{}
@@ -20,7 +21,7 @@ function home(){const groups={};lessons.forEach((l,i)=>(groups[l.subject||'Chung
  app.innerHTML=`<div class="row"><a class="btn pri" href="#tool">Công cụ tạo bộ câu hỏi</a><button id="exp">Xuất tiến độ</button><label class="btn">Nhập tiến độ<input id="imp" type="file" accept=".json" hidden></label></div>`
  +(lessons.bad||[]).map(b=>`<p class="mut">⚠ ${esc(b)}</p>`).join('')+(lessons.length?'':'<p>Chưa có bài nào. Thêm file JSON vào thư mục data.</p>')
  +Object.entries(groups).map(([g,a])=>`<h2>${esc(g)}</h2>`+a.map(([l,i])=>{const s=state(l.file),t=stats(l,s),last=t.done?t:s.last;
- return`<div class="card"><h3>${esc(l.title)}</h3><p class="mut">${esc(l.description)}</p><progress max="${t.n}" value="${t.done}"></progress><p>${t.done}/${t.n} câu. ${!t.done?'Chưa bắt đầu':t.done<t.n?'Đang học':'Đã hoàn thành'}${last?`. Điểm gần nhất: ${last.ok}/${last.n} (đúng ${last.pct}% số câu đã làm)`:''}</p><a class="btn pri" href="#q/${i}">${t.done?'Tiếp tục / Xem lại':'Bắt đầu'}</a></div>`}).join('')).join('');
+ return`<div class="card"><h3>${esc(l.title)}</h3><p class="mut">${esc(l.description)}</p>${meter(t)}<p class="mut sm">${t.done}/${t.n} câu. ${!t.done?'Chưa bắt đầu':t.done<t.n?'Đang học':'Đã hoàn thành'}${last?`. Điểm gần nhất: ${last.ok}/${last.n} (đúng ${last.pct}% số câu đã làm)`:''}</p><a class="btn pri" href="#q/${i}">${t.done?'Tiếp tục / Xem lại':'Bắt đầu'}</a></div>`}).join('')).join('');
  $('#exp').onclick=()=>{const o={};Object.keys(localStorage).filter(k=>k.startsWith('q:')).forEach(k=>o[k]=get(k));save('tien-do.json',o)};
  $('#imp').onchange=async e=>{try{const o=JSON.parse(await e.target.files[0].text()),k=Object.keys(o).filter(k=>k.startsWith('q:')&&o[k]?.ans);if(!k.length)throw 0;if(confirm(`Ghi đè tiến độ của ${k.length} bài?`)){k.forEach(x=>put(x,o[x]));home()}}catch{alert('File tiến độ không hợp lệ.')}}}
 function quiz(i){const l=lessons[i];if(!l||!l.questions.length)return home();
@@ -29,7 +30,7 @@ function quiz(i){const l=lessons[i];if(!l||!l.questions.length)return home();
  if(!list.length){cur.wrong=false;return quiz(i)}if(!list.includes(s.pos))s.pos=list[0];
  const q=qs[s.pos],a=s.ans[q.id],at=list.indexOf(s.pos),t=stats(l,s);
  const block=(h,v)=>v?`<p class="pre"><b>${h}:</b> ${esc(v)}</p>`:'';
- app.innerHTML=`<h2>${esc(l.title)}</h2><p>Câu ${s.pos+1}/${t.n}${wrong?' (đang lọc câu sai)':''}. Đã làm ${t.done}</p><progress max="${t.n}" value="${t.done}"></progress>
+ app.innerHTML=`<h2>${esc(l.title)}</h2>${meter(t)}<p class="mut sm">Câu ${s.pos+1}/${t.n}${wrong?' (đang lọc câu sai)':''}. Đã làm ${t.done}${t.done?`, đúng ${t.pct}%`:''}</p>
  <div class="card pre"><b>Câu ${s.pos+1}.</b> ${esc(q.q)}</div>`+[...'ABCD'].map(k=>{const c=a?(k===q.answer?'ok':k===a?'no':''):'';return`<button class="opt ${c}" data-k="${k}" ${a?'disabled':''}><span class="pre"><b>${k}.</b> ${esc(q.options[k])}${a&&k===q.answer?' ✓':k===a?' ✗':''}</span>${a&&q.explain[k]?`<span class="ex pre">${esc(q.explain[k])}</span>`:''}</button>`}).join('')
  +(a?`<div class="card"><b>Đáp án đúng: ${q.answer}</b>${block('Giải thích chung',q.general)}${block('Kiến thức trọng tâm',q.key)}${block('Ghi chú',q.note)}</div>`:'')
  +`<div class="row nav"><button id="prev">‹ Câu trước</button><button id="next" class="pri">Câu sau ›</button></div>
@@ -42,7 +43,7 @@ function quiz(i){const l=lessons[i];if(!l||!l.questions.length)return home();
  $('#filter').onclick=()=>{if(!wrong&&!t.bad)return alert('Chưa có câu sai.');cur.wrong=!wrong;quiz(i)};$('#reset').onclick=()=>reset(i)}
 function reset(i){const l=lessons[i],s=state(l.file),t=stats(l,s);if(!confirm('Xoá câu trả lời của bài này và làm lại?'))return;put('q:'+l.file,{ans:{},pos:0,time:0,last:t.done?t:s.last});cur=null;location.hash='q/'+i;route()}
 function summary(i){const l=lessons[i];if(!l)return home();const s=state(l.file),t=stats(l,s);
- app.innerHTML=`<h2>Tổng kết: ${esc(l.title)}</h2><div class="card">Tổng số: ${t.n}<br>Đúng: ${t.ok}<br>Sai: ${t.bad}<br>Chưa làm: ${t.n-t.done}<br>Tỷ lệ đúng (trên câu đã làm): ${t.pct}%<br>Thời gian: ${clock(s.time)}<progress max="${t.n}" value="${t.ok}"></progress></div><h3>Câu làm sai</h3><div>${l.questions.map((q,k)=>s.ans[q.id]&&s.ans[q.id]!==q.answer?`<button class="opt" data-n="${k}">Câu ${k+1}. ${esc(q.q)}</button>`:'').join('')||'Không có.'}</div><div class="row"><a class="btn" href="#q/${i}">Quay lại bài</a><button id="reset">Làm lại từ đầu</button></div>`;
+ app.innerHTML=`<h2>Tổng kết: ${esc(l.title)}</h2><div class="card">${meter(t)}Tổng số: ${t.n}<br>Đúng: ${t.ok}<br>Sai: ${t.bad}<br>Chưa làm: ${t.n-t.done}<br>Tỷ lệ đúng (trên câu đã làm): ${t.pct}%<br>Thời gian: ${clock(s.time)}</div><h3>Câu làm sai</h3><div>${l.questions.map((q,k)=>s.ans[q.id]&&s.ans[q.id]!==q.answer?`<button class="opt" data-n="${k}">Câu ${k+1}. ${esc(q.q)}</button>`:'').join('')||'Không có.'}</div><div class="row"><a class="btn" href="#q/${i}">Quay lại bài</a><button id="reset">Làm lại từ đầu</button></div>`;
  app.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{s.pos=+b.dataset.n;put('q:'+l.file,s);cur=null;location.hash='q/'+i});$('#reset').onclick=()=>reset(i)}
 function save(name,o){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(o,null,2)],{type:'application/json'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 const slug=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/gi,'d').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'bai-hoc';
