@@ -6,7 +6,7 @@ $('#theme').onclick=()=>{const t=document.documentElement.dataset.t==='dark'?'li
 const hash=s=>{let h=5381;for(const c of s)h=(h*33^c.codePointAt(0))>>>0;return h.toString(36)};
 const state=f=>({ans:{},pos:0,time:0,last:null,...get('q:'+f)});
 const stats=(l,s)=>{let done=0,ok=0;for(const q of l.questions){const a=s.ans[q.id];if(a){done++;if(a===q.answer)ok++}}return{n:l.questions.length,done,ok,bad:done-ok,pct:done?Math.round(ok*100/done):0}};
-const meter=t=>`<div class="stats"><span class="chip ok">✓ Đúng ${t.ok}</span><span class="chip no">✗ Sai ${t.bad}</span><span class="chip">Còn lại ${t.n-t.done}</span></div><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${t.n}" aria-valuenow="${t.done}"><i class="g" style="width:${t.n?t.ok*100/t.n:0}%"></i><i class="r" style="width:${t.n?t.bad*100/t.n:0}%"></i></div>`;
+const meter=t=>`<div class="prog"><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${t.n}" aria-valuenow="${t.done}"><i class="g" style="width:${t.n?t.ok*100/t.n:0}%"></i><i class="r" style="width:${t.n?t.bad*100/t.n:0}%"></i></div><div class="cnt"><b class="g">✓ ${t.ok}</b><b class="r">✗ ${t.bad}</b></div></div>`;
 const clock=t=>`${Math.floor(t/60)} phút ${t%60} giây`;
 async function files(){const set=new Set();
  try{const m=await(await fetch('data/manifest.json',{cache:'no-cache'})).json();m.forEach(f=>set.add(f))}catch{}
@@ -30,8 +30,8 @@ function quiz(i){const l=lessons[i];if(!l||!l.questions.length)return home();
  if(!list.length){cur.wrong=false;return quiz(i)}if(!list.includes(s.pos))s.pos=list[0];
  const q=qs[s.pos],a=s.ans[q.id],at=list.indexOf(s.pos),t=stats(l,s);
  const block=(h,v)=>v?`<p class="pre"><b>${h}:</b> ${esc(v)}</p>`:'';
- app.innerHTML=`<h2>${esc(l.title)}</h2>${meter(t)}<p class="mut sm">Câu ${s.pos+1}/${t.n}${wrong?' (đang lọc câu sai)':''}. Đã làm ${t.done}${t.done?`, đúng ${t.pct}%`:''}</p>
- <div class="card pre"><b>Câu ${s.pos+1}.</b> ${esc(q.q)}</div>`+[...'ABCD'].map(k=>{const c=a?(k===q.answer?'ok':k===a?'no':''):'';return`<button class="opt ${c}" data-k="${k}" ${a?'disabled':''}><span class="pre"><b>${k}.</b> ${esc(q.options[k])}${a&&k===q.answer?' ✓':k===a?' ✗':''}</span>${a&&q.explain[k]?`<span class="ex pre">${esc(q.explain[k])}</span>`:''}</button>`}).join('')
+ app.innerHTML=`<h2>${esc(l.title)}</h2>${meter(t)}<p class="mut sm">Câu ${s.pos+1}/${t.n}${wrong?' (đang lọc câu sai)':''}. Đã làm ${t.done}, còn lại ${t.n-t.done}${t.done?`, đúng ${t.pct}%`:''}</p>
+ <div class="card pre"><b>Câu ${s.pos+1}.</b> ${esc(q.q)}</div>`+[...'ABCD'].map(k=>{const c=a?(k===q.answer?'ok':k===a?'no':''):'';return`<button class="opt ${c}" data-k="${k}" ${a?'disabled':''}><span class="pre ln"><b class="L">${k}</b><span>${esc(q.options[k])}${a&&k===q.answer?' ✓':k===a?' ✗':''}</span></span>${a&&q.explain[k]?`<span class="ex pre">${esc(q.explain[k])}</span>`:''}</button>`}).join('')
  +(a?`<div class="card"><b>Đáp án đúng: ${q.answer}</b>${block('Giải thích chung',q.general)}${block('Kiến thức trọng tâm',q.key)}${block('Ghi chú',q.note)}</div>`:'')
  +`<div class="row nav"><button id="prev">‹ Câu trước</button><button id="next" class="pri">Câu sau ›</button></div>
  <details><summary>Danh sách câu (✓ đúng, ✗ sai)</summary><div class="row grid">${qs.map((x,k)=>{const v=s.ans[x.id];return`<button data-n="${k}" class="${v?(v===x.answer?'ok':'no'):''} ${k===s.pos?'cur':''}">${k+1}${v?(v===x.answer?'✓':'✗'):''}</button>`}).join('')}</div></details>
