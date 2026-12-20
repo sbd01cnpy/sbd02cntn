@@ -1,0 +1,957 @@
+{
+ "title": "Mạch máu chi trên - Bộ 01",
+ "description": "50 câu: 30 câu giải phẫu (1-30), 20 câu lâm sàng (31-50)",
+ "subject": "Giải phẫu học",
+ "questions": [
+  {
+   "q": "Nhận định nào sau đây là KHÔNG ĐÚNG khi mô tả về động mạch chủ lên?",
+   "options": {
+    "A": "Về liên quan, bên phải động mạch chủ lên là thân động mạch phổi, bên trái là tĩnh mạch chủ trên, và phía sau là động mạch phổi trái.",
+    "B": "Động mạch chủ lên được chứa trong túi ngoại tâm mạc sợi và cùng thân động mạch phổi được bọc chung trong bao lá tạng của ngoại tâm mạc thanh mạc.",
+    "C": "Nguyên ủy của động mạch chủ lên là lỗ động mạch chủ ở đáy tâm thất trái, ngang mức bờ dưới sụn sườn thứ 3 bên trái, sau nửa trái xương ức.",
+    "D": "Động mạch chủ lên chạy lên trên, hơi hướng về trước và sang phải tới ngang mức bờ trên sụn sườn thứ 2 trái thì liên tiếp với cung động mạch chủ, tách ra hai động mạch vành."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Sai và là đáp án cần chọn. Đã đảo ngược liên quan bên phải (tĩnh mạch chủ trên) với bên trái (thân động mạch phổi) và nhầm động mạch phổi phải thành động mạch phổi trái ở phía sau.",
+    "B": "Đúng theo mục 1.0.1 (trang 1).",
+    "C": "Đúng theo mục 1.0.1 (trang 1).",
+    "D": "Đúng theo mục 1.0.1 (trang 1)."
+   },
+   "general": "Theo mục 1.0.1 (trang 1), liên quan của động mạch chủ lên là: bên PHẢI là tĩnh mạch chủ trên, bên TRÁI là thân động mạch phổi, phía SAU là động mạch phổi PHẢI, và phía TRƯỚC là tiểu nhĩ phải, phễu tâm thất phải và đoạn đầu thân động mạch phổi.",
+   "key": "Liên quan động mạch chủ lên: phải (tĩnh mạch chủ trên), trái (thân động mạch phổi), sau (động mạch phổi phải), trước (tiểu nhĩ phải, phễu thất phải, đoạn đầu thân động mạch phổi).",
+   "note": "Mục 1.0.1. Động mạch chủ lên (trang 1)."
+  },
+  {
+   "q": "Phát biểu nào sau đây là CHÍNH XÁC khi mô tả về cung động mạch chủ và các liên quan của nó?",
+   "options": {
+    "A": "Cung động mạch chủ nằm hoàn toàn trong trung thất trên, đã ra khỏi túi sợi ngoại tâm mạc, và kết thúc ở bờ dưới trái thân đốt sống ngực IV để liên tiếp với động mạch chủ ngực.",
+    "B": "Đường kính cung động mạch chủ tăng dần từ 20 mm ở chỗ nguyên ủy lên 28 mm tại điểm tận cùng ở eo động mạch chủ.",
+    "C": "Ở phía trên cung động mạch chủ, ba nhánh lớn tách ra từ mặt lõm của cung và bị tĩnh mạch cánh tay đầu phải bắt chéo phía trước.",
+    "D": "Ở phía dưới cung động mạch chủ, thần kinh thanh quản quặt ngược trái nằm ở bên phải dây chằng động mạch."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 1.0.2 (trang 1).",
+    "B": "Sai. Đường kính cung động mạch chủ GIẢM dần từ 28 mm ở chỗ nguyên ủy xuống còn 20 mm ở điểm tận cùng.",
+    "C": "Sai. Ba nhánh lớn tách từ mặt LỒI (mặt trên) của cung động mạch chủ và bị tĩnh mạch cánh tay đầu TRÁI (không phải phải) bắt chéo phía trước.",
+    "D": "Sai. Thần kinh thanh quản quặt ngược trái nằm ở bên TRÁI dây chằng động mạch (trang 2)."
+   },
+   "general": "Theo mục 1.0.2 (trang 1–2), cung động mạch chủ bắt đầu ngang mức khớp ức - sườn thứ hai, nằm hoàn toàn trong trung thất trên, đã ra khỏi túi sợi ngoại tâm mạc, và kết thúc tại bờ dưới trái thân đốt sống ngực IV để liên tiếp với động mạch chủ ngực.",
+   "key": "Cung động mạch chủ nằm hoàn toàn trong trung thất trên (từ khớp ức - sườn II tới bờ dưới trái đốt sống ngực IV), đường kính giảm từ 28 mm còn 20 mm, phía trên bị tĩnh mạch cánh tay đầu trái bắt chéo, phía dưới có thần kinh thanh quản quặt ngược trái nằm bên trái dây chằng động mạch.",
+   "note": "Mục 1.0.2. Cung động mạch chủ (trang 1–2)."
+  },
+  {
+   "q": "Đối chiếu đặc điểm giải phẫu và liên quan đoạn ngực của ba nhánh tách từ cung động mạch chủ, nhận định nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Động mạch dưới đòn trái đi ở phía trước và bên phải động mạch cảnh chung trái trong trung thất trên.",
+    "B": "Thân động mạch cánh tay đầu chia thành động mạch cảnh chung phải và động mạch dưới đòn phải ở ngang mức bờ trên khớp ức đòn phải.",
+    "C": "Ở phía sau, thân động mạch cánh tay đầu liên quan với thực quản và ống ngực suốt chiều dài đoạn ngực.",
+    "D": "Động mạch cảnh chung trái có tĩnh mạch cánh tay đầu phải bắt chéo ngay phía trước trong trung thất trên."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Động mạch dưới đòn trái tách ở SAU và bên TRÁI động mạch cảnh chung trái.",
+    "B": "Đúng hoàn toàn theo mục 1.0.2 (trang 2).",
+    "C": "Sai. Ở phía sau thân động mạch cánh tay đầu là khí quản (phần dưới) và màng phổi phải (phần trên); thực quản và ống ngực nằm sau động mạch cảnh chung trái và trong động mạch dưới đòn trái.",
+    "D": "Sai. Phía trước động mạch cảnh chung trái là tĩnh mạch cánh tay đầu TRÁI và cán ức."
+   },
+   "general": "Theo mục 1.0.2 (trang 2), thân động mạch cánh tay đầu là nhánh lớn nhất, ở bên phải và trước nhất trong ba nhánh; tại ngang mức bờ trên khớp ức đòn phải, nó chia thành động mạch cảnh chung phải và động mạch dưới đòn phải.",
+   "key": "Thân động mạch cánh tay đầu chia đôi ngang bờ trên khớp ức đòn phải. Cả ba nhánh cung động mạch chủ đều có tĩnh mạch cánh tay đầu trái bắt chéo ở phía trước.",
+   "note": "Mục 1.0.2. Cung động mạch chủ — Phân nhánh (trang 2–3)."
+  },
+  {
+   "q": "Theo phần liên hệ lâm sàng của cung động mạch chủ trong tài liệu, phát biểu nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Nếu hẹp động mạch chủ nằm sau vị trí ống động mạch, tuần hoàn bên phát triển mạnh làm các động mạch gian sườn giãn to khiến bờ dưới các xương sườn như bị khuyết thành rãnh.",
+    "B": "Nếu chỗ hẹp nằm trước ống động mạch và ở giữa thân cánh tay đầu với động mạch dưới đòn trái, chi trên bên trái sẽ có áp lực động mạch thấp hơn chi trên bên phải.",
+    "C": "Động mạch dưới đòn phải bất thường có thể tách từ phần xa cung động mạch chủ và chạy ra trước thực quản để cấp máu cho cánh tay phải, tạo vòng mạch có thể gây khó nuốt.",
+    "D": "Cung động mạch chủ quay sang phải luôn gây suy tim nặng ngay sau sinh và không bao giờ không có triệu chứng."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Đúng theo trang 3.",
+    "B": "Đúng theo trang 3.",
+    "C": "Đúng theo trang 3.",
+    "D": "Sai và là đáp án cần chọn. Cung động mạch chủ quay sang phải có thể không có triệu chứng (hoặc phối hợp với tim nằm bên phải / đảo ngược phủ tạng)."
+   },
+   "general": "Theo mục 1.0.2 — Các liên hệ lâm sàng (trang 3), tài liệu ghi rõ: 'Cung động mạch chủ quay sang phải thỉnh thoảng xảy ra và có thể không có triệu chứng.'",
+   "key": "Hẹp ĐM chủ sau ống: khuyết bờ dưới xương sườn do động mạch gian sườn giãn; hẹp trước ống (giữa thân cánh tay đầu và dưới đòn trái): huyết áp tay trái thấp hơn tay phải.",
+   "note": "Mục 1.0.2. Các liên hệ lâm sàng (trang 3)."
+  },
+  {
+   "q": "Nhận định nào sau đây là CHÍNH XÁC khi mô tả về nguyên ủy, đường đi và tận cùng của động mạch nách?",
+   "options": {
+    "A": "Động mạch nách bắt đầu ở sau điểm giữa xương đòn (bờ ngoài xương sườn I), đi theo đường nối điểm giữa xương đòn tới điểm giữa nếp gấp khuỷu khi cánh tay giạng vuông góc, và đổi tên thành động mạch cánh tay tại bờ dưới cơ tròn lớn.",
+    "B": "Động mạch nách đổi tên thành động mạch cánh tay ngay tại bờ dưới cơ ngực bé.",
+    "C": "Cơ răng trước nằm dọc theo thành trong nách và được coi là cơ tùy hành của động mạch nách.",
+    "D": "Tĩnh mạch nách chạy dọc ở phía ngoài động mạch nách bên trong bao nách."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 1.1 (trang 5).",
+    "B": "Sai. Cơ ngực bé chỉ chia động mạch nách thành 3 đoạn; mốc đổi tên thành động mạch cánh tay là bờ dưới cơ tròn lớn (hoặc bờ dưới cơ ngực lớn).",
+    "C": "Sai. Cơ tùy hành của động mạch nách là CƠ QUẠ - CÁNH TAY (vì động mạch đi chếch ra ngoài, rời xa thành trong để đi dọc bờ trong cơ quạ - cánh tay).",
+    "D": "Sai. Tĩnh mạch nách chạy dọc ở phía TRONG động mạch nách (trang 6, 43)."
+   },
+   "general": "Theo mục 1.1 (trang 5–6), động mạch nách bắt đầu ở khoảng sau điểm giữa xương đòn (bờ ngoài xương sườn I) tiếp nối động mạch dưới đòn, chạy theo đường định hướng từ điểm giữa xương đòn tới điểm giữa nếp gấp khuỷu khi cánh tay giạng vuông góc, và trở thành động mạch cánh tay tại bờ dưới cơ tròn lớn (hay bờ dưới cơ ngực lớn).",
+   "key": "Động mạch nách: bờ ngoài xương sườn I → bờ dưới cơ tròn lớn (cơ ngực lớn). Cơ tùy hành: cơ quạ - cánh tay. Tĩnh mạch nách luôn nằm ở phía TRONG động mạch nách.",
+   "note": "Mục 1.1. Động mạch nách (trang 5–6)."
+  },
+  {
+   "q": "Cơ ngực bé bắt chéo trước động mạch nách chia động mạch thành ba đoạn. Liên quan của ba bó đám rối cánh tay (bó ngoài, bó trong, bó sau) với động mạch nách ở ĐOẠN TRÊN cơ ngực bé là:",
+   "options": {
+    "A": "Ba bó vây quanh động mạch ở đúng ba phía ngoài, trong và sau như tên gọi của chúng.",
+    "B": "Bó trong nằm ngoài động mạch, còn bó ngoài và bó sau nằm trong động mạch.",
+    "C": "Cả ba bó đều nằm ở phía trước động mạch và phía trong tĩnh mạch nách.",
+    "D": "Bó ngoài và bó sau nằm ngoài động mạch, còn bó trong nằm sau động mạch."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Đây là vị trí của ba bó ở đoạn SAU cơ ngực bé, không phải đoạn trên cơ ngực bé.",
+    "B": "Sai. Không có vị trí nào bó trong nằm ngoài động mạch.",
+    "C": "Sai. Các bó đám rối cánh tay không nằm trước động mạch hay trong tĩnh mạch nách.",
+    "D": "Đúng hoàn toàn theo mục 1.1 (trang 6)."
+   },
+   "general": "Theo mục 1.1 (trang 6): ở đoạn TRÊN cơ ngực bé, bó ngoài và bó sau của đám rối cánh tay nằm NGOÀI động mạch, còn bó trong ở SAU động mạch. Chỉ tới đoạn SAU cơ ngực bé thì ba bó mới vây quanh ở đúng ba phía ngoài, trong và sau động mạch như tên gọi của chúng.",
+   "key": "Phân biệt vị trí 3 bó đám rối cánh tay theo cơ ngực bé: Đoạn trên (bó ngoài + bó sau ở NGOÀI, bó trong ở SAU); Đoạn sau (đúng như tên gọi: ngoài – trong – sau); Đoạn dưới (các nhánh tận vây quanh rồi đi xa dần, trừ giữa – trụ – quay).",
+   "note": "Mục 1.1. Động mạch nách — Liên quan (trang 6)."
+  },
+  {
+   "q": "Theo mô tả chi tiết trong mục 1.1 của tài liệu, nhánh bên nào sau đây của động mạch nách tách ra từ ĐOẠN DƯỚI cơ ngực bé?",
+   "options": {
+    "A": "Động mạch ngực trên.",
+    "B": "Động mạch dưới vai.",
+    "C": "Động mạch ngực - cùng vai.",
+    "D": "Động mạch ngực ngoài."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Động mạch ngực trên tách từ mặt trước đoạn TRÊN cơ ngực bé.",
+    "B": "Đúng hoàn toàn theo mục 1.1 (trang 9): động mạch dưới vai có nguyên ủy từ mặt sau đoạn dưới cơ ngực bé của động mạch nách.",
+    "C": "Sai. Động mạch ngực - cùng vai tách từ mặt trước đoạn SAU cơ ngực bé.",
+    "D": "Sai. Động mạch ngực ngoài tách từ mặt trước đoạn SAU cơ ngực bé."
+   },
+   "general": "Theo mô tả từng nhánh bên của động mạch nách trong tài liệu (trang 8–11): đoạn trên cơ ngực bé tách động mạch ngực trên; đoạn sau cơ ngực bé tách động mạch ngực - cùng vai và động mạch ngực ngoài (và trong văn bản trang 10–11 có ghi nhận động mạch mũ cánh tay trước và sau); đoạn dưới cơ ngực bé tách ĐỘNG MẠCH DƯỚI VAI (nhánh lớn nhất của động mạch nách).",
+   "key": "Động mạch ngực trên (đoạn trên cơ ngực bé); động mạch ngực - cùng vai và ngực ngoài (đoạn sau cơ ngực bé); động mạch dưới vai (nhánh lớn nhất, đoạn dưới cơ ngực bé).",
+   "note": "Mục 1.1. Động mạch nách — Phân nhánh (trang 8–9)."
+  },
+  {
+   "q": "So sánh đặc điểm giải phẫu của động mạch ngực - cùng vai và động mạch ngực ngoài, phát biểu nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Động mạch ngực - cùng vai vòng quanh bờ trên cơ ngực bé ra trước, xuyên qua mạc đòn - ngực và chia thành bốn nhánh: nhánh ngực, nhánh delta, nhánh đòn và nhánh cùng vai.",
+    "B": "Động mạch ngực ngoài chạy dọc bờ ngoài cơ ngực bé tới mặt sâu cơ ngực lớn để cấp máu cho cơ răng trước và các cơ ngực.",
+    "C": "Ở nữ giới, động mạch ngực ngoài thường lớn hơn và cấp máu cho tuyến vú bằng các nhánh vú ngoài.",
+    "D": "Động mạch ngực ngoài đi ra sau xuyên qua tam giác bả vai để tiếp nối với động mạch trên vai tại hố dưới gai."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Đúng theo trang 8.",
+    "B": "Đúng theo trang 9.",
+    "C": "Đúng theo trang 9.",
+    "D": "Sai và là đáp án cần chọn. Đây là đường đi của động mạch mũ vai; động mạch ngực ngoài tiếp nối với động mạch ngực trong, các động mạch gian sườn và nhánh ngực của động mạch ngực - cùng vai."
+   },
+   "general": "Động mạch chạy ra sau xuyên qua tam giác bả vai vào hố dưới gai tiếp nối với động mạch trên vai và nhánh sâu động mạch ngang cổ là ĐỘNG MẠCH MŨ VAI (nhánh tận của động mạch dưới vai), không phải động mạch ngực ngoài.",
+   "key": "Động mạch ngực - cùng vai xuyên mạc đòn - ngực chia 4 nhánh (ngực, delta, đòn, cùng vai). Động mạch ngực ngoài đi dọc bờ ngoài cơ ngực bé, cấp máu cho vú qua các nhánh vú ngoài.",
+   "note": "Mục 1.1. Động mạch nách — Phân nhánh (trang 8–9)."
+  },
+  {
+   "q": "Nhận định nào sau đây là ĐÚNG khi mô tả về động mạch dưới vai và hai động mạch mũ cánh tay?",
+   "options": {
+    "A": "Động mạch ngực lưng đi qua tam giác bả vai vào hố dưới gai, còn động mạch mũ vai đi vào mặt sâu cơ lưng rộng cùng thần kinh ngực - lưng.",
+    "B": "Động mạch dưới vai là nhánh lớn nhất của động mạch nách, đi dọc bờ dưới cơ dưới vai độ 4 cm rồi chia hai nhánh tận là động mạch mũ vai và động mạch ngực lưng.",
+    "C": "Động mạch mũ cánh tay trước có kích thước lớn hơn động mạch mũ cánh tay sau và đi qua lỗ tứ giác cùng thần kinh nách.",
+    "D": "Động mạch mũ cánh tay sau không tiếp nối với nhánh lên từ động mạch cánh tay sâu."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Đã đảo ngược hoàn toàn hai nhánh tận của động mạch dưới vai: động mạch MŨ VAI qua tam giác bả vai vào hố dưới gai; động mạch NGỰC LƯNG đi theo bờ ngoài xương vai tới góc dưới vào mặt sâu cơ lưng rộng cùng thần kinh ngực - lưng.",
+    "B": "Đúng hoàn toàn theo trang 9.",
+    "C": "Sai. Động mạch mũ cánh tay trước NHỎ hơn động mạch mũ cánh tay sau và đi trước cổ phẫu thuật xương cánh tay; đi qua lỗ tứ giác cùng thần kinh nách là động mạch mũ cánh tay SAU.",
+    "D": "Sai. Động mạch mũ cánh tay sau vòng quanh cổ phẫu thuật xương cánh tay tiếp nối với nhánh lên từ động mạch cánh tay sâu và các nhánh cùng vai (trang 11)."
+   },
+   "general": "Theo mục 1.1 (trang 9), động mạch dưới vai là nhánh lớn nhất của động mạch nách và là động mạch chính cấp máu cho thành sau nách; nó đi xuống dọc bờ dưới cơ dưới vai một đoạn độ 4 cm thì chia thành hai nhánh tận là động mạch mũ vai và động mạch ngực lưng.",
+   "key": "Động mạch dưới vai (lớn nhất của ĐM nách) → ĐM mũ vai (tam giác bả vai → hố dưới gai → vòng nối quanh xương vai) + ĐM ngực lưng (cơ tròn lớn, răng trước, lưng rộng). ĐM mũ cánh tay sau lớn hơn ĐM mũ cánh tay trước và đi qua lỗ tứ giác cùng TK nách.",
+   "note": "Mục 1.1. Động mạch nách — Phân nhánh (trang 9–11)."
+  },
+  {
+   "q": "Theo sơ đồ các dạng phân nhánh của động mạch nách (theo Lippert và Pabst) trong tài liệu, tỷ lệ gặp dạng phân nhánh bình thường (6 nhánh bên tách riêng lẻ) và dạng động mạch mũ cánh tay sau tách từ động mạch dưới vai lần lượt là:",
+   "options": {
+    "A": "60% và 10%.",
+    "B": "50% và 25%.",
+    "C": "40% và 20%.",
+    "D": "40% và 10%."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Không đúng số liệu trong tài liệu.",
+    "B": "Sai. Không đúng số liệu trong tài liệu.",
+    "C": "Đúng hoàn toàn theo số liệu chú thích hình trang 11.",
+    "D": "Sai. Tỷ lệ 10% là của dạng (b) hoặc (c), còn dạng (d) chiếm 20%."
+   },
+   "general": "Theo chú thích hình các dạng phân nhánh của động mạch nách theo Lippert và Pabst (trang 11): (a) 6 nhánh bên như bình thường chiếm 40%; (b) động mạch ngực - cùng vai tách từ động mạch ngực ngoài 10%; (c) thân chung ngực ngoài - dưới vai 10%; (d) động mạch mũ cánh tay sau tách từ động mạch dưới vai 20%; (e) thân chung mũ cánh tay trước - sau 20%.",
+   "key": "Tỷ lệ phân nhánh ĐM nách (Lippert & Pabst): 6 nhánh bình thường (40%), mũ cánh tay sau tách từ dưới vai (20%), thân chung hai ĐM mũ cánh tay (20%), ngực-cùng vai tách từ ngực ngoài (10%), thân chung ngực ngoài - dưới vai (10%).",
+   "note": "Hình Các dạng phân nhánh của động mạch nách theo Lippert và Pabst (trang 11)."
+  },
+  {
+   "q": "Khi mô tả về liên quan của động mạch cánh tay với các cơ, mạc và thần kinh ở cánh tay, phát biểu nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Động mạch cánh tay đi dọc bờ trong cơ nhị đầu cánh tay (cơ tùy hành của động mạch) và đi cùng với hai tĩnh mạch cùng tên.",
+    "B": "Phần dưới của động mạch cánh tay nằm trong rãnh nhị đầu trong với các giới hạn: trước là cân cơ nhị đầu, sau là cơ cánh tay, ngoài là gân cơ nhị đầu và trong là cơ sấp tròn.",
+    "C": "Ở phần ba giữa cánh tay, thần kinh bì cẳng tay trong xuyên qua vách gian cơ trong ra ngăn sau cánh tay cùng với thần kinh trụ.",
+    "D": "Ở phần ba trên cánh tay, thần kinh giữa nằm ở phía trước - ngoài động mạch cánh tay; đến phần ba giữa cánh tay, thần kinh giữa bắt chéo trước động mạch để đi vào trong."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Đúng theo mục 1.2 (trang 15).",
+    "B": "Đúng theo mục 1.2 (trang 15).",
+    "C": "Sai và là đáp án cần chọn. Thần kinh bì cẳng tay trong xuyên mạc cánh tay đi ra nông, không xuyên vách gian cơ trong vào ngăn sau.",
+    "D": "Đúng theo mục 1.2 (trang 15–16)."
+   },
+   "general": "Theo mục 1.2 (trang 15–16), ở phần ba giữa cánh tay, chỉ có thần kinh trụ (cùng động mạch bên trụ trên) xuyên qua vách gian cơ trong để đi vào ngăn mạc cánh tay sau; còn THẦN KINH BÌ CẲNG TAY TRONG XUYÊN MẠC ĐI RA NÔNG.",
+   "key": "Ở 1/3 giữa cánh tay có 3 sự kiện thần kinh quanh ĐM cánh tay: TK giữa bắt chéo TRƯỚC động mạch từ ngoài vào trong; TK trụ xuyên vách gian cơ trong ra ngăn sau; TK bì cẳng tay trong xuyên mạc ra nông.",
+   "note": "Mục 1.2. Động mạch cánh tay — Liên quan (trang 15–16)."
+  },
+  {
+   "q": "Theo mục 1.2 về biến thể động mạch cánh tay nông (gặp trong khoảng hơn 10% số trường hợp), dạng nào sau đây KHÔNG thuộc ba kiểu tận cùng được mô tả trong tài liệu?",
+   "options": {
+    "A": "Đảm nhiệm vai trò cấp máu của động mạch cánh tay ở cẳng tay và bàn tay (tách ra các động mạch quay và trụ), trong khi động mạch cánh tay chỉ cấp máu cho cơ ở cánh tay.",
+    "B": "Đi xuống song song với động mạch cánh tay rồi trở thành động mạch quay, còn động mạch cánh tay trở thành động mạch trụ.",
+    "C": "Xuyên qua tam giác cánh tay tam đầu vào ngăn sau cánh tay để thay thế hoàn toàn cho động mạch cánh tay sâu.",
+    "D": "Mảnh khảnh, cấp máu và tận cùng ở vùng cánh tay."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Đúng theo kiểu (1) trong mục 1.2 (trang 15).",
+    "B": "Đúng theo kiểu (2) trong mục 1.2 (trang 15).",
+    "C": "Sai và là đáp án cần chọn. Không có dạng động mạch cánh tay nông thay thế động mạch cánh tay sâu trong ngăn sau.",
+    "D": "Đúng theo kiểu (3) trong mục 1.2 (trang 15)."
+   },
+   "general": "Theo mục 1.2 (trang 15), động mạch cánh tay nông tách từ động mạch nách có 3 kiểu: (1) tách cả động mạch quay và trụ; (2) trở thành động mạch quay còn động mạch cánh tay thành động mạch trụ; (3) mảnh khảnh, cấp máu và tận cùng ở cánh tay. Nó không đi vào ngăn sau cánh tay thay thế động mạch cánh tay sâu.",
+   "key": "Động mạch cánh tay nông (>10%) tách từ ĐM nách, có 3 kiểu: (1) tách cả quay + trụ, (2) thành ĐM quay, (3) mảnh khảnh tận cùng ở cánh tay.",
+   "note": "Mục 1.2. Động mạch cánh tay (trang 15)."
+  },
+  {
+   "q": "Nhận định nào sau đây là CHÍNH XÁC khi mô tả về động mạch cánh tay sâu và các nhánh tận của nó?",
+   "options": {
+    "A": "Động mạch bên giữa xuyên qua vách gian cơ ngoài ra trước mỏm trên lồi cầu ngoài để tiếp nối với động mạch quặt ngược quay.",
+    "B": "Nhánh trước của động mạch bên quay đi ở sau vách gian cơ ngoài để tiếp nối với động mạch gian cốt quặt ngược ở sau mỏm trên lồi cầu ngoài.",
+    "C": "Động mạch cánh tay sâu không bao giờ tách ra từ động mạch mũ cánh tay sau.",
+    "D": "Động mạch cánh tay sâu là nhánh đầu tiên và lớn nhất của động mạch cánh tay, đi cùng thần kinh quay qua tam giác cánh tay tam đầu vào rãnh thần kinh quay rồi tận cùng bằng động mạch bên quay và động mạch bên giữa."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Đã đảo ngược: động mạch BÊN GIỮA đi sau vách gian cơ ngoài nối với động mạch gian cốt quặt ngược ở sau mỏm trên lồi cầu ngoài.",
+    "B": "Sai. Nhánh trước của động mạch BÊN QUAY cùng thần kinh quay xuyên qua vách gian cơ ngoài đi xuống rãnh nhị đầu ngoài (trước mỏm trên lồi cầu ngoài) nối với động mạch quặt ngược quay.",
+    "C": "Sai. Tài liệu trang 19 ghi rõ động mạch cánh tay sâu có thể tách từ động mạch mũ cánh tay sau đi qua lỗ tứ giác (7%) hoặc qua tam giác cánh tay tam đầu (16%).",
+    "D": "Đúng hoàn toàn theo mục 1.2 (trang 18)."
+   },
+   "general": "Theo mục 1.2 (trang 18–19), động mạch cánh tay sâu là nhánh đầu tiên và lớn nhất của động mạch cánh tay, đi cùng thần kinh quay qua tam giác cánh tay tam đầu (thân xương cánh tay, bờ dưới cơ tròn lớn, bờ ngoài đầu dài cơ tam đầu) vào rãnh thần kinh quay, tách các nhánh cơ, nhánh delta lên, động mạch nuôi xương cánh tay rồi tận cùng bằng động mạch bên quay và động mạch bên giữa.",
+   "key": "Vòng nối quanh mỏm trên lồi cầu ngoài: Trước (bên quay + quặt ngược quay); Sau (bên giữa + gian cốt quặt ngược).",
+   "note": "Mục 1.2. Động mạch cánh tay — Phân nhánh và tiếp nối (trang 18–19)."
+  },
+  {
+   "q": "So sánh đường đi và sự tiếp nối quanh mỏm trên lồi cầu trong của động mạch bên trụ trên và động mạch bên trụ dưới, phát biểu nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Động mạch bên trụ trên cùng thần kinh trụ xuyên qua vách gian cơ trong ra ngăn sau cánh tay tới sau mỏm trên lồi cầu trong nối với nhánh sau động mạch quặt ngược trụ; còn động mạch bên trụ dưới tách ngay trên khuỷu, cho nhánh đi trước và nhánh chính xuyên vách gian cơ trong ra sau mỏm trên lồi cầu trong.",
+    "B": "Động mạch bên trụ trên đi xuống ở mặt trước cơ cánh tay để tiếp nối với nhánh trước động mạch quặt ngược trụ ở trước mỏm trên lồi cầu trong.",
+    "C": "Cả động mạch bên trụ trên và động mạch bên trụ dưới đều không xuyên qua vách gian cơ trong.",
+    "D": "Động mạch bên trụ dưới chỉ tiếp nối với nhánh trước động mạch quặt ngược trụ mà không tiếp nối với nhánh sau hay động mạch bên giữa."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 1.2 (trang 19–20).",
+    "B": "Sai. Động mạch bên trụ trên đi cùng thần kinh trụ ra SAU mỏm trên lồi cầu trong nối nhánh sau động mạch quặt ngược trụ.",
+    "C": "Sai. Cả động mạch bên trụ trên lẫn nhánh chính của động mạch bên trụ dưới đều xuyên qua vách gian cơ trong ra sau.",
+    "D": "Sai. Động mạch bên trụ dưới tiếp nối với cả nhánh trước và sau động mạch quặt ngược trụ, động mạch bên giữa và động mạch bên trụ trên."
+   },
+   "general": "Theo mục 1.2 (trang 19–20): động mạch bên trụ trên tách ở khoảng giữa cánh tay, cùng thần kinh trụ xuyên vách gian cơ trong đi xuống sau mỏm trên lồi cầu trong nối với nhánh sau động mạch quặt ngược trụ. Động mạch bên trụ dưới tách ngay trên khuỷu, đi trước cơ cánh tay, cho nhánh xuống trước mỏm trên lồi cầu trong và nhánh chính xuyên vách gian cơ trong ra sau mỏm trên lồi cầu trong, tiếp nối với cả nhánh trước, nhánh sau động mạch quặt ngược trụ, động mạch bên giữa và bên trụ trên.",
+   "key": "Vòng nối quanh mỏm trên lồi cầu trong: Trước (bên trụ dưới + quặt ngược trụ trước); Sau (bên trụ trên + nhánh chính bên trụ dưới + quặt ngược trụ sau).",
+   "note": "Mục 1.2. Động mạch cánh tay — Phân nhánh và tiếp nối (trang 19–20)."
+  },
+  {
+   "q": "Nhận định nào sau đây là KHÔNG ĐÚNG khi mô tả về đường đi và liên quan của động mạch trụ?",
+   "options": {
+    "A": "Động mạch trụ tách ra ở hố khuỷu ngang mức cổ xương quay (dưới nếp gấp khuỷu 3 cm) và thường lớn hơn động mạch quay.",
+    "B": "Ở phần ba trên cẳng tay (đoạn chếch), thần kinh giữa bắt chéo trước động mạch trụ và được ngăn cách với động mạch bởi đầu sâu (đầu trụ) của cơ sấp tròn.",
+    "C": "Ở cổ tay, động mạch trụ đi qua bên trong ống cổ tay (phía sau hãm gân gấp) cùng với thần kinh giữa và ở phía trong xương đậu.",
+    "D": "Ở hai phần ba dưới cẳng tay (đoạn thẳng), cơ gấp cổ tay trụ là cơ tùy hành của động mạch trụ và thần kinh trụ nằm ở phía trong động mạch."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Đúng theo mục 1.3 (trang 21).",
+    "B": "Đúng theo mục 1.3 (trang 23).",
+    "C": "Sai và là đáp án cần chọn. Động mạch trụ đi TRƯỚC hãm gân gấp và ở NGOÀI xương đậu cùng thần kinh trụ.",
+    "D": "Đúng theo mục 1.3 (trang 23)."
+   },
+   "general": "Theo mục 1.3 (trang 23), ở cổ tay động mạch trụ bắt chéo TRƯỚC hãm gân gấp (không đi trong ống cổ tay), nằm NGOÀI xương đậu và thần kinh trụ rồi tận cùng ở gan tay.",
+   "key": "Động mạch trụ: 1/3 trên bị TK giữa bắt chéo trước (ngăn cách bởi đầu sâu cơ sấp tròn); 2/3 dưới đi theo đường nối mỏm trên lồi cầu trong → bờ ngoài xương đậu (cơ tùy hành: gấp cổ tay trụ, TK trụ ở TRONG); cổ tay đi TRƯỚC hãm gân gấp, NGOÀI xương đậu.",
+   "note": "Mục 1.3. Động mạch trụ (trang 21, 23)."
+  },
+  {
+   "q": "Bình thường cẳng tay có hai động mạch lớn (động mạch quay và động mạch trụ). Theo tài liệu, khi cẳng tay có BA động mạch thì nguyên nhân giải phẫu có thể là:",
+   "options": {
+    "A": "Còn tồn tại động mạch cánh tay sâu chạy xuống tận cổ tay hoặc có hai động mạch quay tách từ động mạch nách.",
+    "B": "Động mạch gian cốt chung không chia thành gian cốt trước và gian cốt sau.",
+    "C": "Động mạch bên trụ dưới chạy dài xuống gan tay thay cho cung gan tay nông.",
+    "D": "Còn tồn tại động mạch giữa (tách từ động mạch trụ ở trên nguyên ủy động mạch gian cốt chung) hoặc có hai động mạch trụ (khi có mặt động mạch cánh tay nông tách thêm động mạch trụ nông)."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Tài liệu không mô tả cơ chế này cho trường hợp 3 động mạch ở cẳng tay.",
+    "B": "Sai. Không làm tăng thành 3 động mạch chính ở cẳng tay.",
+    "C": "Sai. Động mạch bên trụ dưới chỉ tham gia vòng nối quanh khuỷu.",
+    "D": "Đúng hoàn toàn theo mục 1.3 (trang 21)."
+   },
+   "general": "Theo mục 1.3 (trang 21), nếu cẳng tay có 3 động mạch, động mạch thứ 3 có thể do: (1) còn tồn tại động mạch giữa tách từ động mạch trụ ở trên nguyên ủy động mạch gian cốt chung; hoặc (2) có hai động mạch trụ (khi có mặt động mạch cánh tay nông), một đi ở sâu là tiếp tục của động mạch cánh tay và một là động mạch trụ nông tách từ động mạch cánh tay nông.",
+   "key": "Cẳng tay có 3 động mạch khi: (1) còn tồn tại động mạch giữa; hoặc (2) có 2 động mạch trụ (sâu và nông, đi kèm sự hiện diện của động mạch cánh tay nông).",
+   "note": "Mục 1.3. Động mạch trụ (trang 21)."
+  },
+  {
+   "q": "Khi mô tả về hệ thống các động mạch gian cốt tách từ động mạch trụ, nhận định nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Động mạch gian cốt chung chạy xuống dưới và ra sau tới bờ trên màng gian cốt thì chia thành động mạch gian cốt trước và động mạch gian cốt sau.",
+    "B": "Động mạch gian cốt sau lướt qua bờ trên màng gian cốt ra ngăn sau dưới sự che phủ của cơ ngửa, khi lộ ra ở bờ dưới cơ ngửa thì tách động mạch gian cốt quặt ngược.",
+    "C": "Động mạch gian cốt quặt ngược chạy lên ở phía trước mỏm trên lồi cầu trong để tiếp nối với động mạch bên trụ dưới.",
+    "D": "Động mạch gian cốt trước đi trên mặt trước màng gian cốt giữa cơ gấp các ngón sâu và cơ gấp ngón cái dài, tách ra động mạch giữa cho thần kinh giữa, rồi đến bờ trên cơ sấp vuông chia nhánh trước (nhỏ hơn) và nhánh sau xuyên màng gian cốt ra cung mạch mu cổ tay."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Đúng theo mục 1.3 (trang 25).",
+    "B": "Đúng theo mục 1.3 (trang 25).",
+    "C": "Sai và là đáp án cần chọn. Động mạch gian cốt quặt ngược chạy lên sau mỏm trên lồi cầu NGOÀI (chạy trước mỏm trên lồi cầu trong là nhánh trước động mạch quặt ngược trụ).",
+    "D": "Đúng theo mục 1.3 (trang 26)."
+   },
+   "general": "Theo mục 1.3 (trang 25–26), động mạch gian cốt quặt ngược chạy lên SAU MỎM TRÊN LỒI CẦU NGOÀI (giữa mặt nông cơ ngửa và mặt sâu cơ khuỷu) để tiếp nối với động mạch bên giữa, các động mạch bên trụ và động mạch quặt ngược trụ sau.",
+   "key": "ĐM gian cốt trước: tách ĐM giữa; đến bờ trên cơ sấp vuông chia nhánh trước (cung gan cổ tay) và nhánh sau (xuyên màng gian cốt nối gian cốt sau và vào cung mu cổ tay). ĐM gian cốt quặt ngược chạy sau mỏm trên lồi cầu ngoài nối ĐM bên giữa.",
+   "note": "Mục 1.3. Động mạch trụ — Phân nhánh và tiếp nối (trang 25–26)."
+  },
+  {
+   "q": "So sánh ba nhánh xa của động mạch trụ (nhánh gan cổ tay, nhánh mu cổ tay và nhánh gan tay sâu), phát biểu nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Nhánh gan tay sâu tách ra trước khi động mạch trụ bắt chéo hãm gân gấp và đi qua bên trong ống cổ tay cùng thần kinh giữa.",
+    "B": "Nhánh mu cổ tay của động mạch trụ chạy vòng quanh mặt ngoài cổ tay dưới gân cơ duỗi ngón cái dài.",
+    "C": "Nhánh gan cổ tay chạy sau các gân gấp dài tới sàn ống cổ tay; nhánh mu cổ tay vòng quanh mặt trong khớp cổ tay gia nhập mạng mạch mu cổ tay; nhánh gan tay sâu tách ra ngay sau khi động mạch trụ bắt chéo trước hãm gân gấp, lách giữa các cơ mô út tham gia tạo cung gan tay sâu.",
+    "D": "Nhánh gan cổ tay của động mạch trụ đi nông ngay dưới cân gan tay để tạo thành cung gan tay nông."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Nhánh gan tay sâu tách ra ngay SAU khi động mạch trụ bắt chéo trước hãm gân gấp và lách giữa các cơ mô út, không đi trong ống cổ tay.",
+    "B": "Sai. Vòng mặt ngoài dưới gân duỗi ngón cái dài là động mạch QUAY; nhánh mu cổ tay của động mạch trụ vòng quanh mặt TRONG khớp cổ tay.",
+    "C": "Đúng hoàn toàn theo mục 1.3 (trang 26, 28).",
+    "D": "Sai. Cung gan tay nông do thân chính động mạch trụ cong ra ngoài tạo nên; nhánh gan cổ tay đi sâu sau các gân gấp tới sàn ống cổ tay nối nhánh gan cổ tay động mạch quay tạo cung gan cổ tay."
+   },
+   "general": "Theo mục 1.3 (trang 26, 28): ngay trước khi bắt chéo hãm gân gấp, động mạch trụ tách nhánh gan cổ tay (chạy sau các gân gấp dài tới sàn ống cổ tay) và nhánh mu cổ tay (vòng mặt trong khớp cổ tay gia nhập mạng mạch mu cổ tay); ngay sau khi bắt chéo trước hãm gân gấp, nó tách nhánh gan tay sâu lách giữa các cơ mô út tham gia tạo cung gan tay sâu.",
+   "key": "Trước hãm gân gấp: ĐM trụ tách nhánh gan cổ tay (sàn ống cổ tay) và nhánh mu cổ tay (mặt trong khớp cổ tay). Ngay sau khi qua hãm gân gấp: tách nhánh gan tay sâu (lách giữa các cơ mô út vào cung gan tay sâu).",
+   "note": "Mục 1.3. Động mạch trụ — Phân nhánh và tiếp nối (trang 26, 28)."
+  },
+  {
+   "q": "Khi mô tả về liên quan của động mạch quay dọc vùng cẳng tay trước, nhận định nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Cơ cánh tay quay nằm ở phía ngoài che phủ động mạch quay ở phần trên và được coi là cơ tùy hành của động mạch quay.",
+    "B": "Ở ngay trên cổ tay, động mạch quay nằm giữa gân cơ gan tay dài ở ngoài và gân cơ gấp cổ tay trụ ở trong.",
+    "C": "Ở phía trong, động mạch quay liên quan với cơ sấp tròn ở phần ba trên và gân cơ gấp cổ tay quay ở hai phần ba dưới.",
+    "D": "Ở phần ba giữa cẳng tay, nhánh nông thần kinh quay nằm ngay bên ngoài động mạch quay."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Đúng theo mục 1.4 (trang 29).",
+    "B": "Sai và là đáp án cần chọn. Rãnh mạch quay được giới hạn bởi gân cơ cánh tay quay (ngoài) và gân cơ gấp cổ tay quay (trong).",
+    "C": "Đúng theo mục 1.4 (trang 29).",
+    "D": "Đúng theo mục 1.4 (trang 29)."
+   },
+   "general": "Theo mục 1.4 (trang 29), ở ngay trên cổ tay (rãnh mạch quay), động mạch quay nằm giữa GÂN CƠ CÁNH TAY QUAY ở ngoài và GÂN CƠ GẤP CỔ TAY QUAY ở trong, mặt trước chỉ có da và mạc che phủ nên rất dễ bắt mạch.",
+   "key": "Động mạch quay: cơ tùy hành là cơ cánh tay quay; 1/3 giữa có nhánh nông TK quay nằm sát bên NGOÀI; rãnh mạch quay ở cổ tay nằm giữa gân cơ cánh tay quay và gân cơ gấp cổ tay quay.",
+   "note": "Mục 1.4. Động mạch quay — Liên quan (trang 29)."
+  },
+  {
+   "q": "Trên đường đi xuống ở ngăn mạc trước cẳng tay từ hố khuỷu đến cổ tay, động mạch quay lần lượt đi ở phía TRƯỚC của bảy cấu trúc theo đúng thứ tự nào sau đây?",
+   "options": {
+    "A": "Cơ cánh tay → cơ sấp tròn → cơ ngửa → cơ gấp các ngón sâu → cơ gấp ngón cái dài → xương trụ → cơ sấp vuông.",
+    "B": "Gân cơ nhị đầu cánh tay → cơ ngửa → cơ sấp tròn → đầu quay cơ gấp các ngón nông → cơ gấp ngón cái dài → cơ sấp vuông → xương quay.",
+    "C": "Gân cơ nhị đầu cánh tay → cơ gấp cổ tay quay → cơ ngửa → cơ sấp tròn → cơ sấp vuông → cơ gấp ngón cái dài → xương quay.",
+    "D": "Cơ ngửa → gân cơ nhị đầu cánh tay → cơ gấp các ngón sâu → cơ sấp tròn → cơ gấp ngón cái dài → cơ sấp vuông → xương quay."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai thứ tự (cơ sấp tròn trước cơ ngửa) và sai cấu trúc (cơ gấp các ngón sâu, xương trụ).",
+    "B": "Đúng hoàn toàn theo đúng trình tự 7 cấu trúc từ trên xuống dưới trong tài liệu (trang 29).",
+    "C": "Sai thứ tự (cơ gấp cổ tay quay nằm ở phía trong động mạch, cơ sấp vuông nằm dưới cơ gấp ngón cái dài).",
+    "D": "Sai thứ tự (gân cơ nhị đầu ở trên cơ ngửa) và sai cấu trúc (đầu quay cơ gấp các ngón nông, không phải cơ gấp các ngón sâu)."
+   },
+   "general": "Theo mục 1.4 (trang 29), trên đường đi xuống, động mạch quay lần lượt đi trước: (1) gân cơ nhị đầu cánh tay, (2) cơ ngửa, (3) cơ sấp tròn, (4) đầu quay cơ gấp các ngón nông, (5) cơ gấp ngón cái dài, (6) cơ sấp vuông và cuối cùng là (7) xương quay.",
+   "key": "Giường sau của ĐM quay từ trên xuống: gân nhị đầu → cơ ngửa → cơ sấp tròn → đầu quay gấp các ngón nông → gấp ngón cái dài → sấp vuông → đầu dưới xương quay (nơi ép mạch vào xương khi bắt mạch).",
+   "note": "Mục 1.4. Động mạch quay — Liên quan (trang 29)."
+  },
+  {
+   "q": "Khi chạy vòng ra ngoài tới mu tay rồi xuyên vào gan tay, động mạch quay lần lượt đi liên quan với các gân và cơ theo đúng trình tự nào sau đây?",
+   "options": {
+    "A": "Đi trên (nông hơn) gân cơ giạng ngón cái dài và duỗi ngón cái ngắn → qua hõm lào giải phẫu → đi trên gân cơ duỗi ngón cái dài → xuyên qua ống cổ tay vào gan tay.",
+    "B": "Đi dưới gân cơ duỗi ngón cái dài → qua hõm lào giải phẫu → đi dưới gân cơ giạng ngón cái dài → đi giữa hai đầu cơ gian cốt mu tay thứ hai.",
+    "C": "Đi dưới gân cơ giạng ngón cái dài và cơ duỗi ngón cái ngắn → qua hõm lào giải phẫu → đi dưới gân cơ duỗi ngón cái dài → đi giữa hai đầu cơ gian cốt mu tay thứ nhất → đi giữa hai đầu cơ khép ngón cái để vào mặt sâu gan tay.",
+    "D": "Đi dưới gân cơ duỗi cổ tay quay dài và ngắn → đi giữa cơ khép ngón cái và cơ đối chiếu ngón cái → tạo cung gan tay nông."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Động mạch quay đi DƯỚI (sâu hơn) cả 3 gân giới hạn hõm lào và KHÔNG đi qua ống cổ tay.",
+    "B": "Sai thứ tự gân (vào hõm lào từ bờ ngoài nên đi dưới giạng dài + duỗi ngắn trước, rồi mới ra dưới duỗi dài) và đi qua cơ gian cốt mu tay thứ NHẤT.",
+    "C": "Đúng hoàn toàn theo mục 1.4 (trang 31) và mục 1.5 (trang 39).",
+    "D": "Sai đường đi và động mạch quay tạo cung gan tay SÂU (không phải cung gan tay nông)."
+   },
+   "general": "Theo mục 1.4 (trang 31) và mục 1.5 (trang 39): động mạch quay vòng ra ngoài đi dưới gân cơ giạng ngón cái dài và duỗi ngón cái ngắn, qua sàn hõm lào giải phẫu, đi dưới gân cơ duỗi ngón cái dài tới khe giữa nền xương đốt bàn I và II, xuyên ra trước giữa hai đầu cơ gian cốt mu tay thứ nhất rồi giữa hai đầu cơ khép ngón cái để vào mặt sâu gan tay tạo cung gan tay sâu.",
+   "key": "Hành trình ĐM quay vào cung gan tay sâu: dưới giạng cái dài & duỗi cái ngắn → sàn hõm lào → dưới duỗi cái dài → giữa 2 đầu gian cốt mu tay 1 → giữa 2 đầu cơ khép ngón cái.",
+   "note": "Mục 1.4 và Mục 1.5 (trang 31, 39)."
+  },
+  {
+   "q": "Đối chiếu nguồn gốc và đường đi của các nhánh tách từ động mạch quay ở vùng cổ tay và bàn tay, phát biểu nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Cung mu cổ tay được tạo nên do nhánh mu cổ tay của động mạch quay nối với nhánh mu cổ tay của động mạch trụ và nhánh tận của động mạch gian cốt trước, tách ra ba động mạch mu đốt bàn tay (đi trên cơ gian cốt mu tay 2, 3, 4).",
+    "B": "Động mạch quay ngón trỏ tách từ cung gan tay nông và đi vào cấp máu cho bờ trong ngón trỏ.",
+    "C": "Động mạch mu đốt bàn tay thứ nhất tách trực tiếp từ động mạch quay ngay trước khi nó đi giữa hai đầu cơ gian cốt mu tay thứ nhất, chia nhánh cho bờ trong ngón cái và bờ ngoài ngón trỏ.",
+    "D": "Động mạch chính ngón cái tách từ động mạch quay ở mặt phẳng giữa cơ gian cốt mu tay thứ nhất và cơ khép ngón cái, chia hai nhánh cho hai bờ ngón cái gần khớp đốt bàn tay - đốt ngón tay."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Đúng theo mục 1.4 (trang 34–35).",
+    "B": "Sai và là đáp án cần chọn. Động mạch quay ngón trỏ tách từ ĐM chính ngón cái hoặc cung gan tay sâu và cấp máu cho bờ NGOÀI ngón trỏ.",
+    "C": "Đúng theo mục 1.4 (trang 35).",
+    "D": "Đúng theo mục 1.4 (trang 35)."
+   },
+   "general": "Theo mục 1.4 (trang 35), động mạch quay ngón trỏ có thể tách từ động mạch chính ngón cái hoặc từ CUNG GAN TAY SÂU (không phải cung gan tay nông) và đi vào bờ NGOÀI ngón trỏ (bờ trong ngón trỏ do động mạch gan ngón chung của cung gan tay nông cấp máu).",
+   "key": "Cung mu cổ tay chỉ tách 3 ĐM mu đốt bàn (cho khoang 2, 3, 4); còn ĐM mu đốt bàn thứ nhất tách trực tiếp từ ĐM quay. Ở gan tay, ĐM quay cho ĐM chính ngón cái (2 bờ ngón I) và ĐM quay ngón trỏ (bờ ngoài ngón II).",
+   "note": "Mục 1.4. Động mạch quay — Phân nhánh và tiếp nối (trang 34–35)."
+  },
+  {
+   "q": "Nhận định nào sau đây là CHÍNH XÁC khi mô tả về cung gan tay nông?",
+   "options": {
+    "A": "Cung gan tay nông chủ yếu do động mạch trụ cong ra ngoài tạo thành, thường khép kín bằng cách nối với một nhánh của động mạch quay (nhánh gan tay nông, động mạch chính ngón cái hoặc động mạch quay ngón trỏ).",
+    "B": "Cung gan tay nông nằm ở phía sau các gân gấp dài và ngay trước các cơ gian cốt.",
+    "C": "Cung gan tay nông tách ra bốn động mạch gan ngón chung đi vào cả bốn khoảng kẽ giữa năm ngón tay.",
+    "D": "Khi cung gan tay nông không khép kín, nó hoàn toàn được tạo nên bởi động mạch quay."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 1.5 (trang 36).",
+    "B": "Sai. Cung gan tay nông nằm ngay SAU CÂN GAN TAY và TRƯỚC các thần kinh và gân gấp (nằm sau gân gấp và trước cơ gian cốt là cung gan tay sâu).",
+    "C": "Sai. Cung gan tay nông tách ra 1 động mạch gan ngón riêng cho bờ trong ngón V và BA động mạch gan ngón chung (chạy vào 3 kẽ giữa ngón II–III, III–IV và IV–V).",
+    "D": "Sai. Khi cung gan tay nông không khép kín, nó hoàn toàn được tạo nên bởi ĐỘNG MẠCH TRỤ (trang 38)."
+   },
+   "general": "Theo mục 1.5 (trang 36, 38), cung gan tay nông chủ yếu do động mạch trụ cong ra phía ngoài tạo thành và thường được khép kín bởi nhánh gan tay nông, động mạch chính ngón cái hoặc động mạch quay ngón trỏ của động mạch quay.",
+   "key": "Cung gan tay nông (chủ yếu ĐM trụ): nằm ngay sau cân gan tay, trước gân gấp; điểm lồi xa nhất ngang bờ dưới ngón cái giạng hết cỡ; tách 1 ĐM gan ngón (bờ trong ngón V) + 3 ĐM gan ngón chung (cấp máu từ bờ ngoài ngón V đến bờ trong ngón II).",
+   "note": "Mục 1.5. Các cung gan tay — Cung gan tay nông (trang 36, 38)."
+  },
+  {
+   "q": "Đối chiếu đặc điểm giải phẫu giữa cung gan tay nông và cung gan tay sâu, phát biểu nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Cung gan tay nông nằm xa hơn (về phía ngón tay) so với cung gan tay sâu, với nơi lồi xa nhất ngang mức bờ dưới của một ngón cái giạng hết cỡ.",
+    "B": "Cung gan tay sâu được tạo thành chủ yếu bởi thân chính động mạch trụ nối với nhánh gan tay nông của động mạch quay.",
+    "C": "Cung gan tay sâu nằm dưới (sau) các gân gấp, bắt chéo trước các cơ gian cốt và nền xương đốt bàn tay, chạy gần như song song với nhánh sâu thần kinh trụ.",
+    "D": "Cung gan tay sâu tách ra ba động mạch gan đốt bàn (khoang 2–4) đổ vào các động mạch gan ngón chung của cung nông, và ba nhánh xuyên chạy ra mu tay đổ vào các động mạch mu đốt bàn."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Đúng theo mục 1.5 (trang 36) và Hình 466 (trang 27).",
+    "B": "Sai và là đáp án cần chọn. Đã tráo đổi cấu tạo của cung gan tay nông sang cung gan tay sâu.",
+    "C": "Đúng theo mục 1.5 (trang 39).",
+    "D": "Đúng theo mục 1.5 (trang 39)."
+   },
+   "general": "Cung gan tay SÂU được tạo thành chủ yếu bởi ĐỘNG MẠCH QUAY nối ở bờ trong gan tay với nhánh gan tay sâu của động mạch trụ (còn thân chính động mạch trụ nối nhánh gan tay nông động mạch quay tạo nên cung gan tay NÔNG).",
+   "key": "Cung nông = ĐM trụ + nhánh gan tay nông ĐM quay (nằm xa hơn, trước gân gấp). Cung sâu = ĐM quay + nhánh gan tay sâu ĐM trụ (nằm gần hơn, sau gân gấp, đi cùng nhánh sâu TK trụ).",
+   "note": "Mục 1.5. Các cung gan tay (trang 36–39)."
+  },
+  {
+   "q": "Nhận định nào sau đây là CHÍNH XÁC khi mô tả về nguyên ủy, đường đi và nơi đổ vào của tĩnh mạch đầu?",
+   "options": {
+    "A": "Tĩnh mạch đầu có nguyên ủy từ trên hõm lào giải phẫu tại nền ngón cái, chạy lên vòng quanh bờ ngoài phần xa cẳng tay ra mặt trước - ngoài cẳng tay, khuỷu và cánh tay để vào tam giác delta - ngực, rồi xuyên mạc sâu ngay dưới xương đòn đổ vào tĩnh mạch nách.",
+    "B": "Tĩnh mạch đầu bắt đầu từ bờ trong mạng tĩnh mạch mu tay, chạy lên mặt sau - trong cẳng tay rồi xuyên mạc cánh tay ở giữa cánh tay đổ vào tĩnh mạch cánh tay.",
+    "C": "Tĩnh mạch đầu đi xuống dưới bờ dưới cơ tròn lớn để liên tiếp trực tiếp trở thành tĩnh mạch nách.",
+    "D": "Tĩnh mạch đầu không bao giờ tiếp nối với tĩnh mạch nền ở vùng khuỷu."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 2.1.2 (trang 42).",
+    "B": "Sai. Đây là đường đi của TĨNH MẠCH NỀN.",
+    "C": "Sai. Tĩnh mạch liên tiếp trở thành tĩnh mạch nách ở bờ dưới cơ tròn lớn là TĨNH MẠCH NỀN.",
+    "D": "Sai. Tĩnh mạch đầu tiếp nối với tĩnh mạch nền ở vùng khuỷu thông qua tĩnh mạch giữa khuỷu (trừ trường hợp biến thể vắng mặt tĩnh mạch giữa khuỷu)."
+   },
+   "general": "Theo mục 2.1.2 (trang 42), tĩnh mạch đầu có nguyên ủy từ trên hõm lào giải phẫu tại nền ngón cái (từ mạng tĩnh mạch mu bàn tay), vòng bờ ngoài phần xa cẳng tay lên mặt trước - ngoài cẳng tay, khuỷu, cánh tay vào tam giác đòn ngực (tam giác delta - ngực), xuyên qua mạc sâu ngay dưới xương đòn và đổ vào tĩnh mạch nách.",
+   "key": "Tĩnh mạch đầu: từ trên hõm lào (bờ ngoài) → mặt trước-ngoài chi trên → tam giác delta-ngực → xuyên mạc đòn-ngực đổ vào tĩnh mạch nách.",
+   "note": "Mục 2.1.2. Tĩnh mạch đầu (trang 42)."
+  },
+  {
+   "q": "So sánh đặc điểm giải phẫu của tĩnh mạch nền với tĩnh mạch đầu, phát biểu nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Tĩnh mạch nền chạy nông suốt toàn bộ chiều dài cánh tay cho tới tận tam giác delta - ngực mới xuyên qua mạc đòn - ngực.",
+    "B": "Tĩnh mạch nền có nguyên ủy từ mạng lưới tĩnh mạch gan bàn tay và chạy thẳng ở giữa mặt trước cẳng tay.",
+    "C": "Tĩnh mạch nền đổ trực tiếp vào tĩnh mạch dưới đòn ở phía trên xương đòn.",
+    "D": "Tĩnh mạch nền bắt đầu từ bờ trong mạng tĩnh mạch nông mu tay, chạy lên mặt sau - trong cẳng tay, vòng ra mặt trước ngay dưới khuỷu, lên mặt trước - trong cánh tay rồi xuyên mạc cánh tay đi vào sâu ở khoảng giữa cánh tay và trở thành tĩnh mạch nách tại bờ dưới cơ tròn lớn."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Đó là đặc điểm đi nông lên tận tam giác delta - ngực của tĩnh mạch ĐẦU.",
+    "B": "Sai. Tĩnh mạch thu máu từ mạng lưới tĩnh mạch gan bàn tay đi lên ở mặt trước - trong cẳng tay là TĨNH MẠCH GIỮA CẲNG TAY.",
+    "C": "Sai. Tĩnh mạch nền trở thành tĩnh mạch nách tại bờ dưới cơ tròn lớn.",
+    "D": "Đúng hoàn toàn theo mục 2.1.3 (trang 42)."
+   },
+   "general": "Theo mục 2.1.3 (trang 42), tĩnh mạch nền bắt đầu từ bờ trong mạng tĩnh mạch nông mu tay, chạy lên mặt sau - trong cẳng tay, ra mặt trước ngay dưới khuỷu, lên mặt trước - trong khuỷu và cánh tay, xuyên qua mạc cánh tay đi vào sâu ở khoảng giữa cánh tay, tiếp tục đi lên nửa trên cánh tay và tới bờ dưới cơ tròn lớn thì trở thành tĩnh mạch nách.",
+   "key": "Tĩnh mạch nền xuyên mạc cánh tay vào sâu ở khoảng GIỮA cánh tay (sớm hơn nhiều so với tĩnh mạch đầu) và đổi tên thành tĩnh mạch nách tại bờ dưới cơ tròn lớn.",
+   "note": "Mục 2.1.3. Tĩnh mạch nền (trang 42)."
+  },
+  {
+   "q": "Khi mô tả về tĩnh mạch giữa khuỷu và tĩnh mạch giữa cẳng tay, nhận định nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Tĩnh mạch giữa khuỷu nối tĩnh mạch đầu và tĩnh mạch nền ở vùng hố khuỷu, tạo nên các dạng chữ H hoặc chữ M tùy trường hợp.",
+    "B": "Khi tĩnh mạch giữa khuỷu vắng mặt, tĩnh mạch đầu và tĩnh mạch nền không nối với nhau ở khuỷu, và khi đó tĩnh mạch giữa cẳng tay đổ vào tĩnh mạch nền.",
+    "C": "Tĩnh mạch giữa cẳng tay thu máu chủ yếu từ mạng tĩnh mạch mu bàn tay và đi dọc mặt sau cẳng tay lên hố khuỷu.",
+    "D": "Tĩnh mạch giữa cẳng tay thu máu từ mạng lưới tĩnh mạch gan bàn tay, đi lên ở mặt trước - trong cẳng tay tới khuỷu rồi đổ vào tĩnh mạch nền hoặc tĩnh mạch giữa khuỷu, hoặc chẽ đôi thành tĩnh mạch giữa nền và tĩnh mạch giữa đầu."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Đúng theo mục 2.1.4 (trang 42).",
+    "B": "Đúng theo mục 2.1.4 (trang 42).",
+    "C": "Sai và là đáp án cần chọn. Tĩnh mạch giữa cẳng tay dẫn lưu mạng lưới tĩnh mạch GAN bàn tay và chạy ở mặt trước - trong cẳng tay.",
+    "D": "Đúng theo mục 2.1.5 (trang 42)."
+   },
+   "general": "Theo mục 2.1.5 (trang 42), tĩnh mạch giữa cẳng tay thu máu từ mạng lưới tĩnh mạch GAN BÀN TAY và đi lên ở mặt TRƯỚC - TRONG cẳng tay tới khuỷu (không phải từ mu bàn tay hay đi mặt sau cẳng tay).",
+   "key": "Mạng tĩnh mạch MU bàn tay → tĩnh mạch đầu và tĩnh mạch nền. Mạng lưới tĩnh mạch GAN bàn tay → tĩnh mạch giữa cẳng tay (đổ vào nền, giữa khuỷu hoặc chẽ đôi thành giữa nền + giữa đầu).",
+   "note": "Mục 2.1.4 và 2.1.5 (trang 42)."
+  },
+  {
+   "q": "Theo mục 2.2 về các tĩnh mạch sâu của chi trên, phát biểu nào sau đây là CHÍNH XÁC?",
+   "options": {
+    "A": "Mỗi động mạch ở chi trên kể cả động mạch nách đều có đúng hai tĩnh mạch tùy hành đi kèm.",
+    "B": "Tĩnh mạch nách là sự tiếp tục trực tiếp của tĩnh mạch đầu từ bờ dưới cơ tròn lớn.",
+    "C": "Các tĩnh mạch cánh tay không bao giờ đổ vào tĩnh mạch nền mà luôn chạy thẳng lên đổ vào tĩnh mạch dưới đòn.",
+    "D": "Động mạch nách có một tĩnh mạch đi kèm, còn các động mạch khác của chi trên mỗi động mạch có hai tĩnh mạch đi kèm; riêng các tĩnh mạch mũ cánh tay thường đổ về tĩnh mạch nền."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Động mạch nách chỉ có MỘT tĩnh mạch đi kèm (tĩnh mạch nách).",
+    "B": "Sai. Tĩnh mạch nách là sự tiếp tục của TĨNH MẠCH NỀN (tĩnh mạch đầu chỉ là một nhánh bên đổ vào tĩnh mạch nách ở vùng tam giác delta - ngực).",
+    "C": "Sai. Theo trang 43, các tĩnh mạch cánh tay đổ vào đầu xa tĩnh mạch nách hoặc vào tĩnh mạch nền.",
+    "D": "Đúng hoàn toàn theo mục 2.2 (trang 43)."
+   },
+   "general": "Theo mục 2.2 (trang 43): động mạch nách có MỘT tĩnh mạch đi kèm, các động mạch còn lại mỗi động mạch có HAI tĩnh mạch đi kèm; tĩnh mạch nách bắt đầu từ bờ dưới cơ tròn lớn là sự tiếp tục của tĩnh mạch nền; các nhánh bên của tĩnh mạch nách gồm tĩnh mạch đầu và các tĩnh mạch đi kèm nhánh động mạch nách, nhưng riêng các tĩnh mạch mũ cánh tay thường đổ về tĩnh mạch nền.",
+   "key": "Quy luật tĩnh mạch sâu chi trên: ĐM nách có 1 TM (TM nách = tiếp tục TM nền ở bờ dưới cơ tròn lớn); các ĐM còn lại có 2 TM tùy hành. Chi tiết dễ quên: các tĩnh mạch mũ cánh tay thường đổ về tĩnh mạch nền.",
+   "note": "Mục 2.2. Tĩnh mạch sâu (trang 43)."
+  },
+  {
+   "q": "Theo sơ đồ các điểm bắt mạch động mạch ở chi trên (trang 41), có thể sờ trực tiếp mạch đập của động mạch chi trên tại những vị trí nào sau đây?",
+   "options": {
+    "A": "Chỉ bắt được động mạch quay ở cổ tay và động mạch cánh tay ở hố khuỷu, không thể sờ được động mạch trụ hay động mạch nách.",
+    "B": "Động mạch trụ có thể dễ dàng sờ thấy ở phần ba trên cẳng tay ngay trên cơ sấp tròn.",
+    "C": "Động mạch cánh tay chỉ sờ thấy ở hố khuỷu, không thể sờ dọc chiều dài cánh tay.",
+    "D": "Điểm mạch nách, điểm mạch cánh tay ở giữa cánh tay và hố khuỷu, điểm mạch quay ở phần xa cẳng tay và ở hõm lào giải phẫu, điểm mạch trụ ở phần xa cẳng tay."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Cả động mạch nách và động mạch trụ (ở gần cổ tay khi các cơ trở thành gân) đều có thể sờ thấy.",
+    "B": "Sai. Theo trang 23, ở 1/3 trên cẳng tay động mạch trụ đi sâu dưới cơ sấp tròn và ở phần trên đoạn thẳng nằm sâu giữa các cơ nên không dễ dàng sờ thấy; chỉ gần cổ tay mới sờ thấy.",
+    "C": "Sai. Theo trang 15, có thể sờ được động mạch cánh tay dọc suốt chiều dài của nó.",
+    "D": "Đúng và đầy đủ cả 6 điểm bắt mạch minh họa trên trang 41."
+   },
+   "general": "Theo hình các điểm mạch chi trên (trang 41), mục 1.1 (trang 13), mục 1.2 (trang 15), mục 1.3 (trang 23) và mục 1.4 (trang 36): có 6 vị trí bắt mạch được minh họa gồm điểm mạch nách, điểm mạch cánh tay ở giữa cánh tay, điểm mạch cánh tay ở hố khuỷu, điểm mạch quay ở phần xa cẳng tay, điểm mạch quay ở hõm lào giải phẫu và điểm mạch trụ ở phần xa cẳng tay.",
+   "key": "6 điểm bắt mạch chi trên: (1) ĐM nách (trong cơ quạ - cánh tay), (2) ĐM cánh tay giữa cánh tay, (3) ĐM cánh tay ở hố khuỷu (trong gân cơ nhị đầu), (4) ĐM quay phần xa cẳng tay, (5) ĐM quay ở hõm lào giải phẫu, (6) ĐM trụ phần xa cẳng tay.",
+   "note": "Mục 1.1–1.4 và Hình Các điểm bắt mạch chi trên (trang 13, 15, 23, 36, 41)."
+  },
+  {
+   "q": "Quan sát các hình minh họa vùng cấp máu chủ yếu của động mạch trụ và động mạch quay ở các ngón tay (trang 36–38, 40), nhận định nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Động mạch trụ cấp máu chủ yếu cho ngón cái và bờ ngoài ngón trỏ thông qua động mạch chính ngón cái.",
+    "B": "Cung gan tay nông (chủ yếu do động mạch trụ) cấp máu chủ yếu cho ngón V, ngón IV, ngón III và bờ trong ngón II; còn động mạch quay cấp máu chủ yếu cho ngón cái và bờ ngoài ngón II (qua động mạch chính ngón cái và động mạch quay ngón trỏ).",
+    "C": "Động mạch quay chỉ cấp máu cho mặt mu tay mà không tham gia cấp máu cho bất kỳ ngón tay nào ở mặt gan tay.",
+    "D": "Các động mạch gan đốt bàn từ cung gan tay sâu không có bất kỳ sự tiếp nối nào với các động mạch gan ngón chung của cung gan tay nông."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Động mạch chính ngón cái tách từ động mạch QUAY.",
+    "B": "Đúng hoàn toàn theo mục 1.4, 1.5 và hình minh họa trang 36–38, 40.",
+    "C": "Sai. Động mạch quay tạo cung gan tay sâu, tách động mạch chính ngón cái và động mạch quay ngón trỏ ở gan tay.",
+    "D": "Sai. Theo trang 38–39, các động mạch gan đốt bàn từ cung gan tay sâu đổ vào các động mạch gan ngón chung của cung gan tay nông ở gần các khớp đốt bàn - đốt ngón."
+   },
+   "general": "Theo mục 1.4, 1.5 và các sơ đồ vùng cấp máu chủ yếu (trang 35–40): cung gan tay nông (chủ yếu do động mạch trụ) tách 1 động mạch gan ngón cho bờ trong ngón V và 3 động mạch gan ngón chung chia đôi cấp máu cho bờ ngoài ngón V, hai bờ ngón IV, hai bờ ngón III và bờ trong ngón II (tức 3,5 ngón trong); còn động mạch quay cấp máu chủ yếu cho ngón cái và bờ ngoài ngón trỏ (1,5 ngón ngoài) qua động mạch chính ngón cái và động mạch quay ngón trỏ.",
+   "key": "Quy luật 3,5 trong – 1,5 ngoài ở gan tay: ĐM trụ (cung nông) cấp máu chính cho 3,5 ngón trong (V, IV, III, nửa trong II); ĐM quay cấp máu chính cho 1,5 ngón ngoài (ngón I và bờ ngoài ngón II).",
+   "note": "Mục 1.4, 1.5 và Hình vùng cấp máu bàn tay (trang 35–40)."
+  },
+  {
+   "q": "Một nam sinh 18 tuổi đi khám sức khỏe phát hiện huyết áp đo ở hai tay rất cao (165/95 mmHg) trong khi mạch đùi hai bên yếu và chậm hơn rõ rệt so với mạch quay. Phim chụp X-quang ngực thẳng cho thấy hình ảnh khuyết lõm thành rãnh dọc bờ dưới của nhiều xương sườn. Tổn thương hẹp bẩm sinh nằm ở vị trí nào trên cung động mạch chủ và cơ chế nào tạo ra dấu hiệu khuyết bờ dưới xương sườn?",
+   "options": {
+    "A": "Hẹp ở sau vị trí ống động mạch; tuần hoàn bên phát triển mạnh qua các tiếp nối giữa nhánh trên và dưới chỗ hẹp làm các động mạch gian sườn giãn to đè mòn bờ dưới xương sườn.",
+    "B": "Hẹp ở trước thân động mạch cánh tay đầu; các tĩnh mạch gian sườn giãn to gây khuyết bờ trên xương sườn.",
+    "C": "Hẹp ở giữa thân động mạch cánh tay đầu và động mạch cảnh chung trái; động mạch ngực trong bị tắc hoàn toàn.",
+    "D": "Hẹp ở động mạch chủ lên ngay trên lỗ động mạch vành; các nhánh động mạch vành giãn to đè vào xương sườn."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo phần liên hệ lâm sàng mục 1.0.2 (trang 3).",
+    "B": "Sai. Nếu hẹp trước thân động mạch cánh tay đầu thì huyết áp hai tay sẽ không tăng cao, và cấu trúc gây khuyết bờ dưới xương sườn là các ĐỘNG mạch gian sườn giãn to.",
+    "C": "Sai. Nếu hẹp giữa thân cánh tay đầu và cảnh chung trái thì huyết áp tay trái sẽ thấp hơn tay phải; hơn nữa động mạch ngực trong giãn to để cấp máu vòng chứ không bị tắc.",
+    "D": "Sai. Hẹp động mạch chủ lên không gây huyết áp cao ở cả hai tay hay giãn động mạch gian sườn."
+   },
+   "general": "Trong hẹp động mạch chủ sau vị trí ống động mạch (sau nguyên ủy động mạch dưới đòn trái), cả hai chi trên đều nhận máu áp lực cao từ đoạn trên chỗ hẹp trong khi phần dưới cơ thể bị giảm tưới máu (mạch đùi yếu). Để bù trừ, tuần hoàn bên trên thành ngực - bụng phát triển mạnh nối giữa các nhánh động mạch trên chỗ tắc (như động mạch ngực trong, nhánh động mạch dưới đòn) với các động mạch gian sườn sau dưới chỗ tắc; các động mạch gian sườn giãn rất to và đập mạnh làm khuyết thành rãnh ở bờ dưới các xương sườn.",
+   "key": "Hẹp eo ĐM chủ sau ống: HA hai tay cao, mạch đùi yếu, dấu hiệu khuyết bờ dưới xương sườn do các ĐM gian sườn giãn to làm tuần hoàn bên.",
+   "note": "Kiến thức từ file: Hẹp động mạch chủ sau vị trí ống động mạch, phát triển tuần hoàn bên thành ngực - bụng và giãn to các động mạch gian sườn gây khuyết bờ dưới xương sườn (Mục 1.0.2, trang 3). Kiến thức bổ sung ngoài file: Triệu chứng lâm sàng kinh điển tăng huyết áp hai tay kèm mạch đùi yếu và chậm trên phim X-quang ngực. Suy luận: HA hai tay cao + mạch đùi yếu + khuyết bờ dưới xương sườn → hẹp ĐM chủ sau ống động mạch."
+  },
+  {
+   "q": "Một trẻ em 10 tuổi đến khám vì đau đầu và mệt mỏi khi gắng sức. Bác sĩ đo huyết áp ở hai chi trên ghi nhận huyết áp cánh tay phải là 145/90 mmHg, trong khi huyết áp cánh tay trái chỉ đạt 95/60 mmHg và mạch quay trái yếu hơn hẳn mạch quay phải. Vị trí hẹp bẩm sinh trên cung động mạch chủ phù hợp NHẤT với sự chênh lệch áp lực giữa hai chi trên này là:",
+   "options": {
+    "A": "Nằm sau vị trí ống động mạch, ở dưới nguyên ủy của động mạch dưới đòn trái.",
+    "B": "Nằm tại nguyên ủy của động mạch chủ lên ngay trên van động mạch chủ.",
+    "C": "Nằm trước vị trí ống động mạch, ở đoạn giữa thân động mạch cánh tay đầu và động mạch dưới đòn trái.",
+    "D": "Nằm tại chỗ chia đôi của thân động mạch cánh tay đầu ngang khớp ức đòn phải."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Nếu hẹp sau ống động mạch (sau nguyên ủy động mạch dưới đòn trái), cả hai chi trên đều tách trước chỗ hẹp nên huyết áp hai tay bằng nhau và cùng cao.",
+    "B": "Sai. Hẹp ở động mạch chủ lên làm giảm huyết áp đồng đều ở cả hai tay.",
+    "C": "Đúng hoàn toàn theo mục 1.0.2 (trang 3).",
+    "D": "Sai. Hẹp tại đầu xa thân cánh tay đầu sẽ làm huyết áp tay PHẢI thấp hơn tay trái, ngược với ca bệnh."
+   },
+   "general": "Theo phần liên hệ lâm sàng mục 1.0.2 (trang 3), nếu chỗ hẹp động mạch chủ nằm trước vị trí ống động mạch và ở đoạn giữa thân động mạch cánh tay đầu với động mạch dưới đòn trái, thì chi trên bên phải vẫn nhận máu áp lực cao từ đoạn trên chỗ hẹp (qua thân cánh tay đầu → động mạch dưới đòn phải), còn chi trên bên trái (qua động mạch dưới đòn trái tách sau chỗ hẹp) bị ảnh hưởng trực tiếp và có áp lực động mạch thấp hơn rõ rệt so với bên phải.",
+   "key": "HA tay phải cao, HA tay trái thấp → chỗ hẹp nằm trên cung ĐM chủ ở khoảng giữa thân ĐM cánh tay đầu và ĐM dưới đòn trái (trước ống động mạch).",
+   "note": "Kiến thức từ file: Vị trí 3 nhánh lớn của cung động mạch chủ và hệ quả lâm sàng của hẹp trước ống nằm giữa thân cánh tay đầu và động mạch dưới đòn trái (Mục 1.0.2, trang 2–3). Kiến thức bổ sung ngoài file: Giá trị đo huyết áp so sánh hai tay và mạch quay hai bên trong thăm khám tim mạch. Suy luận: HA tay phải cao, HA tay trái thấp → chỗ hẹp tách rời nguồn cấp máu tay phải (trên chỗ hẹp) và tay trái (dưới chỗ hẹp)."
+  },
+  {
+   "q": "Một bệnh nhân nữ 25 tuổi đến khám vì cảm giác nuốt nghẹn thức ăn đặc kéo dài nhiều năm, không có tổn thương niêm mạc thực quản trên nội soi. Chụp cắt lớp vi tính mạch máu lồng ngực phát hiện một bất thường bẩm sinh về nguyên ủy của nhánh động mạch cấp máu cho chi trên bên phải: thay vì tách từ thân động mạch cánh tay đầu, động mạch này tách từ phần xa của cung động mạch chủ rồi vòng sang phải tạo thành một vòng mạch ôm quanh khí quản và thực quản. Động mạch có nguyên ủy bất thường này là:",
+   "options": {
+    "A": "Động mạch dưới đòn phải.",
+    "B": "Động mạch cảnh chung trái.",
+    "C": "Động mạch ngực trong phải.",
+    "D": "Động mạch đốt sống trái."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo phần liên hệ lâm sàng trang 3.",
+    "B": "Sai. Động mạch cảnh chung trái bình thường đã tách trực tiếp từ cung động mạch chủ và cấp máu cho đầu cổ bên trái, không cấp máu cho chi trên phải.",
+    "C": "Sai. Động mạch ngực trong là nhánh bên của động mạch dưới đòn, không tạo vòng mạch quanh thực quản.",
+    "D": "Sai. Động mạch đốt sống trái có thể tách trực tiếp từ cung động mạch chủ nhưng cấp máu cho vùng đầu cổ – não sau chứ không cấp máu cho chi trên bên phải."
+   },
+   "general": "Theo mục 1.0.2 — Bất thường nguyên ủy của các mạch máu lớn (trang 3), động mạch dưới đòn phải có thể xuất phát bất thường từ phần xa của cung động mạch chủ và chạy vòng sang phải (tài liệu mô tả chạy ra trước thực quản để cấp máu cho cánh tay phải), kết quả là các mạch máu lớn tạo thành một vòng mạch xung quanh khí quản và thực quản gây chèn ép và khó nuốt.",
+   "key": "Động mạch dưới đòn phải tách bất thường từ phần xa cung ĐM chủ chạy vòng sang phải tạo vòng mạch chèn ép thực quản gây khó nuốt.",
+   "note": "Kiến thức từ file: Bất thường động mạch dưới đòn phải có nguyên ủy từ phần xa cung động mạch chủ tạo vòng mạch quanh khí quản và thực quản gây khó nuốt (Mục 1.0.2, trang 3). Kiến thức bổ sung ngoài file: Bệnh cảnh lâm sàng khó nuốt thức ăn đặc do chèn ép thực quản từ ngoài (khó nuốt do mạch máu) có nội soi niêm mạc bình thường. Suy luận: Nuốt nghẹn + mạch máu cấp máu chi trên phải tách từ phần xa cung ĐM chủ → động mạch dưới đòn phải bất thường."
+  },
+  {
+   "q": "Một bệnh nhân nam 68 tuổi có tiền sử tăng huyết áp lâu năm đến khám vì khàn tiếng tiến triển dần trong 3 tháng kèm soi thanh quản thấy liệt dây thanh âm bên trái. Chụp cắt lớp vi tính ngực phát hiện túi phình lớn ở mặt dưới cung động mạch chủ ngay gần vị trí dây chằng động mạch. Cấu trúc thần kinh nào đi ngay dưới cung động mạch chủ (ở bên trái dây chằng động mạch) đã bị túi phình chèn ép?",
+   "options": {
+    "A": "Thần kinh thanh quản quặt ngược trái.",
+    "B": "Thần kinh hoành trái.",
+    "C": "Thần kinh lang thang phải.",
+    "D": "Đám rối thần kinh cánh tay."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn về vị trí liên quan dưới cung động mạch chủ (bên trái dây chằng động mạch) và biểu hiện liệt dây thanh âm trái.",
+    "B": "Sai. Thần kinh hoành trái đi ở phía trước - trái cung động mạch chủ xuống chi phối cơ hoành, không gây liệt dây thanh âm.",
+    "C": "Sai. Thần kinh lang thang phải nằm ở phía sau - bên thân động mạch cánh tay đầu, không vòng dưới cung động mạch chủ.",
+    "D": "Sai. Đám rối thần kinh cánh tay nằm ở vùng nền cổ và nách, không liên quan mặt dưới cung động mạch chủ."
+   },
+   "general": "Theo mục 1.0.2 (trang 2), liên quan ở phía dưới của cung động mạch chủ gồm chỗ chẽ đôi động mạch phổi, phế quản chính trái, dây chằng động mạch và THẦN KINH THANH QUẢN QUẶT NGƯỢC TRÁI (nằm ở bên trái dây chằng động mạch). Thần kinh này vòng dưới cung động mạch chủ để đi lên chi phối vận động các cơ nội tại thanh quản bên trái; do đó túi phình mặt dưới cung động mạch chủ chèn ép thần kinh này gây liệt dây thanh âm trái và khàn tiếng.",
+   "key": "Mặt dưới cung động mạch chủ liên quan trực tiếp với dây chằng động mạch và thần kinh thanh quản quặt ngược trái (ở bên trái dây chằng động mạch) → phình cung ĐM chủ dễ gây khàn tiếng.",
+   "note": "Kiến thức từ file: Liên quan phía dưới cung động mạch chủ gồm dây chằng động mạch và thần kinh thanh quản quặt ngược trái nằm ở bên trái dây chằng động mạch (Mục 1.0.2, trang 2). Kiến thức bổ sung ngoài file: Hội chứng phình cung động mạch chủ chèn ép thần kinh thanh quản quặt ngược trái gây liệt dây thanh âm trái và khàn tiếng. Suy luận: Phình mặt dưới cung ĐM chủ gần dây chằng động mạch + liệt dây thanh trái → chèn ép thần kinh thanh quản quặt ngược trái."
+  },
+  {
+   "q": "Một bệnh nhân nam 34 tuổi bị tai nạn ô tô lao ngực ra trước theo quán tính gây gãy kín xương sườn I bên phải kèm tổn thương rách đoạn chuyển tiếp giữa động mạch dưới đòn phải và động mạch nách phải. Dù động mạch chính bị tắc nghẽn tại vị trí gãy xương sườn I, bàn tay phải vẫn ấm và không bị hoại tử thiếu máu hoàn toàn. Đường tuần hoàn bàng hệ quan trọng nhất duy trì cấp máu xuống động mạch nách dưới chỗ tắc là vòng nối quanh xương vai giữa các nhánh nào?",
+   "options": {
+    "A": "Động mạch bên trụ trên và động mạch bên trụ dưới tiếp nối với động mạch quặt ngược trụ.",
+    "B": "Động mạch trên vai và động mạch lưng vai (từ động mạch dưới đòn) tiếp nối với động mạch mũ vai (từ động mạch dưới vai của động mạch nách).",
+    "C": "Động mạch gian cốt trước và động mạch gian cốt sau tiếp nối tại cung mu cổ tay.",
+    "D": "Động mạch quay và động mạch trụ tiếp nối qua cung gan tay nông và sâu."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Đây là vòng nối quanh khuỷu (giữa ĐM cánh tay và ĐM trụ), nằm quá thấp không thể dẫn máu vượt qua chỗ tắc ở xương sườn I.",
+    "B": "Đúng hoàn toàn theo mục 1.1 (trang 9–10, 12–13).",
+    "C": "Sai. Đây là vòng nối ở cẳng tay – cổ tay.",
+    "D": "Sai. Đây là vòng nối ở gan tay."
+   },
+   "general": "Theo mục 1.1 (trang 9, 12–13), gãy xương sườn I dễ làm tổn thương đoạn chuyển tiếp giữa động mạch dưới đòn và động mạch nách (tại bờ ngoài xương sườn I), nhưng cánh tay ít khi thiếu máu hoàn toàn nhờ các vòng nối phong phú giữa động mạch dưới đòn và động mạch nách. Trong đó, vòng nối quanh xương vai kết nối động mạch trên vai và nhánh sâu động mạch ngang cổ (động mạch lưng vai) tách từ động mạch dưới đòn với động mạch mũ vai tách từ động mạch dưới vai (nhánh lớn nhất của động mạch nách), đưa máu chảy ngược về động mạch nách cấp máu cho toàn bộ chi trên.",
+   "key": "Gãy xương sườn I tổn thương ranh giới ĐM dưới đòn – ĐM nách nhưng ít gây thiếu máu hoàn toàn cánh tay nhờ vòng nối quanh xương vai: ĐM trên vai & ĐM lưng vai (từ ĐM dưới đòn) ↔ ĐM mũ vai (từ ĐM dưới vai của ĐM nách).",
+   "note": "Kiến thức từ file: Chấn thương gãy xương sườn 1 tổn thương đoạn giữa ĐM dưới đòn và ĐM nách ít gây thiếu máu hoàn toàn nhờ tiếp nối (trang 12–13); cấu tạo vòng nối quanh xương vai gồm ĐM trên vai, ĐM lưng vai và ĐM mũ vai (trang 9–11). Kiến thức bổ sung ngoài file: Cơ chế dòng máu chảy ngược chiều qua động mạch dưới vai vào đoạn xa động mạch nách để cứu chi. Suy luận: Tắc tại bờ ngoài xương sườn I → cần vòng nối bắc cầu từ ĐM dưới đòn xuống ĐM nách → vòng nối quanh xương vai."
+  },
+  {
+   "q": "Một vận động viên bóng bầu dục 23 tuổi bị ngã chống tay gây trật chỏm xương cánh tay phải ra trước - dưới (như hình X-quang khớp vai trong tài liệu). Khi vào cấp cứu, bàn tay phải của bệnh nhân tái nhợt, mạch quay phải yếu hẳn kèm tê bì toàn bộ cẳng tay và bàn tay. Theo liên quan giải phẫu vùng nách, tại sao chỏm xương cánh tay trật ra trước - dưới lại đồng thời gây tắc nghẽn mạch máu và rối loạn thần kinh lan tỏa chi trên?",
+   "options": {
+    "A": "Vì chỏm xương cánh tay ép vào lỗ tứ giác chỉ chứa riêng thần kinh nách mà không liên quan động mạch nách.",
+    "B": "Vì chỏm xương cánh tay đè ép trực tiếp vào ống cánh tay ở phần ba giữa cánh tay.",
+    "C": "Vì chỏm xương cánh tay trật ra trước - dưới ép trực tiếp vào bao nách chứa động mạch nách và các bó/nhánh tận của đám rối thần kinh cánh tay vây quanh động mạch.",
+    "D": "Vì chỏm xương cánh tay cắt đứt tĩnh mạch đầu tại tam giác delta - ngực."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Tổn thương riêng lỗ tứ giác chỉ gây liệt thần kinh nách (cơ delta, tròn bé), không làm yếu mạch quay hay tê toàn bộ cẳng bàn tay.",
+    "B": "Sai. Ống cánh tay nằm ở vùng cánh tay trước, thấp hơn nhiều so với khớp vai.",
+    "C": "Đúng hoàn toàn theo mục 1.1 (trang 6, 13).",
+    "D": "Sai. Tổn thương tĩnh mạch đầu không làm mất mạch quay hay tê bì toàn bộ cẳng bàn tay."
+   },
+   "general": "Theo mục 1.1 (trang 6, 13), động mạch nách và phần dưới đòn của đám rối thần kinh cánh tay vây quanh động mạch được bọc chung trong bao nách nằm ngay phía trong - trước khớp vai. Khi chỏm xương cánh tay trật ra trước - dưới, nó chèn ép trực tiếp vào động mạch nách cũng như đám rối thần kinh cánh tay vây quanh động mạch, dẫn đến tắc mạch (chi trên thiếu máu không hoàn toàn) và tê bì/liệt thần kinh lan tỏa.",
+   "key": "Trật ra trước - dưới chỏm xương cánh tay có thể chèn ép đồng thời ĐM nách và các bó/nhánh tận đám rối cánh tay trong bao nách → phải luôn kiểm tra mạch quay và cảm giác – vận động chi trên trước và sau khi nắn trật.",
+   "note": "Kiến thức từ file: Bao nách bọc chung ĐM nách và đám rối cánh tay (trang 6); biến chứng trật ra trước của chỏm xương cánh tay chèn ép ĐM nách và đám rối cánh tay gây tắc mạch và thiếu máu chi trên (Mục 1.1, trang 13). Kiến thức bổ sung ngoài file: Triệu chứng lâm sàng cấp cứu mạch quay yếu, tay tái nhợt và tê bì cẳng bàn tay trong trật khớp vai biến chứng mạch - thần kinh. Suy luận: Trật khớp vai ra trước - dưới + yếu mạch quay + tê toàn chi → chèn ép ĐM nách và đám rối cánh tay trong bao nách."
+  },
+  {
+   "q": "Một bệnh nhân nam 40 tuổi chuẩn bị phẫu thuật kết hợp xương hai xương cẳng tay phải, bác sĩ gây mê chỉ định gây tê đám rối thần kinh cánh tay theo đường nách. Để xác định đúng mốc giải phẫu đưa kim tiêm vào bao nách an toàn, bác sĩ cần sờ tìm động mạch nách ở vị trí nào và đâm kim theo hướng nào?",
+   "options": {
+    "A": "Sờ ngay phía trên điểm giữa xương đòn và đâm kim vuông góc 90 độ thẳng xuống xương sườn I.",
+    "B": "Sờ động mạch cánh tay tại hố khuỷu ở bờ trong gân cơ nhị đầu và đâm kim hướng xuống cẳng tay.",
+    "C": "Sờ khoảng giữa động mạch nách và cơ quạ - cánh tay ở vị trí đầu xa nếp nách trước (bờ ngoài cơ ngực lớn), rồi đưa kim đâm vào một góc 30 đến 45 độ song song với động mạch.",
+    "D": "Sờ ngay phía sau mỏm trên lồi cầu trong xương cánh tay và đâm kim dọc theo vách gian cơ trong."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Đây không phải kỹ thuật gây tê đường nách và đâm vuông góc xuống xương sườn I rất nguy hiểm (tràn khí màng phổi).",
+    "B": "Sai. Ở hố khuỷu các dây thần kinh đã phân tán xa nhau, không còn nằm chung trong bao nách để gây tê toàn bộ đám rối.",
+    "C": "Đúng hoàn toàn theo hướng dẫn giải phẫu ứng dụng trong tài liệu (trang 13–14).",
+    "D": "Sai. Sau mỏm trên lồi cầu trong chỉ có riêng thần kinh trụ."
+   },
+   "general": "Theo mục 1.1 — Gây tê đám rối thần kinh cánh tay ở vùng nách (trang 13–14), kỹ thuật này được chỉ định cho các can thiệp ở bàn tay, cẳng tay và đầu xa cánh tay. Mốc giải phẫu là động mạch nách nằm trong cơ quạ - cánh tay (dễ sờ thấy ở đầu xa nếp nách trước — bờ ngoài cơ ngực lớn); dùng hai ngón tay sờ vào khoảng giữa động mạch nách và cơ quạ - cánh tay, sau đó đưa kim đâm vào một góc 30–45 độ song song với động mạch.",
+   "key": "Gây tê đám rối cánh tay đường nách: chỉ định cho bàn tay, cẳng tay, đầu xa cánh tay; mốc là khoảng giữa ĐM nách và cơ quạ - cánh tay ở đầu xa nếp nách trước; đâm kim góc 30–45° song song với ĐM nách.",
+   "note": "Kiến thức từ file: Chỉ định, mốc giải phẫu (ĐM nách nằm trong cơ quạ - cánh tay ở đầu xa nếp nách trước) và góc đâm kim 30–45 độ song song động mạch của gây tê đám rối cánh tay vùng nách (Mục 1.1, trang 13–14). Kiến thức bổ sung ngoài file: Tình huống lâm sàng phẫu thuật kết hợp xương hai xương cẳng tay. Suy luận: Cần gây tê đường nách cho phẫu thuật cẳng tay → áp dụng đúng mốc ĐM nách – cơ quạ - cánh tay và góc 30–45 độ."
+  },
+  {
+   "q": "Một phụ nữ 49 tuổi phẫu thuật cắt tuyến vú do ung thư có nạo vét hạch nách trái, sau đó bác sĩ tạo hình dự định dùng vạt cơ lưng rộng có cuống mạch để tái tạo bầu vú. Trong quá trình nạo vét hạch nách dọc thành sau và thành trong nách, phẫu thuật viên cần đặc biệt bảo tồn động mạch chính nuôi cơ lưng rộng đi cùng thần kinh ngực - lưng. Động mạch nuôi cơ lưng rộng này tách ra trực tiếp từ động mạch nào?",
+   "options": {
+    "A": "Động mạch ngực - cùng vai.",
+    "B": "Động mạch dưới vai (nhánh lớn nhất của động mạch nách).",
+    "C": "Động mạch ngực trên.",
+    "D": "Động mạch mũ cánh tay trước."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Động mạch ngực - cùng vai cấp máu cho thành trước nách (cơ ngực, cơ delta, xương đòn, mỏm cùng vai).",
+    "B": "Đúng hoàn toàn theo mục 1.1 (trang 9).",
+    "C": "Sai. Động mạch ngực trên chỉ cấp máu cho phần trên thành trong và thành trước nách.",
+    "D": "Sai. Động mạch mũ cánh tay trước vòng quanh cổ phẫu thuật xương cánh tay cấp máu cho khớp vai và chỏm xương cánh tay."
+   },
+   "general": "Theo mục 1.1 (trang 9), động mạch dưới vai (nhánh lớn nhất của động mạch nách) đi dọc bờ dưới cơ dưới vai độ 4 cm thì chia thành hai nhánh tận là động mạch mũ vai và ĐỘNG MẠCH NGỰC LƯNG. Động mạch ngực lưng chạy dọc bờ ngoài xương vai tới góc dưới rồi đi vào mặt sâu cơ lưng rộng cùng thần kinh ngực - lưng. Vì vậy động mạch nuôi cuống vạt cơ lưng rộng tách trực tiếp từ động mạch dưới vai.",
+   "key": "Cuống mạch của vạt cơ lưng rộng là động mạch ngực lưng (đi cùng thần kinh ngực - lưng), tách từ động mạch dưới vai (nhánh lớn nhất của ĐM nách).",
+   "note": "Kiến thức từ file: Nguyên ủy động mạch ngực lưng tách từ động mạch dưới vai và đi vào mặt sâu cơ lưng rộng cùng thần kinh ngực - lưng (Mục 1.1, trang 9). Kiến thức bổ sung ngoài file: Ứng dụng phẫu thuật tái tạo vú sau cắt tuyến vú bằng vạt cơ lưng rộng có cuống mạch ngực lưng. Suy luận: Tìm nguồn gốc động mạch ngực lưng nuôi cơ lưng rộng → tách từ động mạch dưới vai."
+  },
+  {
+   "q": "Một bệnh nhân nam 29 tuổi bị vết thương do đạn bắn vào phần trên mặt trong cánh tay phải gây vỡ nát một đoạn động mạch cánh tay nằm ngay phía dưới bờ dưới cơ tròn lớn nhưng ở phía TRÊN nguyên ủy của động mạch cánh tay sâu. Phẫu thuật viên mạch máu đánh giá đây là 'đoạn nguy hiểm' bắt buộc phải ghép mạch tái thông ngay thay vì thắt đơn thuần. Cơ sở giải phẫu nào giải thích tại sao thắt động mạch cánh tay tại vị trí này có nguy cơ gây hoại tử thiếu máu chi trên rất cao?",
+   "options": {
+    "A": "Vì vị trí này nằm giữa các động mạch mũ cánh tay (ở trên) và động mạch cánh tay sâu (ở dưới), là đoạn rất nghèo các vòng nối bàng hệ bắc cầu đủ lớn để duy trì tưới máu xuống cánh tay và cẳng tay.",
+    "B": "Vì động mạch cánh tay sâu là động mạch duy nhất cấp máu cho toàn bộ cơ delta và cơ ngực lớn.",
+    "C": "Vì tại vị trí này không có bất kỳ tĩnh mạch tùy hành nào đi kèm động mạch cánh tay.",
+    "D": "Vì thắt ở đây sẽ làm tắc đồng thời cả động mạch dưới đòn và cung động mạch chủ."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng. Giải thích chính xác bản chất giải phẫu của 'đoạn nguy hiểm' trên nguyên ủy động mạch cánh tay sâu.",
+    "B": "Sai. Cơ delta và cơ ngực lớn chủ yếu do các nhánh của động mạch nách (ngực - cùng vai, mũ cánh tay sau) cấp máu.",
+    "C": "Sai. Động mạch cánh tay luôn có 2 tĩnh mạch tùy hành đi kèm và tĩnh mạch không phải nguyên nhân gây thiếu máu động mạch cấp.",
+    "D": "Sai. Thắt động mạch cánh tay không gây tắc ngược lên động mạch dưới đòn hay cung động mạch chủ."
+   },
+   "general": "Theo tài liệu (Slide trang 21: 'Đoạn nguy hiểm: Trên nguyên ủy của động mạch cánh tay sâu') và hệ thống vòng nối trang 10–11, 18–20: vòng nối quanh vai nối động mạch dưới đòn với động mạch nách (qua động mạch dưới vai và mũ cánh tay), còn vòng nối quanh khuỷu nối động mạch cánh tay sâu và các động mạch bên trụ với các động mạch quặt ngược ở cẳng tay. Đoạn nằm trên nguyên ủy động mạch cánh tay sâu (ngay dưới các động mạch mũ cánh tay) nằm lọt giữa hai hệ vòng nối lớn này, chỉ có nhánh nối rất nhỏ giữa nhánh lên của động mạch cánh tay sâu (nhánh delta) và động mạch mũ cánh tay sau, nên thắt tại đây rất dễ gây thiếu máu nặng chi trên.",
+   "key": "Đoạn nguy hiểm khi thắt động mạch cánh tay là đoạn nằm TRÊN nguyên ủy của động mạch cánh tay sâu (giữa nguyên ủy ĐM mũ cánh tay sau và ĐM cánh tay sâu), vì không tận dụng được vòng nối quanh khuỷu.",
+   "note": "Kiến thức từ file: Slide ghi rõ 'Đoạn nguy hiểm: Trên nguyên ủy của động mạch cánh tay sâu' (trang 21), vị trí các vòng nối quanh vai và quanh khuỷu (trang 9–11, 18–20). Kiến thức bổ sung ngoài file: Nguyên tắc phẫu thuật mạch máu bắt buộc tái thông khi tổn thương đoạn nguy hiểm của động mạch cánh tay để tránh hoại tử chi. Suy luận: Vết thương trên nguyên ủy ĐM cánh tay sâu → mất cả ĐM cánh tay sâu tham gia vòng nối khuỷu → nguy cơ thiếu máu chi rất cao."
+  },
+  {
+   "q": "Một bệnh nhân nam 55 tuổi bị cục máu đông gây tắc hoàn toàn đoạn xa động mạch cánh tay ngay phía trên hố khuỷu (dưới nguyên ủy của động mạch cánh tay sâu và động mạch bên trụ trên). Tuy nhiên, cẳng tay và bàn tay vẫn được tưới máu nhờ hệ thống vòng nối quanh khuỷu dẫn máu từ động mạch cánh tay sâu và các động mạch bên trụ xuống động mạch quay và động mạch trụ. Cặp tiếp nối mạch máu nào sau đây ở phía TRƯỚC và SAU mỏm trên lồi cầu ngoài tham gia đường vòng nối cứu chi này?",
+   "options": {
+    "A": "Động mạch bên quay nối với động mạch quặt ngược trụ trước; động mạch bên giữa nối với động mạch quặt ngược trụ sau.",
+    "B": "Động mạch bên trụ trên nối với động mạch quặt ngược quay; động mạch bên trụ dưới nối với động mạch gian cốt quặt ngược.",
+    "C": "Động mạch mũ vai nối với động mạch trên vai; động mạch ngực lưng nối với động mạch ngực ngoài.",
+    "D": "Động mạch bên quay nối với động mạch quặt ngược quay (trước mỏm trên lồi cầu ngoài); động mạch bên giữa nối với động mạch gian cốt quặt ngược (sau mỏm trên lồi cầu ngoài)."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Các nhánh quặt ngược trụ nằm ở phía TRONG (mỏm trên lồi cầu trong), tiếp nối với các động mạch bên trụ trên và dưới.",
+    "B": "Sai. Đã ghép chéo giữa nhánh phía trong (bên trụ) và nhánh phía ngoài (quặt ngược quay).",
+    "C": "Sai. Đây là vòng nối quanh xương vai ở vùng vai - nách, không phải vòng nối quanh khuỷu.",
+    "D": "Đúng hoàn toàn theo mục 1.2 (trang 19) và hình tiếp nối động mạch cánh tay (trang 20)."
+   },
+   "general": "Theo mục 1.2 (trang 19) và mục 1.3–1.4 (trang 25, 33): động mạch cánh tay sâu chia hai nhánh tận tạo vòng nối quanh mỏm trên lồi cầu ngoài: (1) nhánh trước của động mạch bên quay đi trước mỏm trên lồi cầu ngoài (rãnh nhị đầu ngoài) tiếp nối với động mạch quặt ngược quay; (2) động mạch bên giữa đi sau vách gian cơ ngoài tới sau mỏm trên lồi cầu ngoài tiếp nối với động mạch gian cốt quặt ngược.",
+   "key": "Bốn cặp nối chính quanh khuỷu: Ngoài-trước (bên quay ↔ quặt ngược quay); Ngoài-sau (bên giữa ↔ gian cốt quặt ngược); Trong-trước (bên trụ dưới ↔ quặt ngược trụ trước); Trong-sau (bên trụ trên & dưới ↔ quặt ngược trụ sau).",
+   "note": "Kiến thức từ file: Đường đi và tiếp nối của động mạch bên quay, bên giữa, quặt ngược quay và gian cốt quặt ngược quanh mỏm trên lồi cầu ngoài (Mục 1.2–1.4, trang 19–20, 25, 33). Kiến thức bổ sung ngoài file: Cơ chế tuần hoàn bàng hệ quanh khuỷu duy trì tưới máu cẳng tay khi tắc đoạn xa động mạch cánh tay. Suy luận: Tắc đoạn xa ĐM cánh tay dưới ĐM cánh tay sâu → dòng máu đi qua vòng nối quanh mỏm trên lồi cầu ngoài."
+  },
+  {
+   "q": "Khi thực hành đo huyết áp động mạch cánh tay cho một bệnh nhân, sinh viên y khoa quấn băng ép ở giữa cánh tay rồi đặt loa ống nghe vào vùng hố khuỷu để nghe tiếng đập động mạch khi xả hơi từ từ. Vị trí giải phẫu chính xác để đặt loa ống nghe trên động mạch cánh tay ở hố khuỷu và ý nghĩa của mốc áp lực lúc bắt đầu nghe thấy tiếng đập đầu tiên là:",
+   "options": {
+    "A": "Đặt ống nghe ngay phía trong gân cơ nhị đầu cánh tay (rãnh nhị đầu trong); mốc áp lực lúc bắt đầu nghe thấy tiếng đập đầu tiên là huyết áp tâm thu.",
+    "B": "Đặt ống nghe ngay phía ngoài gân cơ nhị đầu cánh tay (rãnh nhị đầu ngoài); mốc áp lực lúc bắt đầu nghe thấy tiếng đập đầu tiên là huyết áp tâm trương.",
+    "C": "Đặt ống nghe ngay phía sau mỏm trên lồi cầu trong; mốc áp lực lúc hết nghe thấy tiếng đập là huyết áp tâm thu.",
+    "D": "Đặt ống nghe trên gân cơ cánh tay quay ở phần giữa cẳng tay; mốc áp lực lúc bắt đầu nghe tiếng đập là huyết áp tâm trương."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 1.2 (trang 15, 20).",
+    "B": "Sai cả vị trí (phía ngoài gân nhị đầu là rãnh nhị đầu ngoài chứa thần kinh quay) lẫn khái niệm (tiếng đập đầu tiên là huyết áp tâm THU).",
+    "C": "Sai cả vị trí (sau mỏm trên lồi cầu trong là thần kinh trụ) lẫn khái niệm (lúc hết tiếng đập là huyết áp tâm trương).",
+    "D": "Sai cả vị trí lẫn khái niệm."
+   },
+   "general": "Theo mục 1.2 (trang 15, 20), động mạch cánh tay đi qua phía trước khớp khuỷu và nằm ngay phía TRONG gân cơ nhị đầu cánh tay (trong rãnh nhị đầu trong). Khi xả hơi băng ép từ từ, thời điểm áp lực băng ép bắt đầu nhỏ hơn áp lực tâm thu thì bắt đầu nghe thấy tiếng đập của động mạch (số đo là huyết áp tâm thu), và khi áp lực băng ép nhỏ hơn huyết áp tâm trương thì hết nghe thấy tiếng đập (huyết áp tâm trương).",
+   "key": "Đo huyết áp: ép ĐM cánh tay vào xương cánh tay, đặt ống nghe ngay phía TRONG gân cơ nhị đầu ở hố khuỷu; tiếng đập đầu tiên = HA tâm thu, hết nghe thấy tiếng đập = HA tâm trương.",
+   "note": "Kiến thức từ file: Vị trí động mạch cánh tay ngay phía trong gân cơ nhị đầu ở hố khuỷu và cơ chế đo huyết áp tâm thu – tâm trương (Mục 1.2, trang 15, 20). Kiến thức bổ sung ngoài file: Quy trình thực hành lâm sàng đo huyết áp nghe bằng ống nghe. Suy luận: Đặt ống nghe đúng vị trí ĐM cánh tay ở hố khuỷu → ngay phía trong gân cơ nhị đầu cánh tay."
+  },
+  {
+   "q": "Một bé trai 8 tuổi ngã chống tay duỗi khuỷu gây gãy trên lồi cầu xương cánh tay phải di lệch nặng. Khám cấp cứu thấy vùng hố khuỷu sưng nề căng cứng, mạch quay phải mất và bàn tay tái lạnh. Khi phẫu thuật nắn chỉnh và thám sát rãnh nhị đầu trong (giới hạn trước bởi cân cơ nhị đầu, sau bởi cơ cánh tay, ngoài bởi gân cơ nhị đầu và trong bởi cơ sấp tròn), dây thần kinh nào nằm ngay phía TRONG động mạch cánh tay tại vị trí này cũng có nguy cơ cao bị đầu xương gãy chọc tổn thương?",
+   "options": {
+    "A": "Thần kinh quay.",
+    "B": "Thần kinh giữa.",
+    "C": "Thần kinh cơ bì.",
+    "D": "Thần kinh nách."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Thần kinh quay nằm ở rãnh nhị đầu NGOÀI (giữa cơ cánh tay và cơ cánh tay quay), không nằm trong rãnh nhị đầu trong.",
+    "B": "Đúng hoàn toàn theo đường đi của thần kinh giữa so với động mạch cánh tay ở 1/3 giữa và hố khuỷu (trang 15–16).",
+    "C": "Sai. Ở vùng khuỷu thần kinh cơ bì đã đổi tên thành thần kinh bì cẳng tay ngoài chạy ra nông ở bờ NGOÀI gân cơ nhị đầu.",
+    "D": "Sai. Thần kinh nách nằm ở vùng vai - nách, không xuống đến hố khuỷu."
+   },
+   "general": "Theo mục 1.2 (trang 15–16), ở 1/3 trên cánh tay thần kinh giữa nằm trước - ngoài động mạch cánh tay, nhưng tới 1/3 giữa cánh tay nó bắt chéo phía trước động mạch để đi vào TRONG. Do đó khi xuống tới hố khuỷu (rãnh nhị đầu trong), thần kinh giữa nằm ngay phía TRONG động mạch cánh tay và rất dễ bị tổn thương cùng với động mạch cánh tay trong gãy trên lồi cầu xương cánh tay.",
+   "key": "Trong rãnh nhị đầu trong (hố khuỷu), từ ngoài vào trong lần lượt là: gân cơ nhị đầu → động mạch cánh tay → thần kinh giữa.",
+   "note": "Kiến thức từ file: Giới hạn rãnh nhị đầu trong và liên quan thần kinh giữa bắt chéo trước động mạch cánh tay ở 1/3 giữa để đi vào trong ở hố khuỷu (Mục 1.2, trang 15–16). Kiến thức bổ sung ngoài file: Biến chứng mạch máu – thần kinh của gãy trên lồi cầu xương cánh tay ở trẻ em. Suy luận: Tổn thương rãnh nhị đầu trong ở hố khuỷu → thần kinh nằm ngay trong ĐM cánh tay là thần kinh giữa."
+  },
+  {
+   "q": "Một thanh niên 22 tuổi vô tình đập cổ tay phải qua tấm cửa kính bị vỡ, tạo vết cắt sâu ở mặt trước - ngoài cổ tay ngay giữa gân cơ cánh tay quay và gân cơ gấp cổ tay quay làm đứt hoàn toàn động mạch quay, máu đỏ tươi phun thành tia. Bác sĩ cấp cứu cầm máu và kiểm tra thấy các ngón tay vẫn hồng ấm dù đã kẹp tạm thời hai đầu động mạch quay. Tại sao trong đa số trường hợp có thể thắt đơn độc động mạch quay (hoặc động mạch trụ) ở cổ tay mà không gây hoại tử bàn tay?",
+   "options": {
+    "A": "Vì động mạch gian cốt trước chạy thẳng xuống tạo thành cả cung gan tay nông và cung gan tay sâu.",
+    "B": "Vì động mạch quay và động mạch trụ thông nối phong phú với nhau qua hai cung động mạch gan tay (nông và sâu) cũng như các cung gan cổ tay và mu cổ tay.",
+    "C": "Vì bàn tay được cấp máu chủ yếu bởi các tĩnh mạch nông từ mạng tĩnh mạch mu tay.",
+    "D": "Vì động mạch quay chỉ cấp máu cho vùng cẳng tay mà không đi xuống bàn tay."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Động mạch gian cốt trước chỉ tham gia cung gan cổ tay và cung mu cổ tay, không tạo thành cung gan tay nông và sâu.",
+    "B": "Đúng hoàn toàn theo mục 1.4 (trang 36).",
+    "C": "Sai. Tĩnh mạch dẫn lưu máu về tim, không cấp máu động mạch nuôi mô.",
+    "D": "Sai. Động mạch quay đi xuống bàn tay tạo cung gan tay sâu, động mạch chính ngón cái và động mạch quay ngón trỏ."
+   },
+   "general": "Theo mục 1.4 — Các liên hệ lâm sàng (trang 36), động mạch quay và động mạch trụ nằm nông ngay dưới da ở đoạn gần cổ tay nên rất dễ bị cứa đứt bởi tấm kính. Tuy nhiên, vì hai động mạch có các cung nối phong phú với nhau ở gan tay (cung gan tay nông và sâu) và cổ tay (cung gan cổ tay và cung mu cổ tay), nên trong trường hợp các cung nối nguyên vẹn có thể thắt một trong hai động mạch mà không gây thiếu máu hoại tử bàn tay.",
+   "key": "Ở cổ tay, ĐM quay (giữa gân cánh tay quay và gấp cổ tay quay) và ĐM trụ nằm rất nông dễ bị cứa đứt, nhưng hai động mạch thông nối mật thiết qua các cung gan tay và cung cổ tay.",
+   "note": "Kiến thức từ file: Vị trí nông của ĐM quay giữa gân cơ cánh tay quay và gấp cổ tay quay (trang 29) và liên hệ lâm sàng vết thương tấm kính cứa cổ tay, cơ chế bù trừ qua các cung nối gan tay và cổ tay (Mục 1.4, trang 36). Kiến thức bổ sung ngoài file: Đánh giá lâm sàng màu sắc hồng ấm đầu ngón tay khi kẹp tạm động mạch quay. Suy luận: Đứt ĐM quay ở cổ tay nhưng bàn tay vẫn hồng ấm → nhờ các cung nối giữa ĐM quay và ĐM trụ ở gan tay và cổ tay."
+  },
+  {
+   "q": "Một công nhân sử dụng búa khoan khí nén thường xuyên tì mạnh phần mô út cổ tay phải vào cán máy đến khám vì cảm giác lạnh, trắng bệch ngón nhẫn và ngón út mỗi khi trời lạnh, kèm tê bì mặt gan ngón út và nửa trong ngón nhẫn. Chụp mạch ghi nhận tắc nghẽn huyết khối động mạch chính đi ngay phía trước hãm gân gấp, nằm sát bờ ngoài xương đậu. Mạch máu và dây thần kinh đi ngay phía TRONG mạch máu này tại vị trí chấn thương là:",
+   "options": {
+    "A": "Động mạch quay và nhánh nông thần kinh quay.",
+    "B": "Động mạch giữa và thần kinh giữa.",
+    "C": "Động mạch gian cốt trước và thần kinh gian cốt trước.",
+    "D": "Động mạch trụ và thần kinh trụ."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Động mạch quay nằm ở bờ ngoài (phía quay) cổ tay.",
+    "B": "Sai. Thần kinh giữa đi BÊN TRONG ống cổ tay (sau hãm gân gấp) và cảm giác cho 3 ngón rưỡi ngoài.",
+    "C": "Sai. Động mạch và thần kinh gian cốt trước đi sâu ở cẳng tay trước, không đi trước hãm gân gấp cạnh xương đậu.",
+    "D": "Đúng hoàn toàn về vị trí (trước hãm gân gấp, ngoài xương đậu, thần kinh trụ ở trong động mạch) và vùng cấp máu – cảm giác ngón IV–V."
+   },
+   "general": "Theo mục 1.3 (trang 23) và mục 1.5 (trang 36), ở cổ tay động mạch trụ bắt chéo TRƯỚC hãm gân gấp, nằm ngay phía NGOÀI xương đậu và thần kinh trụ (tức thần kinh trụ nằm sát phía TRONG động mạch trụ). Do động mạch trụ tạo nên cung gan tay nông cấp máu chủ yếu cho ngón V, IV, III và bờ trong ngón II, huyết khối động mạch trụ tại vùng xương đậu – móc xương móc gây thiếu máu ngón IV–V kèm chèn ép thần kinh trụ gây tê ngón V và nửa trong ngón IV.",
+   "key": "Tại cổ tay phía trước hãm gân gấp (cạnh bờ ngoài xương đậu): động mạch trụ nằm ở ngoài, thần kinh trụ nằm ở trong (sát xương đậu).",
+   "note": "Kiến thức từ file: Liên quan động mạch trụ ở cổ tay (bắt chéo trước hãm gân gấp, ngoài xương đậu và thần kinh trụ) và vùng cấp máu chính của động mạch trụ (Mục 1.3, 1.5, trang 23, 36–37). Kiến thức bổ sung ngoài file: Hội chứng búa mô út (chấn thương lặp lại vùng mô út gây huyết khối động mạch trụ và chèn ép thần kinh trụ). Suy luận: Chấn thương mô út cạnh xương đậu + thiếu máu ngón IV–V + tê ngón V và nửa trong ngón IV → động mạch trụ và thần kinh trụ."
+  },
+  {
+   "q": "Trong một ca phẫu thuật rạch hãm gân gấp điều trị hội chứng ống cổ tay cho bệnh nhân nữ 48 tuổi, phẫu thuật viên bất ngờ phát hiện một động mạch có kích thước khá lớn đập rõ chạy dọc theo thần kinh giữa chui qua ống cổ tay xuống gan tay để chia thành các động mạch gan ngón tay chung phía ngoài. Theo kiến thức về biến thể mạch máu cẳng tay trong tài liệu, động mạch bất thường này là gì và nó thường tách ra từ đâu?",
+   "options": {
+    "A": "Động mạch bên giữa; tách trực tiếp từ động mạch cánh tay sâu ở vùng cánh tay.",
+    "B": "Động mạch quay ngón trỏ; tách từ cung gan tay sâu chạy ngược lên ống cổ tay.",
+    "C": "Động mạch giữa; bình thường là nhánh nhỏ tách từ động mạch gian cốt trước (hoặc khi tồn tại lớn tạo thành động mạch thứ 3 ở cẳng tay thì tách từ động mạch trụ ở trên nguyên ủy động mạch gian cốt chung).",
+    "D": "Động mạch gian cốt sau; xuyên qua màng gian cốt đi vào ống cổ tay."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Động mạch bên giữa là nhánh tận của động mạch cánh tay sâu ở vùng cánh tay – khuỷu.",
+    "B": "Sai. Động mạch quay ngón trỏ nằm ở bàn tay đi vào bờ ngoài ngón trỏ, không đi trong ống cổ tay.",
+    "C": "Đúng hoàn toàn theo mục 1.3 (trang 21, 26) và mục 1.5 (trang 38).",
+    "D": "Sai. Động mạch gian cốt sau nằm ở ngăn sau cẳng tay."
+   },
+   "general": "Theo mục 1.3 (trang 21, 26) và mục 1.5 (trang 38): bình thường động mạch gian cốt trước sớm tách ra ĐỘNG MẠCH GIỮA nhỏ đi theo thần kinh giữa đến gan tay; đôi khi động mạch giữa phát triển lớn (hoặc tách từ động mạch trụ ở trên nguyên ủy động mạch gian cốt chung tạo thành động mạch thứ 3 ở cẳng tay), đi qua ống cổ tay vào gan tay tham gia cung gan tay nông hoặc chia thành các động mạch gan ngón chung phía ngoài.",
+   "key": "Động mạch giữa tồn tại đi kèm thần kinh giữa qua ống cổ tay là biến thể cần lưu ý khi phẫu thuật ống cổ tay để tránh cắt nhầm gây chảy máu hoặc thiếu máu các ngón ngoài.",
+   "note": "Kiến thức từ file: Động mạch giữa (tách từ ĐM gian cốt trước hoặc ĐM trụ trên nguyên ủy ĐM gian cốt chung), đi theo thần kinh giữa vào gan tay chia thành các động mạch gan ngón chung phía ngoài (Mục 1.3, 1.5, trang 21, 26, 38). Kiến thức bổ sung ngoài file: Ý nghĩa phẫu thuật của biến thể tồn tại động mạch giữa khi rạch hãm gân gấp trong hội chứng ống cổ tay. Suy luận: Động mạch đi cùng thần kinh giữa qua ống cổ tay chia động mạch gan ngón chung ngoài → động mạch giữa."
+  },
+  {
+   "q": "Một người thợ sửa ống nước 37 tuổi bị mảnh sứ vỡ cắt vào vùng giữa lòng bàn tay trái, vết cắt nằm ngang mức bờ dưới của ngón cái khi giạng hết cỡ và chỉ vừa xuyên qua lớp cân gan tay dày nhưng chưa chạm tới các gân gấp dài bên dưới. Máu động mạch phun mạnh liên tục. Cấu trúc mạch máu nào sau đây đã bị cắt đứt?",
+   "options": {
+    "A": "Cung gan tay sâu.",
+    "B": "Cung gan cổ tay.",
+    "C": "Cung gan tay nông.",
+    "D": "Động mạch chính ngón cái."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Cung gan tay sâu nằm sâu hơn (sau các gân gấp dài, trước các cơ gian cốt) và nằm gần cổ tay hơn so với cung gan tay nông.",
+    "B": "Sai. Cung gan cổ tay nằm ở sàn ống cổ tay, sau các gân gấp dài tại vùng cổ tay.",
+    "C": "Đúng hoàn toàn về cả độ sâu (ngay sau cân gan tay, trước gân gấp) lẫn mốc đối chiếu bề mặt (ngang bờ dưới ngón cái giạng hết cỡ).",
+    "D": "Sai. Động mạch chính ngón cái nằm sâu giữa cơ gian cốt mu tay thứ nhất và cơ khép ngón cái ở vùng ngón cái."
+   },
+   "general": "Theo mục 1.5 (trang 36), cung gan tay nông nằm ở ngay SAU CÂN GAN TAY và TRƯỚC các thần kinh và gân gấp ở giữa gan tay, đồng thời nơi lồi xa nhất của cung nằm chính xác ở ngang mức bờ dưới của một ngón cái giạng hết cỡ. Do đó vết cắt vừa xuyên qua cân gan tay tại mốc bề mặt này sẽ làm đứt trực tiếp cung gan tay nông.",
+   "key": "Mốc bề mặt của cung gan tay nông: ngang bờ dưới ngón cái giạng hết cỡ; độ sâu: ngay sau cân gan tay, trước các gân gấp dài.",
+   "note": "Kiến thức từ file: Vị trí độ sâu (sau cân gan tay, trước thần kinh và gân gấp) và mốc đối chiếu (nơi lồi xa nhất ngang mức bờ dưới ngón cái giạng hết cỡ) của cung gan tay nông (Mục 1.5, trang 36). Kiến thức bổ sung ngoài file: Đánh giá lâm sàng vết thương xuyên cân gan tay gây chảy máu động mạch. Suy luận: Vết cắt ngang bờ dưới ngón cái giạng hết cỡ + vừa qua cân gan tay, chưa chạm gân gấp → cung gan tay nông."
+  },
+  {
+   "q": "Một bệnh nhân nam 33 tuổi bị vật nhọn đâm sâu vào phần gần của lòng bàn tay phải xuyên qua giữa các gân gấp dài tới sát nền các xương đốt bàn tay, gây chảy máu động mạch dữ dội. Khi thám sát phẫu thuật thấy rách cung động mạch nằm sau các gân gấp và bắt chéo trước các cơ gian cốt. Ngay sát song song với cung động mạch này có một nhánh thần kinh vận động quan trọng mà phẫu thuật viên phải tuyệt đối tránh kẹp nhầm. Cung mạch máu bị tổn thương và dây thần kinh đi song song với nó là:",
+   "options": {
+    "A": "Cung gan tay nông và nhánh nông của thần kinh trụ.",
+    "B": "Cung gan tay sâu và nhánh vận động mô cái của thần kinh giữa.",
+    "C": "Cung mu cổ tay và nhánh nông của thần kinh quay.",
+    "D": "Cung gan tay sâu và nhánh sâu của thần kinh trụ."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Cung gan tay nông nằm TRƯỚC các gân gấp, ngay sau cân gan tay.",
+    "B": "Sai. Nhánh vận động mô cái thần kinh giữa nằm nông ở gốc mô cái, không chạy song song cung gan tay sâu ngang nền xương đốt bàn.",
+    "C": "Sai. Cung mu cổ tay và nhánh nông thần kinh quay nằm ở mặt mu cổ tay.",
+    "D": "Đúng hoàn toàn theo mục 1.5 (trang 39)."
+   },
+   "general": "Theo mục 1.5 (trang 39), cung gan tay sâu chạy vào phía trong ở bên dưới (sau) các gân gấp, bắt chéo trước các cơ gian cốt và nền các xương đốt bàn tay để nối với nhánh gan tay sâu của động mạch trụ, và NHÁNH SÂU CỦA THẦN KINH TRỤ gần như chạy song song với cung gan tay sâu. Do đó khi cầm máu cung gan tay sâu cần tránh kẹp nhầm nhánh sâu thần kinh trụ (vốn chi phối toàn bộ cơ gian cốt, cơ khép ngón cái và cơ giun III, IV).",
+   "key": "Cung gan tay sâu nằm sau gân gấp, trước cơ gian cốt và nền xương đốt bàn, chạy song song với nhánh sâu thần kinh trụ.",
+   "note": "Kiến thức từ file: Vị trí cung gan tay sâu (dưới gân gấp, trước cơ gian cốt và nền xương đốt bàn) và liên quan chạy song song với nhánh sâu thần kinh trụ (Mục 1.5, trang 39). Kiến thức bổ sung ngoài file: Nguyên tắc cầm máu phẫu thuật vết thương sâu gan tay tránh tổn thương thần kinh vận động bàn tay. Suy luận: Rách cung mạch sau gân gấp trước nền xương đốt bàn → cung gan tay sâu → thần kinh đi song song là nhánh sâu thần kinh trụ."
+  },
+  {
+   "q": "Một điều dưỡng viên tiến hành lấy máu tĩnh mạch ở vùng hố khuỷu trái cho bệnh nhân nam 45 tuổi. Khi đưa kim vào một mạch máu nằm nông ngay dưới da vùng trước - trong khuỷu, máu đỏ tươi trào ngược rất mạnh đẩy pít-tông bơm tiêm lùi lại theo nhịp mạch đập. Ngoài nguyên nhân đâm kim quá sâu qua chẽ cân cơ nhị đầu vào động mạch cánh tay, biến thể giải phẫu mạch máu nào (gặp ở hơn 10% dân số) giải thích việc một động mạch lớn chạy ngay nông dưới da vùng cánh tay – hố khuỷu dễ bị nhầm với tĩnh mạch?",
+   "options": {
+    "A": "Động mạch cánh tay nông tách ra từ động mạch nách.",
+    "B": "Động mạch cánh tay sâu đi qua tam giác cánh tay tam đầu.",
+    "C": "Động mạch gian cốt sau đi qua màng gian cốt.",
+    "D": "Động mạch mũ cánh tay sau đi qua lỗ tứ giác."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 1.2 (trang 15).",
+    "B": "Sai. Động mạch cánh tay sâu nằm rất sâu ở ngăn sau cánh tay trong rãnh thần kinh quay.",
+    "C": "Sai. Động mạch gian cốt sau nằm sâu ở ngăn sau cẳng tay.",
+    "D": "Sai. Động mạch mũ cánh tay sau nằm ở vùng vai quanh cổ phẫu thuật xương cánh tay."
+   },
+   "general": "Theo mục 1.2 (trang 15), trong khoảng hơn 10% số trường hợp, ngoài động mạch cánh tay còn có ĐỘNG MẠCH CÁNH TAY NÔNG tách ra từ động mạch nách (có thể tách cả động mạch quay và trụ, hoặc đi song song xuống trở thành động mạch quay). Do chạy nông sát dưới da ở mặt trước cánh tay và vùng khuỷu gần các tĩnh mạch nông, động mạch cánh tay nông rất dễ bị chọc nhầm khi lấy máu hoặc tiêm truyền tĩnh mạch ở hố khuỷu.",
+   "key": "Động mạch cánh tay nông (>10% dân số) tách từ ĐM nách chạy nông ở cánh tay – hố khuỷu, là nguyên nhân giải phẫu quan trọng gây tiêm nhầm động mạch khi làm thủ thuật tĩnh mạch vùng khuỷu.",
+   "note": "Kiến thức từ file: Tần suất (>10%) và ba dạng của động mạch cánh tay nông tách từ động mạch nách (Mục 1.2, trang 15). Kiến thức bổ sung ngoài file: Tai biến lâm sàng chọc nhầm động mạch cánh tay nông khi lấy máu/tiêm tĩnh mạch ở hố khuỷu (máu đỏ tươi trào mạnh theo nhịp đập). Suy luận: Chọc nông hố khuỷu gặp máu động mạch đỏ tươi + biến thể >10% → động mạch cánh tay nông."
+  },
+  {
+   "q": "Khi garô trên khuỷu để lấy máu tĩnh mạch ở vùng hố khuỷu phải của một bệnh nhân, sinh viên y khoa thấy tĩnh mạch đầu ở phía ngoài và tĩnh mạch nền ở phía trong KHÔNG nối trực tiếp với nhau bằng một nhánh chéo, thay vào đó có một tĩnh mạch chạy từ giữa mặt trước - trong cẳng tay lên rồi chẽ đôi hình chữ Y: một nhánh đổ vào tĩnh mạch đầu và một nhánh đổ vào tĩnh mạch nền (tạo dạng chữ M). Tĩnh mạch ở cẳng tay chẽ đôi này và hai nhánh tận của nó lần lượt được gọi là:",
+   "options": {
+    "A": "Tĩnh mạch đầu phụ; chẽ đôi thành tĩnh mạch cánh tay và tĩnh mạch nách.",
+    "B": "Tĩnh mạch nền; chẽ đôi thành tĩnh mạch quay và tĩnh mạch trụ.",
+    "C": "Tĩnh mạch giữa khuỷu; chẽ đôi thành tĩnh mạch đầu và tĩnh mạch nền.",
+    "D": "Tĩnh mạch giữa cẳng tay; chẽ đôi thành tĩnh mạch giữa đầu và tĩnh mạch giữa nền."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Tĩnh mạch đầu phụ nằm ở phía ngoài cẳng tay đổ vào tĩnh mạch đầu, không tạo cấu trúc chữ M với tĩnh mạch giữa cẳng tay.",
+    "B": "Sai. Tĩnh mạch quay và tĩnh mạch trụ là các tĩnh mạch SÂU đi kèm động mạch.",
+    "C": "Sai. Tĩnh mạch giữa khuỷu là nhánh nối trực tiếp tĩnh mạch đầu và tĩnh mạch nền (dạng chữ H).",
+    "D": "Đúng hoàn toàn theo mục 2.1.4 và 2.1.5 (trang 42) và hình tĩnh mạch nông trang 43."
+   },
+   "general": "Theo mục 2.1.4 và 2.1.5 (trang 42), các tĩnh mạch nông vùng khuỷu có thể tạo dạng chữ H (khi có tĩnh mạch giữa khuỷu nối giữa tĩnh mạch đầu và tĩnh mạch nền) hoặc dạng chữ M khi TĨNH MẠCH GIỮA CẲNG TAY (thu máu từ mạng lưới tĩnh mạch gan bàn tay đi lên ở mặt trước - trong cẳng tay) chẽ đôi thành hai nhánh: một nhánh đổ vào tĩnh mạch nền gọi là TĨNH MẠCH GIỮA NỀN và một nhánh đổ vào tĩnh mạch đầu gọi là TĨNH MẠCH GIỮA ĐẦU.",
+   "key": "Hai dạng tĩnh mạch nông phổ biến ở hố khuỷu: dạng chữ H (tĩnh mạch giữa khuỷu nối TM đầu và TM nền) và dạng chữ M (tĩnh mạch giữa cẳng tay chẽ đôi thành TM giữa đầu và TM giữa nền).",
+   "note": "Kiến thức từ file: Đường đi, nguyên ủy từ gan tay và sự chẽ đôi của tĩnh mạch giữa cẳng tay thành tĩnh mạch giữa nền và tĩnh mạch giữa đầu tạo dạng chữ M ở khuỷu (Mục 2.1.4, 2.1.5 và Hình trang 42–43). Kiến thức bổ sung ngoài file: Nhận diện giải phẫu các kiểu tĩnh mạch nông vùng hố khuỷu khi garô lấy máu tĩnh mạch. Suy luận: Tĩnh mạch mặt trước-trong cẳng tay chẽ đôi đổ vào TM đầu và TM nền (dạng chữ M) → tĩnh mạch giữa cẳng tay tách thành TM giữa đầu và TM giữa nền."
+  },
+  {
+   "q": "Một bác sĩ cần luồn ống thông tĩnh mạch trung tâm từ đường ngoại vi (qua vùng cánh tay) đi thẳng lên tĩnh mạch nách và tĩnh mạch dưới đòn. Trong thực hành lâm sàng, đường đi qua tĩnh mạch nền thường thuận lợi hơn đường đi qua tĩnh mạch đầu (vốn hay bị gập góc ở chỗ xuyên mạc sâu đổ vào tĩnh mạch nách). So sánh lộ trình giải phẫu của hai tĩnh mạch này ở vùng cánh tay – vai, đặc điểm nào sau đây giải thích sự thuận lợi của tĩnh mạch nền?",
+   "options": {
+    "A": "Tĩnh mạch nền xuyên qua mạc cánh tay đi vào sâu ngay từ khoảng giữa cánh tay và chạy thẳng lên liên tiếp trực tiếp thành tĩnh mạch nách tại bờ dưới cơ tròn lớn; trong khi tĩnh mạch đầu đi nông lên tận tam giác delta - ngực mới xuyên mạc sâu góc hẹp để đổ vào tĩnh mạch nách.",
+    "B": "Tĩnh mạch nền chạy thẳng ngoài khớp vai vào tam giác delta - ngực rồi đổ trực tiếp vào tĩnh mạch cảnh trong.",
+    "C": "Tĩnh mạch nền đi kèm song song ở phía ngoài động mạch nách còn tĩnh mạch đầu nằm trong bao nách từ cổ tay.",
+    "D": "Tĩnh mạch nền không xuyên qua mạc cánh tay mà chạy hoàn toàn dưới da lên tới tận tĩnh mạch chủ trên."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 2.1.2, 2.1.3 và 2.2 (trang 42–43).",
+    "B": "Sai. Đi vào tam giác delta - ngực là tĩnh mạch ĐẦU, và cả hai đều đổ về tĩnh mạch nách, không đổ vào tĩnh mạch cảnh trong.",
+    "C": "Sai. Tĩnh mạch nách nằm phía TRONG động mạch nách; tĩnh mạch đầu chạy nông dưới da từ hõm lào lên đến tận tam giác delta - ngực.",
+    "D": "Sai. Tĩnh mạch nền xuyên mạc cánh tay đi vào sâu ở khoảng giữa cánh tay."
+   },
+   "general": "Theo mục 2.1.2, 2.1.3 và 2.2 (trang 42–43): tĩnh mạch nền xuyên mạc cánh tay vào sâu ngay ở khoảng giữa cánh tay rồi đi lên thẳng trục ở nửa trên cánh tay và trở thành TĨNH MẠCH NÁCH tại bờ dưới cơ tròn lớn (thuận lợi để luồn ống thông đi thẳng trục lên tĩnh mạch dưới đòn). Ngược lại, tĩnh mạch đầu đi nông lên tận tam giác đòn - ngực (tam giác delta - ngực) rồi xuyên qua mạc sâu ngay dưới xương đòn tạo góc gập khi đổ vào tĩnh mạch nách.",
+   "key": "Tĩnh mạch nền đi thẳng trục thành tĩnh mạch nách tại bờ dưới cơ tròn lớn (xuyên mạc ở giữa cánh tay) nên dễ luồn ống thông tĩnh mạch trung tâm hơn tĩnh mạch đầu (phải xuyên mạc đòn - ngực đổ góc vuông vào tĩnh mạch nách).",
+   "note": "Kiến thức từ file: Đường đi và điểm xuyên mạc của tĩnh mạch đầu (tam giác delta - ngực) so với tĩnh mạch nền (giữa cánh tay, liên tiếp thành tĩnh mạch nách tại bờ dưới cơ tròn lớn) (Mục 2.1.2, 2.1.3, 2.2, trang 42–43). Kiến thức bổ sung ngoài file: Ứng dụng lâm sàng ưu tiên tĩnh mạch nền khi đặt ống thông tĩnh mạch trung tâm từ ngoại vi (PICC) do ít bị gập góc hơn tĩnh mạch đầu. Suy luận: So sánh đường đi thẳng trục của TM nền vào TM nách với chỗ xuyên mạc gập góc của TM đầu tại tam giác delta - ngực."
+  }
+ ]
+}
