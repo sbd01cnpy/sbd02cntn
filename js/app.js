@@ -28,25 +28,26 @@ function home(){const groups={};lessons.forEach((l,i)=>(groups[l.subject||'Chung
  $('#imp').onchange=async e=>{try{const o=JSON.parse(await e.target.files[0].text()),k=Object.keys(o).filter(k=>k.startsWith('q:')&&o[k]?.ans);if(!k.length)throw 0;if(confirm(`Ghi đè tiến độ của ${k.length} bài?`)){k.forEach(x=>put(x,o[x]));home()}}catch{alert('File tiến độ không hợp lệ.')}}}
 function quiz(i){const l=lessons[i];if(!l||!l.questions.length)return home();
  if(cur?.l!==l)cur={l,s:state(l.file),wrong:false};const{s,wrong}=cur,qs=l.questions;
- const list=qs.map((q,k)=>k).filter(k=>!wrong||(s.ans[qs[k].id]&&s.ans[qs[k].id]!==qs[k].answer));
+ const rt=s.retry?.length?s.retry:null,list=qs.map((q,k)=>k).filter(k=>rt?rt.includes(qs[k].id):(!wrong||(s.ans[qs[k].id]&&s.ans[qs[k].id]!==qs[k].answer)));
  if(!list.length){cur.wrong=false;return quiz(i)}if(!list.includes(s.pos))s.pos=list[0];
  const q=qs[s.pos],a=s.ans[q.id],at=list.indexOf(s.pos),t=stats(l,s);
  const block=(h,v)=>v?`<p class="pre"><b>${h}:</b> ${esc(v)}</p>`:'';
- app.innerHTML=`<h2>${esc(l.title)}</h2>${meter(t)}<p class="mut sm">Câu ${s.pos+1}/${t.n}${wrong?' (đang lọc câu sai)':''}. Đã làm ${t.done}, còn lại ${t.n-t.done}${t.done?`, đúng ${t.pct}%`:''}</p>
+ app.innerHTML=`<h2>${esc(l.title)}</h2>${meter(t)}<p class="mut sm">Câu ${s.pos+1}/${t.n}${wrong?' (đang lọc câu sai)':''}. Đã làm ${t.done}, còn lại ${t.n-t.done}${t.done?`, đúng ${t.pct}%`:''}</p>${rt?`<p class="sm"><b>Đang làm lại ${rt.length} câu sai</b>, còn ${rt.filter(id=>!s.ans[id]).length} câu chưa làm lại. <button id="exit">Xem tất cả câu</button></p>`:''}
  <div class="card pre"><b>Câu ${s.pos+1}.</b> ${esc(q.q)}${img(q.img)}</div>`+[...'ABCD'].map(k=>{const c=a?(k===q.answer?'ok':k===a?'no':''):'';return`<button class="opt ${c}" data-k="${k}" ${a?'disabled':''}><span class="pre ln"><b class="L">${k}</b><span>${esc(q.options[k])}${a&&k===q.answer?' ✓':k===a?' ✗':''}</span></span>${a&&q.explain[k]?`<span class="ex pre">${esc(q.explain[k])}</span>`:''}</button>`}).join('')
  +(a?`<div class="card"><b>Đáp án đúng: ${q.answer}</b>${block('Giải thích chung',q.general)}${block('Kiến thức trọng tâm',q.key)}${block('Ghi chú',q.note)}${img(q.explainImg)}</div>`:'')
  +`<div class="row nav"><button id="prev">‹ Câu trước</button><button id="next" class="pri">Câu sau ›</button></div>
  <details><summary>Danh sách câu (✓ đúng, ✗ sai)</summary><div class="row grid">${qs.map((x,k)=>{const v=s.ans[x.id];return`<button data-n="${k}" class="${v?(v===x.answer?'ok':'no'):''} ${k===s.pos?'cur':''}">${k+1}${v?(v===x.answer?'✓':'✗'):''}</button>`}).join('')}</div></details>
- <div class="row"><button id="filter">${wrong?'Xem tất cả':'Ôn câu sai'}</button><a class="btn" href="#s/${i}">Tổng kết</a><button id="reset">Làm lại từ đầu</button></div>`;
+ <div class="row"><button id="filter">${wrong?'Xem tất cả':'Xem lại câu sai'}</button>${t.bad&&!rt?'<button id="redo" class="pri">Làm lại câu sai</button>':''}<a class="btn" href="#s/${i}">Tổng kết</a><button id="reset">Làm lại từ đầu</button></div>`;
  const keep=()=>put('q:'+l.file,s),go=k=>{if(k==null)return;s.pos=k;keep();quiz(i);scrollTo(0,0)};keep();
  app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{s.ans[q.id]=b.dataset.k;keep();quiz(i)});
  app.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{cur.wrong=false;go(+b.dataset.n)});
  $('#prev').onclick=()=>go(list[at-1]);$('#next').onclick=()=>at<list.length-1?go(list[at+1]):location.hash='s/'+i;
- $('#filter').onclick=()=>{if(!wrong&&!t.bad)return alert('Chưa có câu sai.');cur.wrong=!wrong;quiz(i)};$('#reset').onclick=()=>reset(i)}
+ $('#filter').onclick=()=>{if(!wrong&&!t.bad)return alert('Chưa có câu sai.');cur.wrong=!wrong;quiz(i)};$('#reset').onclick=()=>reset(i);$('#redo')&&($('#redo').onclick=()=>redo(i));$('#exit')&&($('#exit').onclick=()=>{s.retry=null;keep();quiz(i)})}
+function redo(i){const l=lessons[i],s=state(l.file),t=stats(l,s),ids=l.questions.filter(q=>s.ans[q.id]&&s.ans[q.id]!==q.answer).map(q=>q.id);if(!ids.length)return alert('Không có câu sai để làm lại.');ids.forEach(id=>delete s.ans[id]);s.retry=ids;s.pos=l.questions.findIndex(q=>q.id===ids[0]);s.last=t;put('q:'+l.file,s);cur=null;location.hash='q/'+i;route()}
 function reset(i){const l=lessons[i],s=state(l.file),t=stats(l,s);if(!confirm('Xoá câu trả lời của bài này và làm lại?'))return;put('q:'+l.file,{ans:{},pos:0,time:0,last:t.done?t:s.last});cur=null;location.hash='q/'+i;route()}
-function summary(i){const l=lessons[i];if(!l)return home();const s=state(l.file),t=stats(l,s);
- app.innerHTML=`<h2>Tổng kết: ${esc(l.title)}</h2><div class="card">${meter(t)}Tổng số: ${t.n}<br>Đúng: ${t.ok}<br>Sai: ${t.bad}<br>Chưa làm: ${t.n-t.done}<br>Tỷ lệ đúng (trên câu đã làm): ${t.pct}%<br>Thời gian: ${clock(s.time)}</div><h3>Câu làm sai</h3><div>${l.questions.map((q,k)=>s.ans[q.id]&&s.ans[q.id]!==q.answer?`<button class="opt" data-n="${k}">Câu ${k+1}. ${esc(q.q)}</button>`:'').join('')||'Không có.'}</div><div class="row"><a class="btn" href="#q/${i}">Quay lại bài</a><button id="reset">Làm lại từ đầu</button></div>`;
- app.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{s.pos=+b.dataset.n;put('q:'+l.file,s);cur=null;location.hash='q/'+i});$('#reset').onclick=()=>reset(i)}
+function summary(i){const l=lessons[i];if(!l)return home();const s=state(l.file);if(s.retry?.length&&s.retry.every(id=>s.ans[id])){s.retry=null;put('q:'+l.file,s)}const t=stats(l,s);
+ app.innerHTML=`<h2>Tổng kết: ${esc(l.title)}</h2><div class="card">${meter(t)}Tổng số: ${t.n}<br>Đúng: ${t.ok}<br>Sai: ${t.bad}<br>Chưa làm: ${t.n-t.done}<br>Tỷ lệ đúng (trên câu đã làm): ${t.pct}%<br>Thời gian: ${clock(s.time)}</div><h3>Câu làm sai</h3><div>${l.questions.map((q,k)=>s.ans[q.id]&&s.ans[q.id]!==q.answer?`<button class="opt" data-n="${k}">Câu ${k+1}. ${esc(q.q)}</button>`:'').join('')||'Không có.'}</div><div class="row">${t.bad?`<button id="redo" class="pri">Làm lại ${t.bad} câu sai</button>`:''}<a class="btn" href="#q/${i}">Quay lại bài</a><button id="reset">Làm lại từ đầu</button></div>`;
+ app.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{s.pos=+b.dataset.n;put('q:'+l.file,s);cur=null;location.hash='q/'+i});$('#reset').onclick=()=>reset(i);$('#redo')&&($('#redo').onclick=()=>redo(i))}
 function save(name,o){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(o,null,2)],{type:'application/json'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 const slug=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/gi,'d').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'bai-hoc';
 function tool(){const d=draft,area=(i,p,v,h)=>`<label>${h}<textarea data-i="${i}" data-p="${p}">${esc(v)}</textarea></label>`;
