@@ -1,0 +1,957 @@
+{
+ "title": "Thần kinh cổ và chi trên - Bộ 02",
+ "description": "50 câu: 30 câu giải phẫu (1-30), 20 câu lâm sàng (31-50)",
+ "subject": "Giải phẫu học",
+ "questions": [
+  {
+   "q": "So sánh sự phân bố của các thần kinh gian sườn (từ N2 tới N11) và thần kinh dưới sườn (N12) theo mục 1, nhận định nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Mỗi thần kinh gian sườn chỉ có một nhánh bì bên duy nhất cho thành ngực - bụng bên mà không có nhánh bì trước.",
+    "B": "Thần kinh gian sườn 2 chi phối các cơ gian sườn của khoang gian sườn 2 và chi phối cho da của nách cùng mặt sau - trong cánh tay.",
+    "C": "Các thần kinh gian sườn 3 tới 6 chi phối các cơ gian sườn tương ứng và da của thành ngực trước - bên.",
+    "D": "Các thần kinh gian sườn 7 tới 11 và thần kinh dưới sườn chi phối các cơ gian sườn còn lại, các cơ bụng cùng vùng da phủ bên trên."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Sai và là đáp án cần chọn. Mỗi thần kinh gian sườn/dưới sườn đều có cả nhánh bì bên và nhánh bì trước.",
+    "B": "Đúng theo mục 1 (trang 4).",
+    "C": "Đúng theo mục 1 (trang 4).",
+    "D": "Đúng theo mục 1 (trang 4)."
+   },
+   "general": "Theo mục 1 (trang 4), mỗi thần kinh gian sườn hoặc dưới sườn đều có HAI nhánh bì: một nhánh bì bên cho thành ngực hoặc bụng bên và một nhánh bì trước cho thành ngực hoặc bụng trước.",
+   "key": "Thần kinh gian sườn: N2 (khoang 2 + da nách và mặt sau - trong cánh tay); N3–N6 (thành ngực trước - bên); N7–N11 & N12 (thành bụng); mỗi dây có cả nhánh bì bên và nhánh bì trước.",
+   "note": "Mục 1. Đại cương về thần kinh sống — Các thần kinh gian sườn (trang 4)."
+  },
+  {
+   "q": "Theo mục 1 (trang 5–6), sự phân công chi phối vận động và cảm giác vùng đầu cổ giữa đám rối cổ và các thần kinh sọ có đặc điểm nào sau đây?",
+   "options": {
+    "A": "Đám rối cổ chi phối cảm giác cho cổ và phần sau da đầu cùng các cơ cổ; các thần kinh sọ chi phối cảm giác cho da mặt, phần trước da đầu, các tạng đầu cổ, cơ mặt và các cơ kết hợp với mắt, tai, miệng, hầu, lưỡi gà và thanh quản.",
+    "B": "Đám rối cổ chi phối cảm giác cho toàn bộ da mặt và các cơ mặt, còn các thần kinh sọ chỉ chi phối phần sau da đầu.",
+    "C": "Các thần kinh sọ không tham gia chi phối các cơ kết hợp với hầu, lưỡi gà và thanh quản.",
+    "D": "Cơ hoành được chi phối bởi các thần kinh sọ và các thần kinh gian sườn trên."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 1 (trang 5–6).",
+    "B": "Sai. Đã đảo ngược hoàn toàn vùng chi phối giữa đám rối cổ và các thần kinh sọ.",
+    "C": "Sai. Các cơ kết hợp với mắt, tai, miệng, hầu, lưỡi gà và thanh quản do các thần kinh sọ chi phối.",
+    "D": "Sai. Cơ hoành do đám rối cổ (thần kinh hoành) chi phối (trang 4, 7)."
+   },
+   "general": "Theo mục 1 (trang 5–6): đám rối cổ chi phối cảm giác cho cổ và phần sau da đầu, chi phối các cơ cổ (và cơ hoành); các thần kinh sọ chi phối cảm giác cho da mặt, phần trước da đầu cùng các tạng ở đầu cổ, và chi phối cơ mặt cùng các cơ kết hợp với mắt, tai, miệng, hầu, lưỡi gà và thanh quản.",
+   "key": "Đám rối cổ: cảm giác cổ + phần sau da đầu, vận động cơ cổ và cơ hoành. Thần kinh sọ: cảm giác da mặt + phần trước da đầu + tạng đầu cổ, vận động cơ mặt và cơ mắt, tai, miệng, hầu, lưỡi gà, thanh quản.",
+   "note": "Mục 1. Đại cương về thần kinh sống (trang 4–6)."
+  },
+  {
+   "q": "Đối chiếu đường đi và vùng da phân phối của ba nhóm nhánh thuộc các thần kinh trên đòn (C3, 4), phát biểu nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Thần kinh trên đòn ngoài phân phối tới tận đường giữa xương ức và xuống tới ngang mức rốn.",
+    "B": "Thần kinh trên đòn trong bắt chéo xương đòn và đầu ức cơ ức - đòn - chũm phân phối tới đường giữa và xuống tới xương sườn 2; thần kinh trên đòn trung gian bắt chéo đoạn giữa xương đòn phân phối da phủ cơ ngực lớn và cơ delta tới ngang xương sườn 2; thần kinh trên đòn ngoài bắt chéo đầu ngoài xương đòn phân phối da phủ khớp vai và nửa trên cơ delta.",
+    "C": "Cả ba thần kinh trên đòn đều tách từ các rễ riêng lẻ ở phía trước cơ ức - đòn - chũm và đi trên cơ bám da cổ.",
+    "D": "Thần kinh trên đòn trung gian phân phối cảm giác cho vùng da phủ tuyến mang tai và hai mặt loa tai."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Da tới đường giữa và sườn 2 là thần kinh trên đòn TRONG; không nhánh trên đòn nào xuống tới rốn.",
+    "B": "Đúng hoàn toàn theo mục 2.2 (trang 7).",
+    "C": "Sai. Chúng lộ ra ở bờ SAU cơ ức - đòn - chũm từ một thân chung và đi DƯỚI cơ bám da cổ và mạc cổ.",
+    "D": "Sai. Da phủ tuyến mang tai và hai mặt loa tai do thần kinh TAI LỚN chi phối."
+   },
+   "general": "Theo mục 2.2 (trang 7): sau khi lộ ra ở bờ sau cơ ức - đòn - chũm từ một thân chung, các thần kinh trên đòn đi xuống dưới cơ bám da cổ và mạc cổ rồi chia 3 nhóm: trong (bắt chéo đầu ức cơ ức - đòn - chũm, tới đường giữa và xuống sườn 2), trung gian (bắt chéo đoạn giữa xương đòn, da phủ cơ ngực lớn và cơ delta tới ngang sườn 2) và ngoài (bắt chéo đầu ngoài xương đòn, da phủ khớp vai và nửa trên cơ delta).",
+   "key": "3 nhánh thần kinh trên đòn (C3–4): Trong (đầu ức → đường giữa, sườn 2); Trung gian (giữa xương đòn → ngực lớn + delta tới sườn 2); Ngoài (đầu ngoài xương đòn → khớp vai + nửa trên cơ delta).",
+   "note": "Mục 2.2. Các nhánh nông của đám rối cổ (trang 7)."
+  },
+  {
+   "q": "Khi mô tả các nhánh sâu của đám rối cổ (gồm các nhánh nối và nhóm nhánh cơ trong), nhận định nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Đám rối cổ tiếp nối với các thần kinh sọ X, XI, XII và thân giao cảm cổ.",
+    "B": "Các sợi từ quai nối giữa C1 và C2 đi theo thần kinh hạ thiệt rồi tách ra trong nhánh màng não, rễ trên quai cổ và các thần kinh tới cơ giáp - móng cùng cơ cằm - móng.",
+    "C": "Nhóm nhánh cơ trong của đám rối cổ gồm các nhánh tới cơ thẳng đầu bên (C1), cơ thẳng đầu trước (C1, 2), cơ dài đầu (C1–3), cơ dài cổ (C2–4), rễ dưới quai cổ (C2, 3) và thần kinh hoành (C3–5).",
+    "D": "Nhóm nhánh cơ trong của đám rối cổ chi phối cơ ức - đòn - chũm, cơ thang và cơ nâng vai."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Đúng theo mục 2.3 (trang 7).",
+    "B": "Đúng theo mục 2.3 (trang 7).",
+    "C": "Đúng theo mục 2.3 (trang 7).",
+    "D": "Sai và là đáp án cần chọn. Đây là các cơ thuộc nhóm nhánh cơ NGOÀI của đám rối cổ."
+   },
+   "general": "Theo mục 2.3 (trang 7), cơ ức - đòn - chũm (C2, 3, 4), cơ thang (C2), cơ nâng vai (C3, 4) và cơ bậc thang giữa (C3, 4) thuộc nhóm nhánh cơ NGOÀI của đám rối cổ, không phải nhóm nhánh cơ trong.",
+   "key": "Đám rối cổ nối với TK sọ X, XI, XII và thân giao cảm cổ. Nhóm cơ trong: thẳng đầu bên, thẳng đầu trước, dài đầu, dài cổ, rễ dưới quai cổ, TK hoành. Nhóm cơ ngoài: ức - đòn - chũm, thang, nâng vai, bậc thang giữa.",
+   "note": "Mục 2.3. Các nhánh sâu của đám rối cổ (trang 7)."
+  },
+  {
+   "q": "Theo mục 3.1 và Hình 430 về cấu tạo các rễ của đám rối cánh tay, phát biểu nào sau đây là CHÍNH XÁC?",
+   "options": {
+    "A": "Đám rối cánh tay chỉ bao gồm các nhánh sau của các thần kinh sống từ C5 đến N1.",
+    "B": "Thân giữa của đám rối cánh tay được tạo nên do sự hợp lại của hai rễ C6 và C7.",
+    "C": "Nhánh trước thần kinh cổ 4 thường tách một nhánh tới thần kinh cổ 5 và thần kinh ngực 1 thường nhận một nhánh từ thần kinh ngực 2; đám rối tiền lập có cấu phần C4 lớn nhưng thiếu T1, còn đám rối hậu lập thiếu C5 nhưng có cấu phần T2.",
+    "D": "Đám rối hậu lập có cấu phần C4 lớn và thiếu T2."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Đám rối cánh tay được tạo từ NHÁNH TRƯỚC của các thần kinh sống C5–N1.",
+    "B": "Sai. Thân giữa chỉ do duy nhất nhánh trước của thần kinh cổ 7 (C7) tạo thành.",
+    "C": "Đúng hoàn toàn theo mục 3.1 (trang 8) và Hình 430 (trang 11).",
+    "D": "Sai. Đã đảo ngược khái niệm tiền lập và hậu lập."
+   },
+   "general": "Theo mục 3.1 (trang 8) và chú thích Hình 430 (trang 11): nhánh trước C4 thường tách nhánh tới C5 và N1 thường nhận nhánh từ N2; đám rối tiền lập có cấu phần C4 lớn nhưng thiếu T1; đám rối hậu lập thiếu C5 nhưng có cấu phần T2.",
+   "key": "Đám rối tiền lập = dịch lên trên (C4 lớn, thiếu T1); đám rối hậu lập = dịch xuống dưới (thiếu C5, có T2).",
+   "note": "Mục 3.1 và Hình 430 (trang 8, 11)."
+  },
+  {
+   "q": "So sánh thần kinh ngực ngoài và thần kinh ngực trong theo mục 3.3.2 và Hình 430, nhận định nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Thần kinh ngực ngoài tách từ bó trong và chỉ chi phối cơ ngực bé, không chi phối cơ ngực lớn.",
+    "B": "Thần kinh ngực ngoài tách từ bó ngoài (C5, 6, 7), đi qua mạc đòn - ngực chi phối cơ ngực lớn và một phần cơ ngực bé (qua nhánh nối với thần kinh ngực trong); còn thần kinh ngực trong tách từ bó trong (C8, T1) chi phối cơ ngực bé và một phần cơ ngực lớn.",
+    "C": "Thần kinh ngực trong tách từ thân trên đám rối cánh tay ở vùng cổ và đi qua khuyết trên vai.",
+    "D": "Cơ ngực lớn chỉ nhận chi phối duy nhất từ thần kinh ngực ngoài, không nhận nhánh từ thần kinh ngực trong."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Thần kinh ngực ngoài tách từ bó NGOÀI và chi phối chính cho cơ ngực lớn.",
+    "B": "Đúng hoàn toàn theo mục 3.3.2 (trang 12) và Hình 430 (trang 11).",
+    "C": "Sai. Thần kinh ngực trong tách từ bó TRONG ở phần dưới đòn (đi qua khuyết trên vai là thần kinh trên vai).",
+    "D": "Sai. Cơ ngực lớn nhận chi phối từ cả thần kinh ngực ngoài và một phần từ thần kinh ngực trong."
+   },
+   "general": "Theo mục 3.3.2 (trang 12) và Hình 430 (trang 11): thần kinh ngực ngoài tách từ bó ngoài (C5, 6, 7), xuyên mạc đòn - ngực chi phối cơ ngực lớn và một phần cơ ngực bé (qua nhánh nối với thần kinh ngực trong); thần kinh ngực trong tách từ bó trong (C8, T1) chi phối cơ ngực bé và một phần cơ ngực lớn.",
+   "key": "Cả hai cơ ngực (ngực lớn và ngực bé) đều có sự chi phối giao thoa từ cả TK ngực ngoài (bó ngoài, C5–7) và TK ngực trong (bó trong, C8–T1).",
+   "note": "Mục 3.3.2 và Hình 430 (trang 11–12)."
+  },
+  {
+   "q": "Tổng hợp các dây thần kinh tách ra nhánh khớp (chi phối cảm giác cho các khớp lớn của chi trên) được đề cập trực tiếp trong văn bản và hình vẽ của tài liệu, cặp ghép nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Khớp vai: nhận nhánh khớp trực tiếp từ thần kinh trụ và thần kinh bì cẳng tay trong.",
+    "B": "Khớp vai: nhận nhánh từ thần kinh trên vai và thân thần kinh nách (lúc đi dưới cơ dưới vai).",
+    "C": "Khớp khuỷu: nhận nhánh khớp từ thần kinh trụ (ở sau lồi cầu), thần kinh giữa và thần kinh cơ - bì.",
+    "D": "Khớp cổ tay: nhận nhánh tận từ thần kinh gian cốt sau (nhánh sâu thần kinh quay)."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Sai và là đáp án cần chọn. Thần kinh trụ không cho nhánh ở trên khuỷu.",
+    "B": "Đúng theo mục 3.3.1 (trang 10) và mục 7 (trang 41).",
+    "C": "Đúng theo mục 5.3 (trang 30) và các Hình 474, 475, 476.",
+    "D": "Đúng theo mục 6.4 (trang 39)."
+   },
+   "general": "Theo tài liệu: khớp vai nhận nhánh từ thần kinh trên vai (mục 3.3.1, trang 10) và thần kinh nách lúc đi dưới cơ dưới vai (mục 7, trang 41); khớp khuỷu nhận nhánh khớp từ thần kinh trụ (mục 5.3 trang 30, Hình 476 trang 29), thần kinh giữa (Hình 475 trang 19) và thần kinh cơ - bì (Hình 474 trang 44); khớp cổ tay nhận nhánh tận của thần kinh gian cốt sau (mục 6.4 trang 39). Thần kinh trụ (không cho nhánh trên khuỷu) và thần kinh bì cẳng tay trong không cho nhánh khớp vai.",
+   "key": "Nhánh khớp theo tài liệu: Khớp vai (TK trên vai, TK nách); Khớp khuỷu (TK trụ, TK giữa, TK cơ - bì); Khớp cổ tay (nhánh tận TK gian cốt sau).",
+   "note": "Mục 3.3.1, 5.3, 6.4, 7 và Hình 474, 475, 476 (trang 10, 19, 29–30, 39, 41, 44)."
+  },
+  {
+   "q": "Theo sơ đồ Hình 430 (trang 11), thành phần rễ tủy của thần kinh dưới vai trên, thần kinh ngực lưng (dưới vai giữa) và thần kinh dưới vai dưới lần lượt là:",
+   "options": {
+    "A": "(C8, T1); (C5, 6); (C7, 8, T1).",
+    "B": "(C5, 6, 7); (C5, 6); (C8, T1).",
+    "C": "(C5, 6); (C6, 7, 8); (C5, 6).",
+    "D": "(C6, 7, 8); (C5, 6); (C5, 6)."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai thành phần rễ của cả ba dây thần kinh.",
+    "B": "Sai thành phần rễ của cả ba dây thần kinh.",
+    "C": "Đúng hoàn toàn theo Hình 430 (trang 11).",
+    "D": "Sai. Đã đảo ngược thần kinh dưới vai trên (C5, 6) và thần kinh ngực lưng (C6, 7, 8)."
+   },
+   "general": "Theo sơ đồ Hình 430 (trang 11): thần kinh dưới vai trên (C5, 6), thần kinh ngực lưng hay dưới vai giữa (C6, 7, 8), và thần kinh dưới vai dưới (C5, 6).",
+   "key": "3 nhánh bên bó sau: dưới vai trên (C5, 6) – ngực lưng / dưới vai giữa (C6, 7, 8) – dưới vai dưới (C5, 6).",
+   "note": "Hình 430: Đám rối thần kinh cánh tay - Sơ đồ (trang 11)."
+  },
+  {
+   "q": "Trong ngăn mạc trước cẳng tay, bốn cơ nào sau đây nhận các nhánh cơ trực tiếp từ THÂN CHÍNH thần kinh giữa ở gần khuỷu (trước khi thần kinh gian cốt trước tách ra)?",
+   "options": {
+    "A": "Cơ sấp tròn, cơ gấp ngón cái dài, cơ gấp các ngón tay sâu và cơ sấp vuông.",
+    "B": "Cơ sấp tròn, cơ gấp cổ tay quay, cơ gan tay dài và cơ gấp các ngón tay nông.",
+    "C": "Cơ gấp cổ tay quay, cơ gấp cổ tay trụ, cơ gan tay dài và cơ sấp vuông.",
+    "D": "Cơ gấp các ngón tay nông, cơ gấp các ngón tay sâu, cơ gấp ngón cái dài và cơ sấp vuông."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Cơ gấp ngón cái dài, phần ngoài cơ gấp các ngón sâu và cơ sấp vuông do thần kinh GIAN CỐT TRƯỚC chi phối.",
+    "B": "Đúng hoàn toàn theo mục 4.3 (trang 20).",
+    "C": "Sai. Cơ gấp cổ tay trụ do thần kinh trụ chi phối; cơ sấp vuông do thần kinh gian cốt trước chi phối.",
+    "D": "Sai. Ba cơ cuối do thần kinh gian cốt trước chi phối."
+   },
+   "general": "Theo mục 4.3 (trang 20): các nhánh cơ tách trực tiếp từ thần kinh giữa ở gần khuỷu đi tới 4 cơ nông/giữa gồm: cơ sấp tròn, cơ gấp cổ tay quay, cơ gan tay dài và cơ gấp các ngón nông. Sau nhánh cơ cuối cùng này, khi ra khỏi cơ sấp tròn, thần kinh giữa mới tách thần kinh gian cốt trước để chi phối 3 cơ sâu (cơ gấp ngón cái dài, phần ngoài cơ gấp các ngón sâu và cơ sấp vuông).",
+   "key": "Thân chính TK giữa ở gần khuỷu → 4 cơ lớp 1 & lớp 2 (sấp tròn, gấp cổ tay quay, gan tay dài, gấp các ngón nông). TK gian cốt trước → 3 cơ lớp 3 & lớp 4 (gấp ngón cái dài, nửa ngoài gấp các ngón sâu, sấp vuông).",
+   "note": "Mục 4.3. Sự phân nhánh của thần kinh giữa (trang 20–21)."
+  },
+  {
+   "q": "Nhận định nào sau đây là ĐÚNG về liên quan của thần kinh giữa ở hố khuỷu và đoạn đầu cẳng tay?",
+   "options": {
+    "A": "Ở hố khuỷu, thần kinh giữa nằm trong rãnh nhị đầu ngoài, giữa cơ cánh tay và cơ cánh tay quay.",
+    "B": "Thần kinh giữa đi phía trước (nông hơn) cả hai đầu của cơ sấp tròn rồi đi phía trước cầu gân cơ gấp các ngón nông.",
+    "C": "Ở cổ tay, thần kinh giữa đi trong ống cổ tay ở phía sau (sâu hơn) các gân gấp sâu và ngay sát xương cổ tay.",
+    "D": "Ở hố khuỷu, thần kinh giữa nằm trong rãnh nhị đầu trong, ngay sau cân cơ nhị đầu và trước cơ cánh tay; khi vào cẳng tay nó đi giữa hai đầu cơ sấp tròn và được ngăn cách với động mạch trụ bởi đầu sâu cơ sấp tròn, rồi đi sau cầu gân nối hai đầu cơ gấp các ngón nông."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Nằm trong rãnh nhị đầu ngoài là thần kinh QUAY.",
+    "B": "Sai. TK giữa đi GIỮA hai đầu cơ sấp tròn và đi SAU cầu gân cơ gấp các ngón nông.",
+    "C": "Sai. Trong ống cổ tay, TK giữa nằm ở sau hãm gân gấp và TRƯỚC các gân gấp nông (không nằm sau các gân gấp sâu).",
+    "D": "Đúng hoàn toàn theo mục 4.2 (trang 16–17)."
+   },
+   "general": "Theo mục 4.2 (trang 16–19): ở hố khuỷu TK giữa nằm trong rãnh nhị đầu trong (ngay sau cân cơ nhị đầu, trước cơ cánh tay); ở cẳng tay đi giữa hai đầu cơ sấp tròn (ngăn cách ĐM trụ bởi đầu sâu cơ sấp tròn), đi sau cầu gân nối đầu cánh tay - trụ và đầu quay cơ gấp các ngón nông, rồi đi sau cơ gấp các ngón nông và trước cơ gấp các ngón sâu; ở cổ tay đi qua ống cổ tay ở sau hãm gân gấp và TRƯỚC các gân gấp nông.",
+   "key": "Vị trí TK giữa trong ống cổ tay: nằm ngay sau hãm gân gấp và TRƯỚC các gân gấp nông → rất dễ bị ép vào mặt dưới hãm gân gấp khi ống cổ tay hẹp.",
+   "note": "Mục 4.2. Đường đi và liên quan của thần kinh giữa (trang 16–19)."
+  },
+  {
+   "q": "Theo mô tả sắp xếp các nhánh gan ngón tay của thần kinh giữa (mục 4.3, trang 23), phát biểu nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Hai thần kinh gan ngón tay riêng (tách riêng hoặc từ một thân chung) đi tới hai bờ ngón tay cái.",
+    "B": "Thần kinh gan ngón tay chung bên trong của thần kinh giữa chi phối vận động cho cơ giun thứ ba và cơ giun thứ tư.",
+    "C": "Thần kinh gan ngón tay riêng tới bờ ngoài ngón trỏ còn chi phối cả cho cơ giun thứ nhất.",
+    "D": "Hai thần kinh gan ngón tay chung chạy ra xa giữa các gân gấp: nhánh bên ngoài chi phối cơ giun thứ hai rồi chia hai nhánh cho kẽ ngón II–III; nhánh bên trong nhận nhánh nối từ thần kinh trụ rồi chia hai nhánh cho kẽ ngón III–IV."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Đúng theo mục 4.3 (trang 23).",
+    "B": "Sai và là đáp án cần chọn. Cơ giun III và IV do nhánh sâu thần kinh TRỤ chi phối.",
+    "C": "Đúng theo mục 4.3 (trang 23).",
+    "D": "Đúng theo mục 4.3 (trang 23)."
+   },
+   "general": "Theo mục 4.3 (trang 23) và mục 5.4 (trang 31): thần kinh giữa chỉ chi phối cơ giun I (từ TK gan ngón riêng bờ ngoài ngón II) và cơ giun II (từ TK gan ngón chung bên ngoài); còn cơ giun III và IV do NHÁNH SÂU THẦN KINH TRỤ chi phối.",
+   "key": "Sắp xếp các nhánh gan ngón của TK giữa: 2 TK riêng ngón cái + 1 TK riêng bờ ngoài ngón II (chi phối giun I) + 2 TK chung (nhánh ngoài chi phối giun II → kẽ II–III; nhánh trong nối TK trụ → kẽ III–IV).",
+   "note": "Mục 4.3 và Mục 5.4 (trang 23, 31)."
+  },
+  {
+   "q": "Theo mục 5.3 (trang 30), nhánh mu tay của thần kinh trụ sau khi vòng ra sau dưới gân cơ gấp cổ tay trụ thường chia thành 2 hoặc 3 thần kinh mu ngón tay phân phối vào các bờ ngón tay nào sau đây?",
+   "options": {
+    "A": "Một vào bờ ngoài ngón cái, một vào bờ trong ngón cái và một vào bờ ngoài ngón trỏ.",
+    "B": "Một vào bờ ngoài ngón trỏ, một vào kẽ ngón II–III và một vào bờ trong ngón cái.",
+    "C": "Một vào bờ trong ngón V, một vào các bờ kề nhau của ngón IV và V, và một (nếu có) vào các bờ kề nhau của ngón III và IV.",
+    "D": "Chỉ đi vào duy nhất mặt gan của ngón út và ngón nhẫn."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Đây là vùng phân phối của NHÁNH NÔNG THẦN KINH QUAY.",
+    "B": "Sai. Đây là vùng phân phối của nhánh nông thần kinh quay.",
+    "C": "Đúng hoàn toàn theo mục 5.3 (trang 30).",
+    "D": "Sai. Nhánh mu tay chi phối mặt MU các ngón phía trong; mặt gan ngón IV–V do nhánh nông thần kinh trụ chi phối."
+   },
+   "general": "Theo mục 5.3 (trang 30), nhánh mu tay tách ra ở khoảng 5 cm trên cổ tay, đi xuống và ra sau dưới gân cơ gấp cổ tay trụ, chia thành 2 hoặc 3 thần kinh mu ngón tay: một đi vào bờ trong ngón 5, một phân nhánh vào các bờ kề nhau của các ngón 4 và 5, và một (nếu có) phân nhánh vào các bờ kề nhau của các ngón 3 và 4.",
+   "key": "Nhánh mu tay TK trụ (tách 5 cm trên cổ tay) chia 2–3 nhánh mu ngón tay: bờ trong ngón V, kẽ IV–V, và có thể kẽ III–IV (khi đó ranh giới mu tay trụ – quay nằm giữa ngón III).",
+   "note": "Mục 5.3. Các nhánh bên của thần kinh trụ (trang 30)."
+  },
+  {
+   "q": "Khi theo dõi mối liên quan giữa thần kinh trụ và động mạch trụ ở cẳng tay và cổ tay (mục 5.2), phát biểu nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Ở một phần ba trên cẳng tay thần kinh trụ ở xa động mạch trụ, ở hai phần ba dưới cẳng tay thần kinh trụ đi sát bờ trong động mạch trụ, và ở cổ tay cả hai cùng đi trước hãm gân gấp, ngoài xương đậu.",
+    "B": "Ở một phần ba trên cẳng tay thần kinh trụ quấn sát quanh động mạch trụ, nhưng xuống hai phần ba dưới lại tách xa ra phía ngoài.",
+    "C": "Ở hai phần ba dưới cẳng tay, thần kinh trụ nằm ở phía NGOÀI động mạch trụ.",
+    "D": "Thần kinh trụ đi giữa cơ gấp các ngón nông và cơ gấp các ngón sâu suốt dọc cẳng tay cùng với thần kinh giữa."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 5.2 (trang 27–28).",
+    "B": "Sai. Ngược lại hoàn toàn: ở 1/3 trên xa nhau, ở 2/3 dưới mới đi sát nhau.",
+    "C": "Sai. Thần kinh trụ nằm sát bờ TRONG động mạch trụ.",
+    "D": "Sai. TK trụ đi dưới mặt sâu cơ gấp cổ tay trụ và trên mặt nông cơ gấp các ngón sâu ở bờ trong cẳng tay."
+   },
+   "general": "Theo mục 5.2 (trang 27–28): ở 1/3 trên cẳng tay TK trụ ở xa ĐM trụ (do ĐM trụ đi chếch từ hố khuỷu xuống), đến 2/3 dưới cẳng tay TK trụ đi sát bờ TRONG động mạch trụ, và ở cổ tay cả hai cùng đi trước hãm gân gấp, ngoài xương đậu.",
+   "key": "TK trụ và ĐM trụ: 1/3 trên cẳng tay XA nhau; 2/3 dưới cẳng tay SÁT nhau (TK trụ ở TRONG ĐM trụ); cổ tay cùng đi trước hãm gân gấp, ngoài xương đậu.",
+   "note": "Mục 5.2. Đường đi và liên quan của thần kinh trụ (trang 27–28)."
+  },
+  {
+   "q": "Khi đối chiếu nguyên ủy của thần kinh trụ (mục 5.1 và Hình 476), nhận định nào sau đây là CHÍNH XÁC?",
+   "options": {
+    "A": "Thần kinh trụ tách từ bó ngoài cùng với thần kinh cơ - bì và cho nhiều nhánh cơ ở cánh tay.",
+    "B": "Thần kinh trụ tách từ bó trong của đám rối cánh tay, chứa các sợi từ C8, T1 và có thể có thêm sợi C7 (khi có khi không), và không cho nhánh bên nào ở đoạn trên khuỷu.",
+    "C": "Thần kinh trụ tách từ bó sau và đi cùng thần kinh quay trong rãnh thần kinh quay.",
+    "D": "Thần kinh trụ nhận đủ cả năm rễ C5, C6, C7, C8 và T1 giống thần kinh giữa."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Bó ngoài cho TK cơ - bì và rễ ngoài TK giữa; TK trụ tách từ bó trong và không cho nhánh cơ ở cánh tay.",
+    "B": "Đúng hoàn toàn theo mục 5.1 (trang 25) và Hình 476 (trang 29).",
+    "C": "Sai. Bó sau cho TK nách và TK quay.",
+    "D": "Sai. TK trụ không nhận sợi C5 và C6."
+   },
+   "general": "Theo mục 5.1 (trang 25) và Hình 476 (trang 29): thần kinh trụ tách từ bó trong đám rối cánh tay, gồm C8, T1 và C7 (khi có khi không), và KHÔNG cho nhánh ở trên khuỷu.",
+   "key": "Thần kinh trụ: bó trong (C7 khi có khi không, C8, T1); hoàn toàn KHÔNG tách nhánh nào ở vùng nách và cánh tay (trên khuỷu).",
+   "note": "Mục 5.1 và Hình 476 (trang 25, 29)."
+  },
+  {
+   "q": "Theo mục 6.4 (trang 38–39), khi nhánh sâu thần kinh quay thoát ra ở bờ dưới cơ ngửa (trước khi phần còn lại đi xuống với tên gọi thần kinh gian cốt sau), nó tách nhánh trực tiếp cho bốn cơ nào sau đây?",
+   "options": {
+    "A": "Cơ cánh tay quay, cơ duỗi cổ tay quay dài, cơ tam đầu và cơ khuỷu.",
+    "B": "Cơ sấp tròn, cơ gấp cổ tay quay, cơ gan tay dài và cơ gấp cổ tay trụ.",
+    "C": "Cơ duỗi các ngón tay, cơ duỗi ngón tay út, cơ duỗi cổ tay quay ngắn và cơ duỗi cổ tay trụ.",
+    "D": "Chỉ duy nhất cơ ngửa, còn lại tất cả các cơ duỗi đều do thân chính thần kinh quay chi phối."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Bốn cơ này nhận nhánh từ THÂN CHÍNH thần kinh quay ở trên chỗ chia đôi (tam đầu và khuỷu ở ngăn sau cánh tay; cánh tay quay và duỗi cổ tay quay dài ở trước vách gian cơ ngoài).",
+    "B": "Sai. Bốn cơ này thuộc ngăn trước cẳng tay (do TK giữa và TK trụ chi phối).",
+    "C": "Đúng hoàn toàn theo mục 6.4 (trang 38–39).",
+    "D": "Sai. Phần lớn cơ duỗi cẳng tay sau do nhánh sâu / TK gian cốt sau chi phối."
+   },
+   "general": "Theo mục 6.4 (trang 38–39): nhánh sâu phân nhánh vào cơ ngửa rồi khi thoát ra ở bờ dưới cơ ngửa thì tách một số nhánh tới 4 cơ lớp nông là CƠ DUỖI CÁC NGÓN TAY, CƠ DUỖI NGÓN TAY ÚT, CƠ DUỖI CỔ TAY QUAY NGẮN và CƠ DUỖI CỔ TAY TRỤ; phần còn lại gọi là thần kinh gian cốt sau đi dọc động mạch gian cốt sau chia nhánh vào tất cả các cơ lớp sâu của cẳng tay sau (giạng ngón cái dài, duỗi ngón cái ngắn, duỗi ngón cái dài, duỗi ngón trỏ) và tận cùng ở khớp cổ tay.",
+   "key": "Phân tầng chi phối của TK quay ở cẳng tay sau: (1) Thân chính TK quay → cánh tay quay, duỗi cổ tay quay dài (và khuỷu); (2) Nhánh sâu qua cơ ngửa → cơ ngửa + duỗi cổ tay quay ngắn, duỗi các ngón, duỗi ngón út, duỗi cổ tay trụ; (3) TK gian cốt sau → 4 cơ lớp sâu còn lại + khớp cổ tay.",
+   "note": "Mục 6.3 và 6.4 (trang 34, 38–39)."
+  },
+  {
+   "q": "Theo mục 6.4 (trang 38), bốn nhánh thần kinh mu ngón tay đầu tiên của nhánh nông thần kinh quay lần lượt phân phối theo thứ tự từ ngoài vào trong như thế nào?",
+   "options": {
+    "A": "Nhánh 1 vào bờ trong ngón út; nhánh 2 vào kẽ ngón IV–V; nhánh 3 vào kẽ ngón III–IV; nhánh 4 vào bờ ngoài ngón trỏ.",
+    "B": "Nhánh 1 vào toàn bộ mặt gan ngón cái; nhánh 2 vào mặt gan ngón trỏ; nhánh 3 vào mặt gan ngón giữa; nhánh 4 vào mặt gan ngón nhẫn.",
+    "C": "Nhánh 1 vào bờ ngoài ngón trỏ; nhánh 2 vào kẽ ngón II–III; nhánh 3 vào kẽ ngón III–IV; nhánh 4 vào bờ trong ngón út.",
+    "D": "Nhánh 1 vào bờ ngoài ngón cái và vùng mô cái liền kề; nhánh 2 vào bờ trong ngón cái; nhánh 3 vào bờ ngoài ngón trỏ; nhánh 4 vào các bờ kề nhau của ngón trỏ và ngón giữa."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Bờ trong ngón út và kẽ IV–V thuộc nhánh mu tay thần kinh trụ.",
+    "B": "Sai. Mặt gan các ngón I–III do thần kinh giữa chi phối.",
+    "C": "Sai thứ tự và bỏ sót ngón cái.",
+    "D": "Đúng hoàn toàn theo nguyên văn mục 6.4 (trang 38)."
+   },
+   "general": "Theo mục 6.4 (trang 38), nhánh nông thần kinh quay chia thành 4–5 thần kinh mu ngón tay: nhánh thứ nhất vào bờ ngoài ngón cái và vùng mô cái liền kề, nhánh thứ hai vào bờ trong ngón cái, nhánh thứ ba vào bờ ngoài ngón trỏ, nhánh thứ tư vào các bờ kề nhau của ngón trỏ và ngón giữa (và nhánh thứ năm nếu có vào kẽ ngón III–IV).",
+   "key": "4 nhánh mu ngón của nhánh nông TK quay từ ngoài vào trong: (1) bờ ngoài ngón I + mô cái liền kề → (2) bờ trong ngón I → (3) bờ ngoài ngón II → (4) kẽ ngón II–III (chỉ phần gần mu các ngón).",
+   "note": "Mục 6.4. Các nhánh tận của thần kinh quay — Nhánh nông (trang 38)."
+  },
+  {
+   "q": "So sánh giới hạn khoang tứ giác và sự phân nhánh của thần kinh nách theo mục 7 (trang 39–41), nhận định nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Khoang tứ giác giới hạn ở trên bởi cơ trên gai và ở trong bởi xương cánh tay.",
+    "B": "Khoang tứ giác giới hạn bởi cơ dưới vai và cơ tròn bé ở trên (cơ tròn bé nằm sau), cơ tròn lớn ở dưới, đầu dài cơ tam đầu ở trong và cổ phẫu thuật xương cánh tay ở ngoài; nhánh trước vòng cổ phẫu thuật tới bờ trước cơ delta, còn nhánh sau chi phối cơ tròn nhỏ (có hạch giả) và phần sau cơ delta rồi thành thần kinh bì cánh tay trên - ngoài.",
+    "C": "Chỗ phình hay hạch giả của thần kinh nách nằm trên nhánh trước khi nhánh này đi vào bờ trước cơ delta.",
+    "D": "Nhánh sau thần kinh nách đi qua vách gian cơ ngoài để đổi tên thành thần kinh bì cánh tay dưới - ngoài."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai giới hạn khoang tứ giác (trên là dưới vai & tròn bé, ngoài là cổ phẫu thuật xương cánh tay).",
+    "B": "Đúng hoàn toàn theo mục 7 (trang 39–41).",
+    "C": "Sai. Hạch giả nằm trên nhánh đi vào CƠ TRÒN NHỎ (thuộc nhánh SAU thần kinh nách).",
+    "D": "Sai. Nhánh sau xuyên mạc ở phần dưới bờ sau cơ delta trở thành thần kinh bì cánh tay TRÊN - NGOÀI."
+   },
+   "general": "Theo mục 7 (trang 39–41): khoang tứ giác được giới hạn ở trên bởi cơ dưới vai và cơ tròn bé (cơ tròn bé nằm sau), ở dưới bởi cơ tròn to (tròn lớn), ở trong bởi đầu dài cơ tam đầu và ở ngoài bởi cổ phẫu thuật xương cánh tay; nhánh trước vòng quanh cổ phẫu thuật xương cánh tay dưới cơ delta tới bờ trước cơ này; nhánh sau phân nhánh vào cơ tròn nhỏ (có chỗ phình hay hạch giả) và phần sau cơ delta rồi xuyên mạc ở phần dưới bờ sau cơ delta trở thành thần kinh bì cánh tay trên - ngoài.",
+   "key": "Khoang tứ giác nhìn 3 chiều: Trên (dưới vai ở trước, tròn bé ở sau), Dưới (tròn lớn), Trong (đầu dài tam đầu), Ngoài (cổ phẫu thuật xương cánh tay). Hạch giả nằm trên nhánh vào cơ tròn nhỏ (nhánh sau TK nách).",
+   "note": "Mục 7. Thần kinh nách (trang 39–41)."
+  },
+  {
+   "q": "So sánh mối liên quan với tĩnh mạch nách, tĩnh mạch nền và động mạch cánh tay của thần kinh bì cánh tay trong và thần kinh bì cẳng tay trong (mục 9 và 10), phát biểu nào sau đây là CHÍNH XÁC?",
+   "options": {
+    "A": "Thần kinh bì cánh tay trong bắt chéo trước hoặc sau tĩnh mạch nách rồi nằm trong tĩnh mạch, tiếp nối với thần kinh gian sườn - cánh tay, đi xuống phía trong động mạch cánh tay và tĩnh mạch nền tới khoảng giữa cánh tay thì xuyên mạc; còn thần kinh bì cẳng tay trong đi dọc bên trong động mạch nách và động mạch cánh tay, đến giữa cánh tay cùng tĩnh mạch nền xuyên mạc cánh tay đi ra nông.",
+    "B": "Thần kinh bì cánh tay trong đi ở phía ngoài động mạch cánh tay và xuyên vách gian cơ ngoài cùng thần kinh quay.",
+    "C": "Thần kinh bì cẳng tay trong xuyên mạc cánh tay ở ngay trên cổ tay cùng tĩnh mạch đầu.",
+    "D": "Cả hai dây thần kinh này đều tách từ bó ngoài của đám rối cánh tay và mang các sợi C5, C6."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 9 và 10 (trang 45–46).",
+    "B": "Sai. Nó nằm ở phía TRONG động mạch cánh tay và tĩnh mạch nền.",
+    "C": "Sai. Nó xuyên mạc ở GIỮA cánh tay cùng tĩnh mạch NỀN (không phải ở cổ tay hay cùng tĩnh mạch đầu).",
+    "D": "Sai. Cả hai đều tách từ bó TRONG và chứa sợi C8, N1 (Hình 430 ghi bì cánh tay trong T1, văn bản mục 9 ghi C8 và N1)."
+   },
+   "general": "Theo mục 9 và 10 (trang 45–46): thần kinh bì cánh tay trong (bó trong, C8–N1) đi qua nách bắt chéo trước hoặc sau tĩnh mạch nách rồi nằm trong tĩnh mạch, tiếp nối thần kinh gian sườn - cánh tay, đi xuống phía trong ĐM cánh tay và TM nền tới khoảng giữa cánh tay xuyên mạc chi phối phần dưới mặt trong cánh tay; thần kinh bì cẳng tay trong (bó trong, C8–N1) đi dọc bên trong ĐM nách và ĐM cánh tay, đến giữa cánh tay cùng tĩnh mạch nền xuyên mạc cánh tay đi ra nông chia nhánh trước và sau.",
+   "key": "Cả hai dây bì trong đều từ bó trong (C8–N1) và cùng xuyên mạc cánh tay đi ra nông ở khoảng GIỮA cánh tay (đặc biệt TK bì cẳng tay trong xuyên mạc cùng chỗ với tĩnh mạch nền).",
+   "note": "Mục 9 và Mục 10 (trang 45–46)."
+  },
+  {
+   "q": "Quan sát Hình 164 (trang 5) về 'Các đốt da', nhận định nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Ranh giới trên sơ đồ các đốt da được biểu diễn như những đoạn riêng biệt, nhưng trên thực tế luôn có sự chồng chéo giữa hai đốt da lân cận.",
+    "B": "Mức đốt da L1 tương ứng các vùng bẹn, L4 tương ứng mặt trong ngón chân cái, S1 tương ứng bờ ngoài bàn chân và ngón chân út, và S2, 3, 4 tương ứng đáy chậu.",
+    "C": "Đốt da C2 chỉ phân phối ở mặt trước vùng cổ dưới xương đòn, còn C5 phân phối vùng đỉnh đầu.",
+    "D": "Các đốt da L1, 2, 3, 4 phân phối các mặt trước và trong của chi dưới, còn S1, 2, L5 phân phối các mặt sau và ngoài của chi dưới."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Đúng theo ghi chú trên Hình 164 (trang 5).",
+    "B": "Đúng theo bảng 'Mức của các đốt da chính' trên Hình 164 (trang 5).",
+    "C": "Sai và là đáp án cần chọn. C2 ở vùng chẩm – sau đầu, còn C5 ở vùng các xương đòn.",
+    "D": "Đúng theo bảng 'Mức của các đốt da chính' trên Hình 164 (trang 5)."
+   },
+   "general": "Quan sát Hình 164 (trang 5): đốt da C2 phân phối vùng SAU ĐẦU – đỉnh đầu sau; đốt da C5 phân phối vùng CÁC XƯƠNG ĐÒN (và bờ ngoài cánh tay trên). Ngoài ra ghi chú trên đầu Hình 164 nhấn mạnh: 'Thực ra có sự chồng chéo giữa 2 đốt lân cận.'",
+   "key": "Giữa 2 đốt da lân cận luôn có sự chồng chéo (nên tổn thương 1 rễ đơn độc thường chỉ giảm cảm giác chứ không mất cảm giác hoàn toàn). C2 = sau đầu, C5 = xương đòn, C6 = ngón cái, C8 = ngón IV–V, T4 = đầu vú, T10 = rốn.",
+   "note": "Hình 164: Các đốt da (trang 5)."
+  },
+  {
+   "q": "Theo mục 3.3.2 (trang 13), danh sách các NHÁNH TẬN (cho chi trên) tách ra từ bó ngoài, bó trong và bó sau của đám rối cánh tay theo đúng thứ tự là:",
+   "options": {
+    "A": "Bó ngoài: thần kinh nách và thần kinh cơ - bì; Bó trong: thần kinh trụ và thần kinh quay; Bó sau: thần kinh giữa.",
+    "B": "Bó ngoài: thần kinh cơ - bì và rễ ngoài thần kinh giữa; Bó trong: rễ trong thần kinh giữa và thần kinh trụ; Bó sau: thần kinh nách và thần kinh quay.",
+    "C": "Bó ngoài: thần kinh cơ - bì và thần kinh quay; Bó trong: thần kinh giữa và thần kinh trụ; Bó sau: thần kinh nách.",
+    "D": "Bó ngoài: thần kinh ngực ngoài và thần kinh cơ - bì; Bó trong: thần kinh bì cẳng tay trong và thần kinh trụ; Bó sau: thần kinh ngực - lưng và thần kinh quay."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai toàn bộ sự phân bố nhánh tận của ba bó.",
+    "B": "Đúng hoàn toàn theo mục 3.3.2 (trang 13).",
+    "C": "Sai. Thần kinh quay tách từ bó SAU, và thần kinh giữa hợp từ cả rễ ngoài (bó ngoài) lẫn rễ trong (bó trong).",
+    "D": "Sai. Thần kinh ngực ngoài, bì cẳng tay trong và ngực - lưng là các NHÁNH BÊN, không phải nhánh tận."
+   },
+   "general": "Theo mục 3.3.2 (trang 13): bó ngoài tận cùng bằng thần kinh cơ - bì và rễ ngoài thần kinh giữa; bó trong tận cùng bằng rễ trong thần kinh giữa và thần kinh trụ; bó sau tận cùng bằng thần kinh nách và thần kinh quay.",
+   "key": "Mỗi bó của đám rối cánh tay đều chia đúng 2 nhánh tận: Ngoài (cơ - bì + rễ ngoài giữa), Trong (rễ trong giữa + trụ), Sau (nách + quay).",
+   "note": "Mục 3.3.2. Các nhánh tận của đám rối cánh tay (trang 13)."
+  },
+  {
+   "q": "Quan sát Hình 478 (trang 37) và Hình 481 (trang 47) về vùng chi phối cảm giác da từ thần kinh quay và thần kinh nách ở mặt sau chi trên, thứ tự các vùng da từ trên xuống dưới dọc mặt sau – ngoài cánh tay và cẳng tay là:",
+   "options": {
+    "A": "Thần kinh bì cánh tay ngoài dưới (từ thần kinh nách) → thần kinh bì cánh tay ngoài trên (từ thần kinh quay) → thần kinh bì cẳng tay ngoài (từ thần kinh quay).",
+    "B": "Thần kinh bì cánh tay trong → thần kinh bì cẳng tay trong → nhánh nông thần kinh quay.",
+    "C": "Thần kinh trên đòn → thần kinh cơ - bì → thần kinh gian cốt sau.",
+    "D": "Thần kinh bì cánh tay ngoài trên (từ thần kinh nách) → thần kinh bì cánh tay sau và bì cánh tay ngoài dưới (từ thần kinh quay) → thần kinh bì cẳng tay sau (từ thần kinh quay) → nhánh nông thần kinh quay ở mu bàn tay."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai nguồn gốc (ngoài trên từ TK nách, ngoài dưới từ TK quay) và TK bì cẳng tay ngoài tách từ TK cơ - bì.",
+    "B": "Sai. Bì cánh tay trong và bì cẳng tay trong nằm ở mặt TRONG chi trên.",
+    "C": "Sai. TK gian cốt sau không chi phối cảm giác da.",
+    "D": "Đúng hoàn toàn theo Hình 478 (trang 37) và Hình 481 (trang 47)."
+   },
+   "general": "Quan sát Hình 478 (trang 37) và Hình 481 (trang 47), dọc mặt sau - ngoài chi trên từ trên xuống dưới lần lượt là: trên khớp vai/nửa trên delta (TK trên đòn) → phần dưới delta (TK bì cánh tay ngoài trên, từ TK nách) → giữa mặt sau và nửa dưới mặt ngoài cánh tay (TK bì cánh tay sau và TK bì cánh tay ngoài dưới, từ TK quay) → giữa mặt sau cẳng tay (TK bì cẳng tay sau, từ TK quay) → phần ngoài mu bàn tay và phần gần mu các ngón ngoài (nhánh nông TK quay).",
+   "key": "Mặt sau - ngoài chi trên từ vai xuống bàn tay là sự tiếp nối của Đám rối cổ (trên đòn) → TK nách (bì cánh tay ngoài trên) → 4 nhánh cảm giác của TK quay (bì cánh tay sau, bì cánh tay ngoài dưới, bì cẳng tay sau, nhánh nông).",
+   "note": "Hình 478 (trang 37) và Hình 481 (trang 47)."
+  },
+  {
+   "q": "Theo mục 3.4 (trang 14), tập hợp bảy cơ nào sau đây bị liệt do không nhận được sợi thần kinh từ C5 và C6 khi tổn thương thân trên đám rối cánh tay?",
+   "options": {
+    "A": "Cơ delta, cơ tam đầu, cơ gấp cổ tay trụ, cơ khép ngón cái, cơ gian cốt và hai cơ giun trong.",
+    "B": "Cơ delta, cơ nhị đầu, cơ cánh tay, cơ cánh tay quay, cơ trên gai, cơ dưới gai và cơ tròn bé.",
+    "C": "Cơ ngực lớn, cơ lưng rộng, cơ gấp các ngón sâu, cơ sấp vuông và các cơ mô út.",
+    "D": "Cơ nhị đầu, cơ tam đầu, cơ duỗi cổ tay trụ, cơ đối chiếu ngón cái và cơ gan tay ngắn."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Cơ gấp cổ tay trụ, cơ khép ngón cái, cơ gian cốt và hai cơ giun trong thuộc C8–N1 (thân dưới).",
+    "B": "Đúng hoàn toàn nguyên văn 7 cơ trong mục 3.4 (trang 14).",
+    "C": "Sai. Các cơ gấp sâu, sấp vuông và mô út thuộc C8–N1.",
+    "D": "Sai. Cơ đối chiếu ngón cái và cơ gan tay ngắn là cơ nội tại bàn tay thuộc C8–N1."
+   },
+   "general": "Theo mục 3.4 (trang 14), tài liệu liệt kê đúng 7 cơ bị liệt do không nhận được sợi thần kinh từ C5 và C6 trong tổn thương thân trên đám rối cánh tay: cơ delta, cơ nhị đầu, cơ cánh tay, cơ cánh tay quay, cơ trên gai, cơ dưới gai và cơ tròn bé.",
+   "key": "7 cơ bị liệt kinh điển trong tổn thương thân trên C5–C6: delta, trên gai, dưới gai, tròn bé (vùng vai) + nhị đầu, cánh tay, cánh tay quay (gấp khuỷu).",
+   "note": "Mục 3.4. Liên hệ lâm sàng đám rối cánh tay (trang 14)."
+  },
+  {
+   "q": "Theo mục 4.4 (trang 24–25), khi liệt thần kinh giữa kéo dài tạo biến dạng 'bàn tay khỉ', tư thế bất thường của ngón cái và các ngón II, III được mô tả chính xác là:",
+   "options": {
+    "A": "Mô út bị teo, ngón 4 và ngón 5 quá duỗi ở khớp bàn - ngón và quá gấp ở các khớp gian đốt ngón.",
+    "B": "Mô cái bị teo, ngón cái ở tư thế ép sát với ngón trỏ, các ngón tay 2 và 3 bị quá duỗi ở các khớp bàn tay - ngón tay và gấp nhẹ ở các khớp gian đốt ngón.",
+    "C": "Cổ tay rủ hoàn toàn và không thể duỗi các khớp đốt bàn tay - đốt ngón tay của cả năm ngón.",
+    "D": "Ngón cái luôn giạng vuông góc ra trước gan tay và ngón 2, 3 gấp chặt vào lòng bàn tay."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Đây là mô tả biến dạng BÀN TAY HÌNH VUỐT (vuốt trụ) do tổn thương thần kinh trụ (mục 5.5, trang 31–32).",
+    "B": "Đúng hoàn toàn theo nguyên văn mục 4.4 (trang 25).",
+    "C": "Sai. Đây là BÀN TAY RỦ do tổn thương thần kinh quay (mục 6.5, trang 39).",
+    "D": "Sai. Ngón cái bị ép sát vào ngón trỏ (mất giạng ngắn và đối chiếu), không giạng vuông góc ra trước."
+   },
+   "general": "Theo mục 4.4 (trang 25): 'Nếu liệt thần kinh giữa một thời gian dài, mô cái bị teo, ngón cái ở tư thế ép sát với ngón trỏ, các ngón tay 2 và 3 bị quá duỗi ở các khớp bàn tay - ngón tay và gấp nhẹ ở các khớp gian đốt ngón. Biến dạng bàn tay kiểu này gọi là bàn tay khỉ.'",
+   "key": "Phân biệt 3 biến dạng bàn tay kinh điển trong tài liệu: Bàn tay khỉ (TK giữa: teo mô cái, ngón cái ép sát ngón II, ngón II–III quá duỗi khớp bàn-ngón & gấp nhẹ gian đốt); Bàn tay hình vuốt (TK trụ: ngón IV–V); Bàn tay rủ (TK quay: không duỗi cổ tay & khớp bàn-ngón).",
+   "note": "Mục 4.4, 5.5 và 6.5 (trang 25, 31–32, 39)."
+  },
+  {
+   "q": "Quan sát Hình 1 'Sự phân nhánh của một thần kinh sống' (trang 3), nhận định nào sau đây về mối liên quan giải phẫu quanh ống sống là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Hạch giao cảm nằm bên trong khoang dưới nhện ngay sát bề mặt tủy sống.",
+    "B": "Hạch gai (chứa thân tế bào cảm giác) nằm trên rễ sau của thần kinh sống.",
+    "C": "Dây chằng răng nối tủy sống với màng cứng ở hai bên, nằm giữa rễ trước và rễ sau thần kinh sống.",
+    "D": "Ngành sau thần kinh sống chạy vòng ra sau chi phối các cơ lớp sâu vùng lưng."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Sai và là đáp án cần chọn. Hạch giao cảm nằm ở ngoài ống sống cạnh thân đốt sống.",
+    "B": "Đúng theo Hình 1 (trang 3).",
+    "C": "Đúng theo Hình 1 (trang 3).",
+    "D": "Đúng theo Hình 1 và mục 1 (trang 3)."
+   },
+   "general": "Quan sát Hình 1 (trang 3): hạch giao cảm nằm ở NGOÀI ống sống, hai bên trước - bên thân đốt sống và nối với thân thần kinh sống qua các nhánh thông (trắng và xám), không nằm trong khoang dưới nhện.",
+   "key": "Hạch gai nằm trên rễ sau (trong/sát lỗ gian đốt sống); hạch giao cảm nằm ngoài ống sống cạnh thân đốt sống và nối với thần kinh sống qua nhánh thông trắng/xám.",
+   "note": "Hình 1: Sự phân nhánh của một thần kinh sống (trang 3)."
+  },
+  {
+   "q": "So sánh mối liên quan với CƠ BẬC THANG TRƯỚC của thần kinh hoành và các thân của đám rối cánh tay ở vùng cổ, phát biểu nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Cả thần kinh hoành và ba thân đám rối cánh tay đều chạy phía trước cơ bậc thang trước.",
+    "B": "Thần kinh hoành đi giữa cơ bậc thang trước và cơ bậc thang giữa, còn đám rối cánh tay đi trước cơ bậc thang trước.",
+    "C": "Thần kinh hoành lách phía sau động mạch dưới đòn cùng với thân dưới đám rối cánh tay.",
+    "D": "Thần kinh hoành bắt chéo mặt TRƯỚC cơ bậc thang trước (từ bờ ngoài tới bờ trong) ở sau lá trước sống của mạc cổ; còn các thân của đám rối cánh tay hiện ra từ GIỮA cơ bậc thang trước và cơ bậc thang giữa (tức phía SAU cơ bậc thang trước)."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Các thân đám rối cánh tay đi SAU cơ bậc thang trước (giữa cơ bậc thang trước và giữa).",
+    "B": "Sai. Đã đảo ngược hoàn toàn vị trí của thần kinh hoành và đám rối cánh tay so với cơ bậc thang trước.",
+    "C": "Sai. Thần kinh hoành đi GIỮA động mạch và tĩnh mạch dưới đòn (tức phía TRƯỚC động mạch dưới đòn), không đi sau động mạch dưới đòn.",
+    "D": "Đúng hoàn toàn theo mục 2.3 (trang 7) và mục 3.2 (trang 9)."
+   },
+   "general": "Theo mục 2.3 (trang 7) và mục 3.2 (trang 9): thần kinh hoành chạy thẳng đứng xuống dưới bắt chéo mặt TRƯỚC cơ bậc thang trước (từ bờ ngoài tới bờ trong) sau lá trước sống mạc cổ, rồi lách giữa động mạch và tĩnh mạch dưới đòn vào ngực; còn các thân đám rối cánh tay hiện ra từ giữa cơ bậc thang trước và cơ bậc thang giữa (sau cơ bậc thang trước), nằm trên đoạn ngoài cơ bậc thang của ĐM dưới đòn (riêng thân dưới nằm sau động mạch).",
+   "key": "Cơ bậc thang trước là mốc vàng vùng nền cổ: Mặt TRƯỚC cơ là TK hoành (và TM dưới đòn); Khe SAU cơ (giữa bậc thang trước và giữa) là ĐM dưới đòn và các thân đám rối cánh tay.",
+   "note": "Mục 2.3 và Mục 3.2 (trang 7, 9)."
+  },
+  {
+   "q": "Đối chiếu đường đi của bốn nhánh nông đám rối cổ quanh cơ ức - đòn - chũm theo mục 2.2 (trang 6–7), cặp ghép nào sau đây là KHÔNG ĐÚNG?",
+   "options": {
+    "A": "Thần kinh chẩm nhỏ: đi lên dọc bờ sau cơ ức - đòn - chũm (uốn quanh thần kinh phụ).",
+    "B": "Thần kinh tai lớn: đi lên bắt chéo qua mặt nông cơ ức - đòn - chũm cùng tĩnh mạch cảnh ngoài.",
+    "C": "Thần kinh ngang cổ: uốn quanh gần điểm giữa bờ sau cơ ức - đòn - chũm, chạy ra trước ngang qua cơ ở dưới cơ bám da cổ.",
+    "D": "Thần kinh tai lớn: chạy xuống dưới ngang qua tam giác cổ sau để bắt chéo đoạn giữa xương đòn."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Đúng theo mục 2.2 (trang 6).",
+    "B": "Đúng theo mục 2.2 (trang 7).",
+    "C": "Đúng theo mục 2.2 (trang 7).",
+    "D": "Sai và là đáp án cần chọn. Đường đi xuống qua tam giác cổ sau bắt chéo xương đòn là của các thần kinh trên đòn."
+   },
+   "general": "Nhánh chạy xuống dưới ngang qua tam giác cổ sau để bắt chéo xương đòn là CÁC THẦN KINH TRÊN ĐÒN (C3, 4). Thần kinh tai lớn (C2, 3) chạy LÊN TRÊN bắt chéo mặt nông cơ ức - đòn - chũm cùng tĩnh mạch cảnh ngoài tới đầu dưới tuyến mang tai.",
+   "key": "Từ điểm giữa bờ sau cơ ức - đòn - chũm, 4 nhánh nông đám rối cổ tỏa ra 4 hướng: Chẩm nhỏ (lên dọc bờ sau), Tai lớn (lên chéo mặt nông cùng TM cảnh ngoài), Ngang cổ (ngang ra trước), Trên đòn (xuống dưới qua tam giác cổ sau).",
+   "note": "Mục 2.2. Các nhánh nông của đám rối cổ (trang 6–7)."
+  },
+  {
+   "q": "Tổng hợp các cấu trúc thần kinh đi xuyên qua cơ hoặc vách gian cơ của chi trên theo tài liệu, cặp ghép nào sau đây là ĐÚNG?",
+   "options": {
+    "A": "Thần kinh cơ - bì xuyên cơ quạ - cánh tay; thần kinh giữa đi giữa hai đầu cơ sấp tròn; thần kinh trụ đi giữa hai đầu cơ gấp cổ tay trụ; nhánh sâu thần kinh quay đi giữa hai lớp cơ ngửa; nhánh sâu thần kinh trụ xuyên cơ đối chiếu ngón út.",
+    "B": "Thần kinh giữa xuyên cơ quạ - cánh tay; thần kinh cơ - bì đi giữa hai đầu cơ sấp tròn.",
+    "C": "Thần kinh quay xuyên vách gian cơ trong cùng động mạch bên trụ trên; thần kinh trụ xuyên vách gian cơ ngoài cùng nhánh bên quay.",
+    "D": "Nhánh nông thần kinh quay đi giữa hai lớp cơ ngửa; nhánh sâu thần kinh quay đi nông dưới cơ cánh tay quay."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn cả năm cặp dây thần kinh – cơ xuyên qua theo tài liệu.",
+    "B": "Sai. Đã đảo ngược TK cơ - bì và TK giữa.",
+    "C": "Sai. Đã đảo ngược vách gian cơ ngoài (TK quay) và vách gian cơ trong (TK trụ).",
+    "D": "Sai. Đã đảo ngược nhánh nông (dưới cơ cánh tay quay) và nhánh sâu (giữa 2 lớp cơ ngửa)."
+   },
+   "general": "Tổng hợp chính xác từ mục 4.2 (trang 17), mục 5.2 (trang 27), mục 5.4 (trang 31), mục 6.4 (trang 38) và mục 8 (trang 42): TK cơ - bì xuyên cơ quạ - cánh tay; TK giữa qua 2 đầu cơ sấp tròn; TK trụ qua 2 đầu cơ gấp cổ tay trụ; nhánh sâu TK quay đi giữa 2 lớp cơ ngửa; nhánh sâu TK trụ xuyên cơ đối chiếu ngón út.",
+   "key": "5 điểm xuyên cơ kinh điển ở chi trên (cũng là 5 vị trí chèn ép thần kinh hay gặp): TK cơ - bì (quạ - cánh tay) → TK giữa (sấp tròn) → TK trụ (gấp cổ tay trụ) → nhánh sâu TK quay (cơ ngửa) → nhánh sâu TK trụ (đối chiếu ngón út).",
+   "note": "Mục 4.2, 5.2, 5.4, 6.4 và 8 (trang 17, 27, 31, 38, 42)."
+  },
+  {
+   "q": "Khi một bệnh nhân bị đứt hoàn toàn thần kinh trụ ở rãnh sau mỏm trên lồi cầu trong, nhóm cơ nào sau đây tại vùng bàn tay vẫn hoàn toàn CÒN NGUYÊN VẸN chức năng?",
+   "options": {
+    "A": "Cơ khép ngón cái, đầu sâu cơ gấp ngón cái ngắn và các cơ gian cốt.",
+    "B": "Các cơ vùng mô út (cơ giạng ngón út, cơ gấp ngón út ngắn, cơ đối chiếu ngón út) và cơ gan tay ngắn.",
+    "C": "Cơ giạng ngón cái ngắn, cơ đối chiếu ngón cái, đầu nông cơ gấp ngón cái ngắn và các cơ giun I, II.",
+    "D": "Các cơ giun III, IV và cơ gian cốt mu tay thứ nhất."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Tất cả các cơ này đều do nhánh sâu thần kinh trụ chi phối.",
+    "B": "Sai. Các cơ mô út (nhánh sâu) và cơ gan tay ngắn (nhánh nông) đều do thần kinh trụ chi phối.",
+    "C": "Đúng hoàn toàn — đây là toàn bộ các cơ nội tại bàn tay do thần kinh giữa chi phối nên không bị ảnh hưởng khi đứt thần kinh trụ.",
+    "D": "Sai. Cơ giun III, IV và cơ gian cốt mu tay I đều do nhánh sâu thần kinh trụ chi phối."
+   },
+   "general": "Theo mục 4.3 (trang 22–23) và mục 5.4 (trang 30–31), ở bàn tay thần kinh giữa chi phối cơ giạng ngón cái ngắn, cơ đối chiếu ngón cái, đầu nông cơ gấp ngón cái ngắn và cơ giun I, II; còn thần kinh trụ chi phối tất cả các cơ nội tại còn lại (kể cả cơ gan tay ngắn, các cơ mô út, cơ gian cốt, cơ giun III–IV, cơ khép ngón cái và đầu sâu cơ gấp ngón cái ngắn).",
+   "key": "Đứt TK trụ ở khuỷu bảo tồn 5 đơn vị cơ nội tại bàn tay của TK giữa: giạng ngón cái ngắn, đối chiếu ngón cái, đầu nông gấp ngón cái ngắn và cơ giun I, II.",
+   "note": "Mục 4.3 và Mục 5.4 (trang 22–23, 30–31)."
+  },
+  {
+   "q": "Theo văn bản mục 1, 9, 10 và sơ đồ Hình 430 (trang 4, 11, 45–46), vùng da dọc mặt trong cánh tay và mặt trong cẳng tay được chi phối bởi các dây thần kinh nào?",
+   "options": {
+    "A": "Toàn bộ mặt trong cánh tay và cẳng tay chỉ do nhánh bì của thần kinh trụ chi phối.",
+    "B": "Mặt trong cánh tay do thần kinh cơ - bì, còn mặt trong cẳng tay do thần kinh quay chi phối.",
+    "C": "Thần kinh bì cánh tay trong và thần kinh bì cẳng tay trong đều tách ra từ nhánh nông thần kinh quay.",
+    "D": "Da nách và mặt sau - trong cánh tay do thần kinh gian sườn 2 (thần kinh gian sườn - cánh tay); phần dưới mặt trong cánh tay do thần kinh bì cánh tay trong; mặt trước - trong và sau - trong cẳng tay (kèm vùng da phủ cơ nhị đầu) do thần kinh bì cẳng tay trong."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Thần kinh trụ chỉ chi phối cảm giác ở vùng BÀN TAY (nhánh gan tay, mu tay, nhánh nông), không chi phối da cánh tay hay cẳng tay.",
+    "B": "Sai. TK cơ - bì (bì cẳng tay ngoài) chi phối mặt trước - ngoài cẳng tay; TK quay chi phối mặt sau và ngoài cánh tay, mặt sau cẳng tay.",
+    "C": "Sai. Hai dây này tách từ BÓ TRONG đám rối cánh tay.",
+    "D": "Đúng hoàn toàn theo mục 1, 9, 10 và Hình 481."
+   },
+   "general": "Theo mục 1 (trang 4), mục 9 (trang 45–46), mục 10 (trang 46) và Hình 481 (trang 47): thần kinh gian sườn 2 (gian sườn - cánh tay) chi phối da nách và mặt sau - trong cánh tay; thần kinh bì cánh tay trong (nhánh nhỏ nhất của đám rối, nối với gian sườn - cánh tay) chi phối phần dưới mặt trong cánh tay; thần kinh bì cẳng tay trong chi phối mặt trước - trong và sau - trong cẳng tay cùng một nhánh cho vùng da phủ cơ nhị đầu.",
+   "key": "Thần kinh trụ và thần kinh giữa KHÔNG chi phối cảm giác da vùng cánh tay và cẳng tay; mặt trong cánh tay và cẳng tay do TK gian sườn - cánh tay (N2), TK bì cánh tay trong và TK bì cẳng tay trong (bó trong, C8–N1) đảm nhiệm.",
+   "note": "Mục 1, 9, 10 và Hình 481 (trang 4, 45–47)."
+  },
+  {
+   "q": "Trong tất cả các nhánh tách ra từ các bó của đám rối cánh tay ở phần dưới đòn, cặp dây thần kinh nào sau đây là các dây thần kinh CẢM GIÁC THUẦN TÚY (không chi phối bất kỳ cơ vân nào)?",
+   "options": {
+    "A": "Thần kinh bì cánh tay trong và thần kinh bì cẳng tay trong.",
+    "B": "Thần kinh cơ - bì và thần kinh bì cẳng tay trong.",
+    "C": "Thần kinh nách và thần kinh bì cánh tay trong.",
+    "D": "Nhánh nông thần kinh trụ và thần kinh bì cánh tay trong."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn.",
+    "B": "Sai. Thần kinh cơ - bì là thần kinh hỗn hợp (vận động 3 cơ ngăn trước cánh tay rồi mới trở thành cảm giác da ở cẳng tay).",
+    "C": "Sai. Thần kinh nách là thần kinh hỗn hợp (vận động cơ delta và cơ tròn bé).",
+    "D": "Sai. Nhánh nông thần kinh trụ không thuần túy cảm giác vì nó có tách nhánh vận động cho cơ gan tay ngắn (mục 5.4, trang 30)."
+   },
+   "general": "Theo mục 3.3.2, 9 và 10 (trang 12, 45–46): trong 7 nhánh bên và 5 nhánh tận của phần dưới đòn đám rối cánh tay, chỉ có THẦN KINH BÌ CÁNH TAY TRONG và THẦN KINH BÌ CẲNG TAY TRONG (đều tách từ bó trong) là các dây thần kinh cảm giác thuần túy.",
+   "key": "Trong đám rối cánh tay, chỉ có 2 nhánh chính thuần túy cảm giác là TK bì cánh tay trong và TK bì cẳng tay trong (đều thuộc bó trong). Chú ý nhánh nông TK trụ vẫn có nhánh vận động cho cơ gan tay ngắn.",
+   "note": "Mục 3.3.2, 5.4, 9 và 10 (trang 12, 30, 45–46)."
+  },
+  {
+   "q": "Một bệnh nhân nam 63 tuổi sau phẫu thuật thay đoạn cung động mạch chủ xuất hiện khó thở khi nằm ngửa và phim chụp X-quang ngực cho thấy vòm hoành TRÁI nâng cao bất thường, không di động khi hít sâu. Phẫu thuật viên nhận định dây thần kinh chi phối nửa cơ hoành trái đã bị tổn thương khi bóc tách vùng trung thất trên bên trái. Vị trí giải phẫu chính xác của dây thần kinh này ở trung thất trên bên trái là:",
+   "options": {
+    "A": "Đi ở phía ngoài tĩnh mạch cánh tay đầu phải và tĩnh mạch chủ trên.",
+    "B": "Đi trong rãnh giữa động mạch cảnh chung trái và động mạch dưới đòn trái, ở phía sau tĩnh mạch cánh tay đầu trái (trước khi đi xuống trước cuống phổi trái giữa ngoại tâm mạc sợi và màng phổi trung thất).",
+    "C": "Đi ở phía sau cuống phổi trái sát cạnh thực quản và động mạch chủ ngực.",
+    "D": "Đi ở phía sau cơ bậc thang trước giữa cơ bậc thang trước và cơ bậc thang giữa."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Đây là vị trí ở trung thất trên của thần kinh hoành PHẢI.",
+    "B": "Đúng hoàn toàn theo mục 2.3 (trang 7).",
+    "C": "Sai. Đi ở phía sau cuống phổi là thần kinh lang thang (X), còn thần kinh hoành đi ở TRƯỚC cuống phổi.",
+    "D": "Sai. Thần kinh hoành bắt chéo mặt TRƯỚC cơ bậc thang trước (giữa bậc thang trước và giữa là đám rối cánh tay)."
+   },
+   "general": "Theo mục 2.3 (trang 7), thần kinh hoành trái ở trung thất trên đi trong rãnh giữa động mạch cảnh chung trái và động mạch dưới đòn trái, ở phía sau tĩnh mạch cánh tay đầu trái, rồi đi xuống ở trước cuống phổi trái giữa ngoại tâm mạc sợi và màng phổi trung thất. Tổn thương thần kinh hoành trái trong phẫu thuật cung động mạch chủ gây liệt nửa cơ hoành trái.",
+   "key": "Ở trung thất trên: TK hoành phải đi ngoài TM cánh tay đầu phải và TM chủ trên; TK hoành trái đi trong rãnh giữa ĐM cảnh chung trái và ĐM dưới đòn trái, sau TM cánh tay đầu trái; cả hai đều đi TRƯỚC cuống phổi.",
+   "note": "Kiến thức từ file: Đường đi thần kinh hoành trái trong trung thất trên (rãnh giữa ĐM cảnh chung trái và ĐM dưới đòn trái, sau TM cánh tay đầu trái, trước cuống phổi) và hậu quả đứt thần kinh hoành (Mục 2.3, 2.4, trang 7–8). Kiến thức bổ sung ngoài file: Biến chứng liệt nửa cơ hoành trái (vòm hoành trái nâng cao, khó thở khi nằm) sau phẫu thuật cung động mạch chủ. Suy luận: Liệt nửa cơ hoành trái sau mổ cung ĐM chủ → tổn thương TK hoành trái tại rãnh giữa ĐM cảnh chung trái và ĐM dưới đòn trái."
+  },
+  {
+   "q": "Một bệnh nhân nam 47 tuổi bị chấn thương xuyên vùng cổ sâu bên phải làm đứt hoàn toàn thân thần kinh hoành phải trên mặt trước cơ bậc thang trước. Tuy nhiên, khi chiếu X-quang tăng sáng đánh giá vận động hô hấp, bác sĩ thấy nửa cơ hoành phải chỉ bị liệt KHÔNG HOÀN TOÀN (vẫn còn cử động yếu khi hít sâu). Theo mục 2.4 trong tài liệu, biến thể giải phẫu nào giải thích tình trạng liệt không hoàn toàn này?",
+   "options": {
+    "A": "Cơ hoành bên phải được chi phối vận động chính bởi thần kinh lang thang phải.",
+    "B": "Cơ hoành bên phải nhận vận động trực tiếp từ quai cổ (C1–C3).",
+    "C": "Thần kinh hoành trái bắt chéo sang chi phối toàn bộ nửa cơ hoành phải.",
+    "D": "Bệnh nhân có sự hiện diện của thần kinh hoành phụ (dẫn truyền một phần sợi vận động C5 xuống cơ hoành)."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Thần kinh lang thang không chi phối vận động cho cơ vân của cơ hoành.",
+    "B": "Sai. Quai cổ chỉ chi phối các cơ dưới móng (trừ cơ giáp - móng).",
+    "C": "Sai. Mỗi bên cơ hoành do thần kinh hoành cùng bên chi phối độc lập.",
+    "D": "Đúng hoàn toàn theo nguyên văn mục 2.4 (trang 8)."
+   },
+   "general": "Theo mục 2.4 (trang 8), tài liệu ghi rõ: 'Đứt thần kinh hoành gây liệt và teo nửa cơ hoành, nếu có thần kinh hoành phụ thì chỉ liệt không hoàn toàn nửa cơ hoành.' Thần kinh hoành phụ (thường tách từ rễ C5 đi cùng thần kinh cơ dưới đòn rồi mới nối vào thần kinh hoành ở thấp hơn trong ngực) giúp duy trì một phần vận động khi thân thần kinh hoành bị đứt ở vùng cổ.",
+   "key": "Đứt TK hoành 1 bên gây liệt và teo nửa cơ hoành; nếu có thần kinh hoành phụ thì chỉ liệt KHÔNG hoàn toàn nửa cơ hoành; đứt cả hai bên gây khó thở nặng.",
+   "note": "Kiến thức từ file: Hậu quả đứt thần kinh hoành một bên, vai trò của thần kinh hoành phụ làm chỉ liệt không hoàn toàn nửa cơ hoành (Mục 2.4, trang 8). Kiến thức bổ sung ngoài file: Đánh giá cử động cơ hoành trên màn hình tăng sáng sau chấn thương vùng cổ. Suy luận: Đứt hoàn toàn thân TK hoành ở cổ nhưng chỉ liệt không hoàn toàn nửa cơ hoành → có thần kinh hoành phụ."
+  },
+  {
+   "q": "Một bệnh nhân nam 69 tuổi mắc bệnh phổi tắc nghẽn mạn tính nặng và suy tim mạn cần phẫu thuật bóc nội mạc động mạch cảnh bên phải. Bác sĩ gây mê cân nhắc kỹ trước khi thực hiện phóng bế đám rối cổ sâu tại điểm tiêm chính ở chỗ nối giữa phần ba giữa và phần ba trên bờ sau cơ ức - đòn - chũm. Vì sao theo mục 2.4 trong tài liệu, kỹ thuật phóng bế đám rối cổ bị hạn chế ở bệnh nhân có bệnh tim phổi nặng?",
+   "options": {
+    "A": "Vì phóng bế đám rối cổ luôn gây liệt hoàn toàn các cơ nội tại bàn tay.",
+    "B": "Vì thuốc tê có thể lan sâu vào mặt trước cơ bậc thang trước gây liệt thần kinh hoành (C3–C5), làm suy giảm đột ngột chức năng hô hấp ở bệnh nhân có bệnh tim phổi.",
+    "C": "Vì tại điểm tiêm này có động mạch chủ lên chạy ngay sát dưới da.",
+    "D": "Vì phóng bế đám rối cổ làm tê liệt trực tiếp hai động mạch vành của tim."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Cơ nội tại bàn tay do thân dưới đám rối cánh tay (C8, N1) chi phối, không phải đám rối cổ.",
+    "B": "Đúng hoàn toàn theo mục 2.4 (trang 8).",
+    "C": "Sai. Động mạch chủ lên nằm trong túi ngoại tâm mạc ở lồng ngực.",
+    "D": "Sai. Thuốc tê vùng cổ không tác động trực tiếp vào động mạch vành."
+   },
+   "general": "Theo mục 2.4 (trang 8), trong phóng bế đám rối cổ, điểm tiêm chính nằm ở chỗ nối giữa 1/3 giữa và 1/3 trên bờ sau cơ ức - đòn - chũm (quanh điểm thần kinh của cổ, nơi thần kinh phụ đi vào tam giác cổ sau). Do thần kinh hoành (C3–C5) là một nhánh sâu của đám rối cổ đi ngay phía trước cơ bậc thang trước, thuốc tê dễ gây liệt tạm thời thần kinh hoành làm giảm mạnh thông khí phổi; vì vậy thủ thuật này bị hạn chế ở người có bệnh tim phổi.",
+   "key": "Phóng bế đám rối cổ (tiêm tại chỗ nối 1/3 giữa và 1/3 trên bờ sau cơ ức - đòn - chũm) bị hạn chế ở bệnh nhân bệnh tim phổi vì nguy cơ gây liệt thần kinh hoành.",
+   "note": "Kiến thức từ file: Vị trí tiêm chính phóng bế đám rối cổ (chỗ nối 1/3 giữa và 1/3 trên bờ sau cơ ức - đòn - chũm) và lý do hạn chế ở người bệnh tim phổi vì sợ gây liệt thần kinh hoành (Mục 2.4, trang 8). Kiến thức bổ sung ngoài file: Tình huống lâm sàng bệnh nhân COPD nặng chuẩn bị phẫu thuật động mạch cảnh. Suy luận: Bệnh nhân bệnh tim phổi + phóng bế đám rối cổ → nguy cơ liệt thần kinh hoành gây suy hô hấp."
+  },
+  {
+   "q": "Một phụ nữ 40 tuổi sau phẫu thuật cắt u lành tính tuyến mang tai bên phải than phiền mất cảm giác da ở vùng góc hàm – da phủ tuyến mang tai, vùng mỏm chũm và cả hai mặt của loa tai phải (khó cảm nhận khi đeo khuyên tai), nhưng vận động các cơ mặt hoàn toàn bình thường. Nhánh nông nào của đám rối cổ (chạy lên bắt chéo mặt nông cơ ức - đòn - chũm cùng tĩnh mạch cảnh ngoài) đã bị tổn thương?",
+   "options": {
+    "A": "Thần kinh chẩm nhỏ (C2).",
+    "B": "Thần kinh ngang cổ (C2, C3).",
+    "C": "Thần kinh tai lớn (C2, C3).",
+    "D": "Thần kinh trên đòn trong (C3, C4)."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Thần kinh chẩm nhỏ (C2) đi dọc bờ sau cơ ức - đòn - chũm lên da phần bên vùng chẩm và chỉ mặt TRONG loa tai, không chi phối da phủ tuyến mang tai.",
+    "B": "Sai. Thần kinh ngang cổ chi phối da mặt trước và bên cổ từ thân xương hàm dưới tới xương ức.",
+    "C": "Đúng hoàn toàn theo mục 2.2 (trang 7).",
+    "D": "Sai. Thần kinh trên đòn trong chi phối vùng da trên xương đòn và ngực trên."
+   },
+   "general": "Theo mục 2.2 (trang 7), thần kinh tai lớn (C2, 3) đi lên bắt chéo mặt nông cơ ức - đòn - chũm cùng tĩnh mạch cảnh ngoài, tới ngang đầu dưới tuyến mang tai thì chia nhánh trước (phân phối vùng da phủ tuyến mang tai) và nhánh sau (phân phối vùng da phủ mỏm chũm và CẢ HAI MẶT CỦA LOA TAI). Do nằm sát đầu dưới tuyến mang tai, thần kinh này rất hay bị tổn thương trong phẫu thuật cắt tuyến mang tai.",
+   "key": "Thần kinh tai lớn (C2, C3) đi cùng tĩnh mạch cảnh ngoài trên mặt nông cơ ức - đòn - chũm → chia nhánh trước (da phủ tuyến mang tai) và nhánh sau (mỏm chũm + cả hai mặt loa tai).",
+   "note": "Kiến thức từ file: Đường đi cùng tĩnh mạch cảnh ngoài trên cơ ức - đòn - chũm tới đầu dưới tuyến mang tai và vùng chi phối (da phủ tuyến mang tai, mỏm chũm, cả hai mặt loa tai) của thần kinh tai lớn (Mục 2.2, trang 7). Kiến thức bổ sung ngoài file: Biến chứng tê vùng loa tai – góc hàm sau phẫu thuật cắt u tuyến mang tai. Suy luận: Sau mổ tuyến mang tai + tê da phủ tuyến mang tai, mỏm chũm và hai mặt loa tai → thần kinh tai lớn."
+  },
+  {
+   "q": "Một phụ nữ 34 tuổi đến khám vì đau tê kéo dài dọc mặt trong cánh tay, mặt trong cẳng tay và ngón IV–V bàn tay phải, kèm teo yếu dần các cơ nội tại bàn tay (đặc biệt vùng mô út và các khoang gian cốt). Phim chụp X-quang cột sống cổ phát hiện một xương sườn phụ bất thường mọc ra từ đốt sống cổ 7 bên phải (xương sườn cổ) đội lên từ phía dưới chèn ép vào cấu trúc nằm phía sau động mạch dưới đòn. Cấu trúc thần kinh nào đang bị xương sườn cổ chèn ép trực tiếp?",
+   "options": {
+    "A": "Thân trên của đám rối cánh tay (C5 và C6).",
+    "B": "Thần kinh hoành phải (C3, C4 và C5).",
+    "C": "Thần kinh chẩm nhỏ (C2).",
+    "D": "Thân dưới của đám rối cánh tay (C8 và N1)."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Thân trên (C5, C6) nằm ở vị trí cao hơn, không bị xương sườn cổ đội chèn ép trực tiếp từ dưới và không gây liệt cơ nội tại bàn tay.",
+    "B": "Sai. Thần kinh hoành nằm ở mặt trước cơ bậc thang trước và chi phối cơ hoành.",
+    "C": "Sai. Thần kinh chẩm nhỏ chỉ cảm giác da vùng chẩm và mặt trong loa tai.",
+    "D": "Đúng hoàn toàn theo mục 3.2 (trang 9) và mục 3.4 (trang 14)."
+   },
+   "general": "Theo mục 3.2 (trang 9) và mục 3.4 (trang 14): ở cổ, các thân đám rối cánh tay hiện ra từ giữa cơ bậc thang trước và giữa, nằm trên đoạn ngoài cơ bậc thang của động mạch dưới đòn, RIÊNG THÂN DƯỚI (C8 và N1) NẰM SAU ĐỘNG MẠCH; và thân dưới đám rối cánh tay có thể bị chèn ép bởi một XƯƠNG SƯỜN CỔ (từ đốt sống cổ 7), gây yếu liệt các cơ nội tại bàn tay và tê giảm cảm giác dọc mặt trong cánh tay, cẳng tay và bờ trong bàn tay.",
+   "key": "Xương sườn cổ (từ C7) chèn ép trực tiếp THÂN DƯỚI đám rối cánh tay (C8, N1 — nằm sau ĐM dưới đòn) → teo yếu cơ nội tại bàn tay + tê mặt trong cánh tay, cẳng tay và ngón IV–V.",
+   "note": "Kiến thức từ file: Vị trí thân dưới nằm sau động mạch dưới đòn (Mục 3.2, trang 9) và cơ chế thân dưới đám rối cánh tay bị chèn ép bởi xương sườn cổ từ đốt sống C7 gây liệt cơ nội tại bàn tay, giảm cảm giác mặt trong chi trên (Mục 3.4, trang 14). Kiến thức bổ sung ngoài file: Bệnh cảnh lâm sàng hội chứng lối thoát ngực thần kinh do xương sườn cổ. Suy luận: Xương sườn cổ từ C7 + teo cơ nội tại bàn tay + tê mặt trong chi trên → chèn ép thân dưới đám rối cánh tay."
+  },
+  {
+   "q": "Một bệnh nhân nữ 51 tuổi trải qua phẫu thuật nạo vét hạch nách bên trái để điều trị ung thư vú. Sau mổ, vận động khớp vai, khuỷu và bàn tay hoàn toàn bình thường (không có xương vai có cánh), nhưng bệnh nhân bị tê bì rõ rệt vùng da hố nách và mặt sau - trong phần trên cánh tay trái. Dây thần kinh cảm giác nào (xuất phát từ ngành trước thần kinh sống ngực 2 đi ngang qua hố nách) nhiều khả năng đã bị cắt phải trong khi nạo hạch?",
+   "options": {
+    "A": "Thần kinh gian sườn - cánh tay (từ thần kinh gian sườn 2).",
+    "B": "Thần kinh ngực dài (C5, C6, C7).",
+    "C": "Thần kinh cơ - bì (C5, C6, C7).",
+    "D": "Thần kinh bì cánh tay trên - ngoài (từ thần kinh nách)."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 1 (trang 4), mục 9 (trang 45) và Hình 481 (trang 47).",
+    "B": "Sai. Thần kinh ngực dài vận động cơ răng trước; bệnh nhân không có xương vai có cánh và thần kinh này không cảm giác da nách.",
+    "C": "Sai. Thần kinh cơ - bì vận động ngăn trước cánh tay và cảm giác mặt trước - ngoài CẲNG TAY.",
+    "D": "Sai. Thần kinh bì cánh tay trên - ngoài cảm giác phần dưới cơ delta ở mặt NGOÀI cánh tay."
+   },
+   "general": "Theo mục 1 (trang 4), Hình 473 (trang 2) và Hình 481 (trang 47): thần kinh gian sườn 2 (tách nhánh bì bên tạo thành thần kinh gian sườn - cánh tay) đi ngang qua hố nách để chi phối cảm giác cho DA CỦA NÁCH VÀ MẶT SAU - TRONG CỦA CÁNH TAY (và tiếp nối với thần kinh bì cánh tay trong). Do chạy vắt ngang qua lớp mỡ chứa hạch nách, thần kinh này rất hay bị cắt trong phẫu thuật nạo vét hạch nách, gây tê vùng da nách và mặt sau - trong cánh tay mà không gây liệt cơ.",
+   "key": "Thần kinh gian sườn - cánh tay (từ TK gian sườn 2) đi ngang qua hố nách cảm giác da nách và mặt sau - trong cánh tay → rất dễ bị tổn thương khi nạo hạch nách.",
+   "note": "Kiến thức từ file: Thần kinh gian sườn 2 chi phối da của nách và mặt sau - trong cánh tay (Mục 1, trang 4); chú thích thần kinh gian sườn - cánh tay trên Hình 473 (trang 2) và Hình 481 (trang 47). Kiến thức bổ sung ngoài file: Biến chứng tê bì da nách và mặt trong cánh tay do cắt thần kinh gian sườn - cánh tay khi nạo vét hạch nách. Suy luận: Sau nạo hạch nách + tê da nách và mặt sau - trong cánh tay đơn thuần → thần kinh gian sườn - cánh tay."
+  },
+  {
+   "q": "Một bệnh nhân nam 38 tuổi bị trật khớp vai nặng làm tổn thương hoàn toàn thần kinh nách bên phải (cơ delta liệt hoàn toàn). Tuy nhiên, khi bác sĩ khám cảm giác vùng vai bằng kim nhọn, bệnh nhân chỉ mất cảm giác ở vùng da phủ phần DƯỚI cơ delta, còn vùng da phủ ngay trên khớp vai và NỬA TRÊN cơ delta vẫn cảm nhận sắc nhọn hoàn toàn bình thường. Vùng da trên khớp vai và nửa trên cơ delta vẫn còn cảm giác là nhờ dây thần kinh nào chi phối?",
+   "options": {
+    "A": "Thần kinh bì cánh tay dưới - ngoài (thuộc thần kinh quay).",
+    "B": "Thần kinh trên vai (thuộc thân trên đám rối cánh tay).",
+    "C": "Thần kinh trên đòn ngoài (thuộc đám rối cổ, C3–C4).",
+    "D": "Thần kinh bì cẳng tay ngoài (thuộc thần kinh cơ - bì)."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Thần kinh bì cánh tay dưới - ngoài (từ TK quay) chi phối nửa DƯỚI mặt ngoài cánh tay.",
+    "B": "Sai. Thần kinh trên vai chi phối cơ trên gai, cơ dưới gai và khớp vai, không chi phối cảm giác da vùng vai.",
+    "C": "Đúng hoàn toàn theo mục 2.2 (trang 7) và Hình 481 (trang 47).",
+    "D": "Sai. Thần kinh bì cẳng tay ngoài chi phối da mặt trước - ngoài CẲNG TAY."
+   },
+   "general": "Theo mục 2.2 (trang 7), mục 7 (trang 41) và Hình 481 (trang 47): THẦN KINH TRÊN ĐÒN NGOÀI (từ đám rối cổ, C3–C4) bắt chéo đầu ngoài xương đòn phân phối vào da phủ TRÊN KHỚP VAI VÀ NỬA TRÊN CƠ DELTA; trong khi thần kinh nách (qua thần kinh bì cánh tay trên - ngoài) chỉ chi phối da phủ phần DƯỚI cơ delta và phần trên đầu dài cơ tam đầu. Do đó khi đứt thần kinh nách, cảm giác da vùng đỉnh vai và nửa trên cơ delta vẫn còn nguyên.",
+   "key": "Da trên khớp vai & nửa trên cơ delta = TK trên đòn ngoài (đám rối cổ C3–C4). Da phần dưới cơ delta = TK bì cánh tay trên - ngoài (TK nách C5–C6).",
+   "note": "Kiến thức từ file: Vùng phân phối của thần kinh trên đòn ngoài (khớp vai và nửa trên cơ delta, Mục 2.2 trang 7) so với thần kinh bì cánh tay trên - ngoài của thần kinh nách (phần dưới cơ delta, Mục 7 trang 41; Hình 481 trang 47). Kiến thức bổ sung ngoài file: Khám cảm giác vùng dưới cơ delta thay vì đỉnh vai để đánh giá chính xác tổn thương thần kinh nách. Suy luận: Đứt TK nách nhưng còn cảm giác đỉnh vai & nửa trên cơ delta → nhờ TK trên đòn ngoài (đám rối cổ)."
+  },
+  {
+   "q": "Một bệnh nhân nam 45 tuổi bị gãy xương cẳng chân trái phải sử dụng nạng nách suốt 3 tuần nhưng tì liên tục đỉnh nạng vào hố nách phải. Bệnh nhân đến khám với biểu hiện rủ cổ tay phải, không duỗi được cổ tay và các khớp bàn - ngón, ĐỒNG THỜI mất hoàn toàn khả năng duỗi cẳng tay tại khớp khuỷu (liệt toàn bộ cơ tam đầu cánh tay) và mất cảm giác cả ở giữa mặt sau cánh tay lẫn mặt sau cẳng tay. Dựa vào mục 6.3 và 6.5, hai dấu hiệu nào giúp khẳng định tổn thương thần kinh quay nằm ở NÁCH chứ không phải tại rãnh thần kinh quay ở giữa xương cánh tay?",
+   "options": {
+    "A": "Có dấu hiệu bàn tay rủ và giảm khả năng cầm nắm đồ vật.",
+    "B": "Mất cảm giác phần gần mặt mu ngón cái và ngón trỏ (nhánh nông thần kinh quay).",
+    "C": "Liệt cơ duỗi cổ tay quay ngắn và cơ duỗi các ngón tay.",
+    "D": "Liệt hoàn toàn cơ tam đầu cánh tay (mất duỗi khuỷu) và mất cảm giác vùng giữa mặt sau cánh tay (do thần kinh bì cánh tay sau tách ra ngay ở nách)."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Bàn tay rủ và giảm khả năng cầm nắm xuất hiện ở cả hai vị trí tổn thương (nách và rãnh thần kinh quay).",
+    "B": "Sai. Mất cảm giác vùng nhánh nông thần kinh quay xuất hiện ở cả hai vị trí tổn thương.",
+    "C": "Sai. Liệt các cơ duỗi cẳng tay sau xuất hiện ở cả hai vị trí tổn thương.",
+    "D": "Đúng hoàn toàn theo mục 6.3 (trang 35) và mục 6.5 (trang 39)."
+   },
+   "general": "Theo mục 6.3 (trang 35) và mục 6.5 (trang 39): thần kinh bì cánh tay sau (cảm giác vùng giữa mặt sau cánh tay) tách ra ngay Ở NÁCH, và 'cơ tam đầu thường chỉ bị liệt nếu thần kinh quay bị tổn thương ở nách' (như chèn ép do đi nạng kéo dài). Ngược lại, bàn tay rủ, mất duỗi ngón, giảm cầm nắm và mất cảm giác nhánh nông đều gặp chung ở cả tổn thương tại nách lẫn tổn thương tại rãnh thần kinh quay.",
+   "key": "Phân biệt liệt TK quay ở nách vs rãnh TK quay: Cả hai đều gây bàn tay rủ, nhưng liệt ở NÁCH có thêm (1) liệt hoàn toàn cơ tam đầu cánh tay và (2) mất cảm giác mặt sau cánh tay (TK bì cánh tay sau tách ở nách).",
+   "note": "Kiến thức từ file: Thần kinh bì cánh tay sau tách ở nách (Mục 6.3, trang 35; Hình 477 trang 36); so sánh tổn thương TK quay ở nách do đi nạng với rãnh TK quay — cơ tam đầu thường chỉ liệt nếu tổn thương ở nách (Mục 6.5, trang 39). Kiến thức bổ sung ngoài file: Khám phân biệt định khu tổn thương thần kinh quay cao ở nách và trung bình ở rãnh thần kinh quay. Suy luận: Chỉ liệt ở nách mới làm mất toàn bộ cơ tam đầu và thần kinh bì cánh tay sau."
+  },
+  {
+   "q": "Một bệnh nhân nam 54 tuổi suy thận mạn được phẫu thuật chuyển vị tĩnh mạch nền ở mặt trong cánh tay trái để tạo đường nối thông động - tĩnh mạch chạy thận nhân tạo. Khi phẫu thuật viên bóc tách tĩnh mạch nền tại vị trí tĩnh mạch này xuyên qua mạc cánh tay ở giữa cánh tay, một dây thần kinh cảm giác đi sát cùng tĩnh mạch xuyên qua lỗ mạc bị cắt đứt. Sau mổ, vận động bàn tay bình thường nhưng bệnh nhân mất cảm giác ở những vùng da nào sau đây?",
+   "options": {
+    "A": "Mặt trước - trong và mặt sau - trong cẳng tay (kèm một vùng nhỏ da phủ cơ nhị đầu cánh tay).",
+    "B": "Mặt trước - ngoài cẳng tay từ khuỷu tới cổ tay.",
+    "C": "Mặt gan ngón út và nửa trong ngón nhẫn.",
+    "D": "Phần dưới cơ delta và phần trên đầu dài cơ tam đầu."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 10 (trang 46).",
+    "B": "Sai. Mặt trước - ngoài cẳng tay do thần kinh bì cẳng tay NGOÀI (nhánh tận thần kinh cơ - bì) chi phối.",
+    "C": "Sai. Mặt gan ngón V và nửa trong ngón IV do nhánh nông thần kinh trụ chi phối.",
+    "D": "Sai. Vùng này do thần kinh bì cánh tay trên - ngoài (thần kinh nách) chi phối."
+   },
+   "general": "Theo mục 10 (trang 46), thần kinh bì cẳng tay trong (tách từ bó trong, C8–N1) đi dọc bên trong động mạch nách và động mạch cánh tay, đến GIỮA CÁNH TAY thì CÙNG TĨNH MẠCH NỀN xuyên qua mạc cánh tay đi ra nông, tách một nhánh cho vùng da phủ cơ nhị đầu rồi tận cùng bằng nhánh trước và nhánh sau phân phối vào các mặt TRƯỚC - TRONG và SAU - TRONG cẳng tay.",
+   "key": "Thần kinh bì cẳng tay trong xuyên mạc cánh tay ra nông ở giữa cánh tay CÙNG TĨNH MẠCH NỀN → phẫu thuật tĩnh mạch nền dễ gây tê mặt trước - trong và sau - trong cẳng tay (cùng da phủ cơ nhị đầu).",
+   "note": "Kiến thức từ file: Đường đi thần kinh bì cẳng tay trong cùng tĩnh mạch nền xuyên mạc ở giữa cánh tay, vùng chi phối mặt trước - trong và sau - trong cẳng tay kèm nhánh cho da phủ cơ nhị đầu (Mục 10, trang 46). Kiến thức bổ sung ngoài file: Biến chứng tổn thương thần kinh bì cẳng tay trong khi phẫu thuật chuyển vị tĩnh mạch nền làm cầu nối chạy thận. Suy luận: Tổn thương dây thần kinh xuyên mạc giữa cánh tay cùng TM nền → TK bì cẳng tay trong."
+  },
+  {
+   "q": "Một bệnh nhân nam 29 tuổi bị vết thương nông dọc mặt trong phần dưới cánh tay phải. Khi khám cảm giác, bác sĩ ghi nhận bệnh nhân chỉ bị tê khu trú tại PHẦN DƯỚI MẶT TRONG CÁNH TAY, trong khi cảm giác toàn bộ mặt trong cẳng tay (từ khuỷu xuống cổ tay) và cảm giác bàn tay vẫn hoàn toàn bình thường. Nhánh nhỏ nhất của đám rối cánh tay nào (tách từ bó trong) đã bị đứt?",
+   "options": {
+    "A": "Thần kinh bì cánh tay trong.",
+    "B": "Thần kinh bì cẳng tay trong.",
+    "C": "Thần kinh bì cánh tay sau.",
+    "D": "Thần kinh trụ."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 9 (trang 45–46).",
+    "B": "Sai. Nếu đứt thần kinh bì cẳng tay trong sẽ mất cảm giác mặt trước - trong và sau - trong CẲNG TAY.",
+    "C": "Sai. Thần kinh bì cánh tay sau (từ TK quay) chi phối giữa mặt SAU cánh tay.",
+    "D": "Sai. Thần kinh trụ không chi phối cảm giác da vùng cánh tay."
+   },
+   "general": "Theo mục 9 (trang 45–46), THẦN KINH BÌ CÁNH TAY TRONG là nhánh nhỏ nhất của đám rối cánh tay (tách từ bó trong, C8–N1), đi xuống ở phía trong động mạch cánh tay và tĩnh mạch nền tới khoảng giữa cánh tay thì xuyên qua mạc để chi phối cho PHẦN DƯỚI MẶT TRONG CÁNH TAY (không đi xuống cẳng tay).",
+   "key": "Thần kinh bì cánh tay trong = nhánh nhỏ nhất của đám rối cánh tay (bó trong, C8–N1), xuyên mạc ở giữa cánh tay chỉ chi phối phần dưới mặt trong cánh tay.",
+   "note": "Kiến thức từ file: Thần kinh bì cánh tay trong là nhánh nhỏ nhất của đám rối, tách từ bó trong, xuyên mạc ở giữa cánh tay chi phối phần dưới mặt trong cánh tay (Mục 9, trang 45–46). Kiến thức bổ sung ngoài file: Khám phân biệt vùng tê khu trú mặt trong cánh tay dưới với mặt trong cẳng tay. Suy luận: Nhánh nhỏ nhất đám rối cánh tay + tê khu trú phần dưới mặt trong cánh tay → thần kinh bì cánh tay trong."
+  },
+  {
+   "q": "Một bệnh nhân nam 37 tuổi bị chấn thương vùng nách sau bên phải gây tổn thương đơn độc một nhánh bên của bó sau đám rối cánh tay. Thăm khám ghi nhận bệnh nhân vẫn giạng vai tốt (cơ delta nguyên vẹn), vẫn kéo tay mạnh từ trên cao xuống bằng cơ lưng rộng (thần kinh ngực - lưng nguyên vẹn), nhưng suy yếu động tác xoay trong, duỗi và khép cánh tay kèm hình ảnh điện cơ bất thường ở CẢ PHẦN DƯỚI CƠ DƯỚI VAI VÀ CƠ TRÒN LỚN. Nhánh bên nào của bó sau đã bị tổn thương?",
+   "options": {
+    "A": "Thần kinh dưới vai trên (C5, C6).",
+    "B": "Thần kinh ngực - lưng (C6, C7, C8).",
+    "C": "Thần kinh nách (C5, C6).",
+    "D": "Thần kinh dưới vai dưới (C5, C6)."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Thần kinh dưới vai trên chỉ chi phối phần TRÊN cơ dưới vai, không chi phối cơ tròn lớn.",
+    "B": "Sai. Thần kinh ngực - lưng chi phối cơ lưng rộng (đề bài nêu rõ cơ lưng rộng còn nguyên vẹn).",
+    "C": "Sai. Thần kinh nách là nhánh TẬN của bó sau, chi phối cơ delta và cơ tròn BÉ (không phải cơ tròn lớn).",
+    "D": "Đúng hoàn toàn theo mục 3.3.2 (trang 12) và Hình 430 (trang 11)."
+   },
+   "general": "Theo mục 3.3.2 (trang 12) và Hình 430 (trang 11), trong 3 nhánh bên của bó sau đám rối cánh tay: thần kinh dưới vai trên chỉ chi phối phần trên cơ dưới vai; thần kinh ngực - lưng chi phối cơ lưng rộng; còn THẦN KINH DƯỚI VAI DƯỚI (C5, C6) chi phối đồng thời PHẦN DƯỚI CƠ DƯỚI VAI và CƠ TRÒN LỚN.",
+   "key": "Phân biệt hai cơ tròn: cơ tròn BÉ do thần kinh nách (C5, C6); cơ tròn LỚN (cùng phần dưới cơ dưới vai) do thần kinh dưới vai dưới (C5, C6).",
+   "note": "Kiến thức từ file: Ba nhánh bên bó sau, trong đó thần kinh dưới vai dưới (C5, 6) chi phối phần dưới cơ dưới vai và cơ tròn lớn (Mục 3.3.2, trang 12; Hình 430 trang 11; Hình 477 trang 36). Kiến thức bổ sung ngoài file: Điện cơ đồ định khu tổn thương cơ tròn lớn và phần dưới cơ dưới vai sau chấn thương nách sau. Suy luận: Điện cơ bất thường ở phần dưới cơ dưới vai + cơ tròn lớn → thần kinh dưới vai dưới."
+  },
+  {
+   "q": "Một bệnh nhân nam 42 tuổi sau phẫu thuật đặt máy tạo nhịp tim ở rãnh delta - ngực bên trái (cần bóc tách sâu qua mạc đòn - ngực) xuất hiện tình trạng teo rõ phần trên (phần đòn) của cơ ngực lớn trái và yếu động tác gấp, khép, xoay trong cánh tay trái; trong khi phần dưới cơ ngực lớn và cơ ngực bé vẫn còn co khá tốt. Nhánh bên duy nhất nào của BÓ NGOÀI đám rối cánh tay xuyên qua mạc đòn - ngực đã bị tổn thương?",
+   "options": {
+    "A": "Thần kinh ngực trong (C8, T1).",
+    "B": "Thần kinh cơ - bì (C5, C6, C7).",
+    "C": "Thần kinh ngực ngoài (C5, C6, C7).",
+    "D": "Thần kinh cơ dưới đòn (C5, C6)."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Thần kinh ngực trong tách từ BÓ TRONG và xuyên qua cơ ngực bé, không phải nhánh bên của bó ngoài xuyên mạc đòn - ngực.",
+    "B": "Sai. Thần kinh cơ - bì là nhánh TẬN của bó ngoài, xuyên qua cơ quạ - cánh tay chi phối ngăn trước cánh tay.",
+    "C": "Đúng hoàn toàn theo mục 3.3.2 (trang 12).",
+    "D": "Sai. Thần kinh cơ dưới đòn tách từ thân trên ở phần trên đòn và chỉ chi phối cơ dưới đòn."
+   },
+   "general": "Theo mục 3.3.2 (trang 12) và Hình 430 (trang 11), bó ngoài đám rối cánh tay chỉ có 1 nhánh bên duy nhất là THẦN KINH NGỰC NGOÀI (C5, 6, 7). Thần kinh này xuyên qua mạc đòn - ngực để chi phối cơ ngực lớn (chủ yếu phần trên) và một phần cơ ngực bé (qua nhánh nối với thần kinh ngực trong). Nhờ thần kinh ngực trong (từ bó trong) vẫn còn nguyên vẹn nên cơ ngực bé và một phần cơ ngực lớn vẫn còn co được.",
+   "key": "Thần kinh ngực ngoài (C5, 6, 7) là nhánh bên duy nhất của bó ngoài, xuyên qua mạc đòn - ngực chi phối cơ ngực lớn (và một phần cơ ngực bé qua nhánh nối).",
+   "note": "Kiến thức từ file: Bó ngoài có 1 nhánh bên là thần kinh ngực ngoài (C5, 6, 7) đi qua mạc đòn - ngực chi phối cơ ngực lớn và một phần cơ ngực bé (Mục 3.3.2, trang 12; Hình 430 trang 11). Kiến thức bổ sung ngoài file: Nguy cơ tổn thương thần kinh ngực ngoài khi phẫu thuật qua mạc đòn - ngực ở rãnh delta - ngực. Suy luận: Nhánh bên duy nhất của bó ngoài xuyên mạc đòn - ngực + teo cơ ngực lớn → thần kinh ngực ngoài."
+  },
+  {
+   "q": "Một phụ nữ 36 tuổi nhập viện cấp cứu vì vỡ thai ngoài tử cung gây chảy máu nhiều trong ổ bụng. Ngoài đau bụng dưới, bệnh nhân than phiền đau nhói rất rõ ở vùng da phủ trên khớp vai phải dù vai hoàn toàn không bị chấn thương. Mối liên hệ giải phẫu thần kinh nào giải thích hiện tượng đau lan lên vùng vai khi máu ổ bụng kích thích mặt dưới cơ hoành?",
+   "options": {
+    "A": "Thần kinh nách (C5–C6) đi xuống qua lỗ cơ hoành để cảm giác cho phúc mạc ổ bụng.",
+    "B": "Thần kinh gian sườn 10 (T10) chạy ngược lên trên để chi phối da phủ trên khớp vai.",
+    "C": "Thần kinh hoành (C3–C5) chứa các sợi cảm giác từ phúc mạc phủ mặt dưới cơ hoành đưa xung động về các đoạn tủy cổ C3–C4, trùng với nguồn gốc của các thần kinh trên đòn (C3–C4) chi phối cảm giác da vùng vai.",
+    "D": "Thần kinh trên vai (C5–C6) chứa các sợi cảm giác cho màng phổi và phúc mạc cơ hoành."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Thần kinh nách chỉ ở vùng vai - nách, không đi xuống ổ bụng.",
+    "B": "Sai. Thần kinh gian sườn 10 chi phối mức da quanh rốn (Hình 164, trang 5).",
+    "C": "Đúng hoàn toàn, kết nối chính xác kiến thức về sợi cảm giác phúc mạc cơ hoành của TK hoành (C3–C5) và vùng da vai của TK trên đòn (C3–C4).",
+    "D": "Sai. Thần kinh trên vai không cảm giác cho phúc mạc cơ hoành."
+   },
+   "general": "Theo mục 2.2 và 2.3 (trang 7): thần kinh hoành (C3–C5) ngoài vận động cơ hoành còn chứa CÁC SỢI CẢM GIÁC CHO MÀNG PHỔI VÀ PHÚC MẠC PHỦ CÁC MẶT CỦA CƠ HOÀNH; đồng thời các thần kinh trên đòn (C3, C4 — nhánh nông đám rối cổ) chi phối cảm giác da vùng khớp vai và nửa trên cơ delta. Do dùng chung các đoạn tủy sống C3–C4, kích thích phúc mạc cơ hoành được não bộ cảm nhận như đau lan lên vùng da đỉnh vai.",
+   "key": "Đau lan lên đỉnh vai khi kích thích màng phổi/phúc mạc cơ hoành (dấu hiệu Kehr) là do hội tụ rễ tủy C3–C4 giữa thần kinh hoành (nội tạng/thanh mạc) và các thần kinh trên đòn (da vùng vai).",
+   "note": "Kiến thức từ file: Thần kinh hoành (C3–C5) chứa các sợi cảm giác cho màng phổi và phúc mạc phủ các mặt cơ hoành (Mục 2.3, trang 7); các thần kinh trên đòn (C3, 4) chi phối da vùng vai (Mục 2.2, trang 7). Kiến thức bổ sung ngoài file: Cơ chế đau quy chiếu (đau lan) lên đỉnh vai khi máu ổ bụng kích thích phúc mạc dưới hoành trong vỡ thai ngoài tử cung. Suy luận: Kích thích phúc mạc dưới hoành (TK hoành C3–C5) → đau quy chiếu vùng da C3–C4 (TK trên đòn ngoài ở vai)."
+  },
+  {
+   "q": "Một bệnh nhân nam 32 tuổi bị vết thương sâu ở rãnh sau mỏm trên lồi cầu trong xương cánh tay trái làm đứt hoàn toàn thần kinh trụ ở khuỷu (đã xác nhận khi mổ). Tuy nhiên, sau mổ bác sĩ rất ngạc nhiên khi thấy một số cơ nội tại bàn tay vốn thường do thần kinh trụ chi phối (như các cơ gian cốt và cơ khép ngón cái) vẫn còn co được khá rõ dù cơ gấp cổ tay trụ đã liệt hoàn toàn. Theo mục 4.3 trong tài liệu, cấu trúc giải phẫu nào có thể giải thích hiện tượng bảo tồn bất thường này?",
+   "options": {
+    "A": "Nhánh nối từ thần kinh giữa với thần kinh trụ ở phần gần của cẳng tay (đi vào trong giữa cơ gấp các ngón nông và cơ gấp các ngón sâu để hòa nhập vào thần kinh trụ ở dưới vị trí đứt).",
+    "B": "Thần kinh gian cốt sau (nhánh sâu thần kinh quay) xuyên màng gian cốt xuống chi phối các cơ gian cốt bàn tay.",
+    "C": "Thần kinh bì cẳng tay trong mang sợi vận động xuống thay thế cho thần kinh trụ.",
+    "D": "Nhánh gan tay của thần kinh giữa chạy vào sâu chi phối cơ khép ngón cái."
+   },
+   "answer": "A",
+   "explain": {
+    "A": "Đúng hoàn toàn theo mục 4.3 (trang 20).",
+    "B": "Sai. Thần kinh gian cốt sau không chi phối bất kỳ cơ nội tại nào của bàn tay.",
+    "C": "Sai. Thần kinh bì cẳng tay trong là thần kinh cảm giác thuần túy.",
+    "D": "Sai. Nhánh gan tay của thần kinh giữa chỉ chi phối cảm giác da mô cái và giữa gan tay."
+   },
+   "general": "Theo mục 4.3 (trang 20), thần kinh giữa có tách ra NHÁNH NỐI VỚI THẦN KINH TRỤ ở phần gần của cẳng tay, đi vào trong ở giữa cơ gấp các ngón nông và cơ gấp các ngón sâu để hòa nhập vào thần kinh trụ. Khi có nhánh nối vận động phát triển (nhánh nối Martin–Gruber), các sợi vận động đi xuống cơ nội tại bàn tay có thể mượn đường thần kinh giữa qua khuỷu rồi mới nhập vào thần kinh trụ ở cẳng tay, nhờ đó vẫn được bảo tồn khi thần kinh trụ bị đứt ở trên khuỷu.",
+   "key": "Nhánh nối giữa TK giữa và TK trụ ở phần gần cẳng tay (giữa gấp nông và gấp sâu) giải thích các trường hợp đứt TK trụ ở khuỷu nhưng vẫn bảo tồn một phần cơ nội tại bàn tay.",
+   "note": "Kiến thức từ file: Nhánh nối với thần kinh trụ tách từ thần kinh giữa ở phần gần cẳng tay, đi vào trong giữa các cơ gấp các ngón nông và sâu hòa nhập vào thần kinh trụ (Mục 4.3, trang 20). Kiến thức bổ sung ngoài file: Ý nghĩa lâm sàng của nhánh nối Martin–Gruber trong việc bảo tồn cơ nội tại bàn tay khi đứt thần kinh trụ ở khuỷu. Suy luận: Đứt TK trụ ở khuỷu nhưng còn một phần cơ nội tại bàn tay → sợi vận động đi vòng qua nhánh nối TK giữa – TK trụ ở cẳng tay gần."
+  },
+  {
+   "q": "Một đầu bếp 27 tuổi bị mũi dao đâm nhỏ nhưng sâu vào vùng lòng bàn tay gần gốc bờ ngoài ngón trỏ phải, cắt đứt đơn độc một nhánh tận của thần kinh giữa trước khi nhánh này chạy dọc bờ ngoài ngón trỏ. Khám thấy bệnh nhân mất cảm giác dọc mặt gan bờ ngoài ngón trỏ (và nửa ngoài mặt mu đốt 2, đốt 3 ngón trỏ) kèm yếu cơ giun thứ nhất, nhưng cảm giác ngón cái, bờ trong ngón trỏ và chức năng các cơ mô cái vẫn hoàn toàn bình thường. Nhánh thần kinh nào đã bị cắt đứt?",
+   "options": {
+    "A": "Thần kinh gan ngón tay chung bên ngoài (từ thần kinh giữa).",
+    "B": "Thần kinh gan ngón tay riêng tới bờ ngoài ngón trỏ (từ thần kinh giữa).",
+    "C": "Nhánh cơ mô cái của thần kinh giữa.",
+    "D": "Nhánh nông của thần kinh quay."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Thần kinh gan ngón tay chung bên ngoài chi phối CƠ GIUN THỨ HAI và chia hai nhánh cho bờ trong ngón trỏ và bờ ngoài ngón giữa.",
+    "B": "Đúng hoàn toàn theo mục 4.3 (trang 23).",
+    "C": "Sai. Nhánh cơ mô cái chỉ vận động 3 cơ mô cái (vẫn bình thường ở ca này).",
+    "D": "Sai. Nhánh nông thần kinh quay chỉ cảm giác phần gần mặt mu ngón trỏ, không chi phối mặt gan hay cơ giun I."
+   },
+   "general": "Theo mục 4.3 (trang 23), trong các nhánh gan ngón tay của thần kinh giữa, THẦN KINH GAN NGÓN TAY RIÊNG TỚI BỜ NGOÀI NGÓN TRỎ vừa chi phối cảm giác bờ ngoài ngón trỏ (kèm nhánh mu đốt 2 và đốt 3) vừa CHI PHỐI CẢ CHO CƠ GIUN THỨ NHẤT. Do đó đứt nhánh này gây đồng thời mất cảm giác bờ ngoài ngón trỏ và liệt cơ giun I.",
+   "key": "Ghi nhớ cặp chi phối cơ giun của TK giữa: TK gan ngón riêng bờ ngoài ngón II → cơ giun I; TK gan ngón chung ngoài → cơ giun II.",
+   "note": "Kiến thức từ file: Thần kinh gan ngón tay riêng tới bờ ngoài ngón trỏ chi phối cả cho cơ giun thứ nhất và cho nhánh mu đốt 2, 3 (Mục 4.3, trang 23). Kiến thức bổ sung ngoài file: Tổn thương khu trú một nhánh gan ngón riêng sau vết thương đâm nhỏ gan tay. Suy luận: Mất cảm giác bờ ngoài ngón trỏ + liệt cơ giun I → thần kinh gan ngón riêng bờ ngoài ngón trỏ."
+  },
+  {
+   "q": "Một vận động viên chèo thuyền 26 tuổi đến khám vì đau mỏi sâu mặt trước cẳng tay phải, tê bì ngón I–III kèm tê vùng giữa gan tay và yếu gấp các ngón tay khi gắng sức. Bác sĩ nghi ngờ hội chứng cơ sấp (chèn ép thần kinh giữa ở đoạn gần cẳng tay). Khi siêu âm kiểm tra các vị trí giải phẫu có thể gây chèn ép thần kinh giữa ở đoạn này theo mục 4.4, ba cấu trúc kinh điển cần khảo sát lần lượt từ trên xuống dưới là:",
+   "options": {
+    "A": "Trong rãnh thần kinh quay, sau mỏm trên lồi cầu trong và giữa hai lớp cơ ngửa.",
+    "B": "Trong khoang tứ giác, trong cơ quạ - cánh tay và dưới gân cơ cánh tay quay.",
+    "C": "Giữa hai đầu cơ gấp cổ tay trụ, sau xương đậu và trong cơ đối chiếu ngón út.",
+    "D": "Dưới cân cơ nhị đầu cánh tay, giữa hai đầu cơ sấp tròn và sau cung sợi (cầu gân) nối đầu cánh tay - trụ với đầu quay của cơ gấp các ngón nông."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Đây là các vị trí chèn ép của thần kinh quay và thần kinh trụ.",
+    "B": "Sai. Đây là các vị trí liên quan thần kinh nách, thần kinh cơ - bì và nhánh nông thần kinh quay.",
+    "C": "Sai. Đây là ba vị trí chèn ép của THẦN KINH TRỤ.",
+    "D": "Đúng hoàn toàn theo mục 4.2 (trang 17) và mục 4.4 (trang 24)."
+   },
+   "general": "Theo mục 4.2 (trang 17) và mục 4.4 (trang 24), ở đoạn khuỷu – cẳng tay trên, thần kinh giữa có thể bị chèn ép tại ba vị trí kinh điển dẫn đến hội chứng cơ sấp: (1) dưới cân cơ nhị đầu, (2) giữa hai đầu cơ sấp tròn, và (3) sau cung sợi (cầu gân) nối đầu cánh tay - trụ và đầu quay của cơ gấp các ngón nông.",
+   "key": "3 vị trí chèn ép TK giữa ở khuỷu – cẳng tay trên (hội chứng cơ sấp): (1) dưới cân cơ nhị đầu, (2) giữa hai đầu cơ sấp tròn, (3) sau cầu gân nối 2 đầu cơ gấp các ngón nông.",
+   "note": "Kiến thức từ file: Đường đi thần kinh giữa (Mục 4.2, trang 17) và ba vị trí chèn ép trong hội chứng cơ sấp (Mục 4.4, trang 24). Kiến thức bổ sung ngoài file: Khảo sát siêu âm chẩn đoán các vị trí chèn ép thần kinh giữa ở vận động viên chèo thuyền. Suy luận: Hội chứng cơ sấp → khảo sát đúng 3 mốc chèn ép của TK giữa từ khuỷu xuống cẳng tay trên."
+  },
+  {
+   "q": "Một bệnh nhân nam 34 tuổi bị chấn thương trực tiếp vào mặt trước - ngoài đầu dưới cánh tay trái (ngay rãnh giữa cơ cánh tay và cơ cánh tay quay, ngay phía trên mỏm trên lồi cầu ngoài và sau khi thần kinh quay đã xuyên qua vách gian cơ ngoài). Sau chấn thương, bệnh nhân bị rủ cổ tay, mất duỗi các ngón tay, yếu gấp khuỷu tư thế trung gian (liệt cơ cánh tay quay) và mất cảm giác phần gần mặt mu ngón cái – ngón trỏ; nhưng sức duỗi khuỷu (cơ tam đầu và cơ khuỷu) cùng cảm giác mặt sau cánh tay và mặt sau cẳng tay vẫn hoàn toàn bình thường. Vì sao cơ tam đầu và cơ khuỷu hoàn toàn không bị ảnh hưởng?",
+   "options": {
+    "A": "Vì cơ tam đầu và cơ khuỷu do thần kinh nách chi phối.",
+    "B": "Vì cơ khuỷu do thần kinh trụ chi phối ở sau mỏm trên lồi cầu trong.",
+    "C": "Vì các nhánh cơ cho cơ tam đầu và cơ khuỷu đều đã tách ra từ thần kinh quay ở ngăn mạc sau cánh tay (phía trên vị trí thần kinh quay xuyên vách gian cơ ngoài).",
+    "D": "Vì ở rãnh nhị đầu ngoài, thần kinh quay chỉ còn là nhánh cảm giác thuần túy."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Cơ tam đầu và cơ khuỷu do thần kinh QUAY chi phối.",
+    "B": "Sai. Cơ khuỷu do thần kinh quay chi phối (tách ở ngăn sau cánh tay).",
+    "C": "Đúng hoàn toàn theo mục 6.2 và 6.3 (trang 33–34).",
+    "D": "Sai. Tại rãnh nhị đầu ngoài, thần kinh quay vẫn là thân hỗn hợp mang cả nhánh nông (cảm giác) và nhánh sâu (vận động cho các cơ duỗi cẳng tay sau)."
+   },
+   "general": "Theo mục 6.2 và 6.3 (trang 33–34): thần kinh quay tách các nhánh cơ cho CƠ TAM ĐẦU VÀ CƠ KHUỶU ở NGĂN MẠC SAU cánh tay, sau đó mới cùng nhánh bên quay xuyên qua vách gian cơ ngoài ra ngăn trước cánh tay (rãnh nhị đầu ngoài, giữa cơ cánh tay và cơ cánh tay quay) để tách nhánh cho cơ cánh tay quay, cơ duỗi cổ tay quay dài, phần ngoài cơ cánh tay rồi chia nhánh nông và nhánh sâu ở trước mỏm trên lồi cầu ngoài. Do đó tổn thương tại rãnh nhị đầu ngoài luôn bảo tồn hoàn toàn cơ tam đầu và cơ khuỷu.",
+   "key": "Tách nhánh TK quay trước và sau vách gian cơ ngoài: Ở ngăn sau = cơ tam đầu + cơ khuỷu; Ở trước vách gian cơ ngoài (rãnh nhị đầu ngoài) = cơ cánh tay quay + duỗi cổ tay quay dài + phần ngoài cơ cánh tay → rồi chia nhánh nông & sâu.",
+   "note": "Kiến thức từ file: Vị trí tách các nhánh cơ cho cơ tam đầu và cơ khuỷu (ở ngăn mạc sau) so với cơ cánh tay quay, duỗi cổ tay quay dài và phần ngoài cơ cánh tay (ở trước vách gian cơ ngoài) (Mục 6.2, 6.3, trang 33–34). Kiến thức bổ sung ngoài file: Định khu tổn thương thần kinh quay tại rãnh nhị đầu ngoài sau chấn thương mặt trước - ngoài đầu dưới cánh tay. Suy luận: Tổn thương tại rãnh nhị đầu ngoài (sau vách gian cơ ngoài) → bảo tồn hoàn toàn nhánh đã tách ở ngăn sau (cơ tam đầu và cơ khuỷu)."
+  },
+  {
+   "q": "Một bệnh nhân nữ 31 tuổi được phẫu thuật sinh thiết hạch ở phần trên bờ sau cơ ức - đòn - chũm bên phải. Sau mổ, bệnh nhân vẫn nhún vai và xoay đầu bình thường (thần kinh phụ còn nguyên vẹn), nhưng than phiền tê bì rõ rệt vùng da phần bên vùng chẩm và mặt trong của loa tai phải (trong khi vùng da phủ tuyến mang tai và vùng cổ trước vẫn cảm giác bình thường). Nhánh nông nào của đám rối cổ (C2) đi lên dọc bờ sau cơ ức - đòn - chũm đã bị tổn thương?",
+   "options": {
+    "A": "Thần kinh tai lớn.",
+    "B": "Thần kinh chẩm nhỏ.",
+    "C": "Thần kinh ngang cổ.",
+    "D": "Thần kinh trên đòn ngoài."
+   },
+   "answer": "B",
+   "explain": {
+    "A": "Sai. Thần kinh tai lớn (C2, 3) bắt chéo mặt nông cơ ức - đòn - chũm và chi phối da phủ tuyến mang tai, mỏm chũm và cả hai mặt loa tai.",
+    "B": "Đúng hoàn toàn theo mục 2.2 (trang 6).",
+    "C": "Sai. Thần kinh ngang cổ (C2, 3) chạy ngang ra trước chi phối da mặt trước và bên cổ.",
+    "D": "Sai. Thần kinh trên đòn ngoài (C3, 4) đi xuống vùng khớp vai và nửa trên cơ delta."
+   },
+   "general": "Theo mục 2.2 (trang 6), THẦN KINH CHẨM NHỎ (C2) uốn quanh thần kinh phụ và đi lên dọc bờ sau cơ ức - đòn - chũm để phân nhánh vào DA PHẦN BÊN VÙNG CHẨM VÀ DA MẶT TRONG LOA TAI. Do đi dọc bờ sau cơ ức - đòn - chũm ngay gần thần kinh phụ, thần kinh chẩm nhỏ dễ bị tổn thương khi sinh thiết hạch cổ sau trên.",
+   "key": "Thần kinh chẩm nhỏ (C2): uốn quanh TK phụ → lên dọc bờ sau cơ ức - đòn - chũm → cảm giác phần bên vùng chẩm và mặt trong loa tai.",
+   "note": "Kiến thức từ file: Đường đi (uốn quanh thần kinh phụ, đi lên dọc bờ sau cơ ức - đòn - chũm) và vùng chi phối (da phần bên vùng chẩm và da mặt trong loa tai) của thần kinh chẩm nhỏ (Mục 2.2, trang 6). Kiến thức bổ sung ngoài file: Biến chứng tê vùng chẩm bên và mặt trong loa tai sau sinh thiết hạch phần trên bờ sau cơ ức - đòn - chũm. Suy luận: Sinh thiết phần trên bờ sau cơ ức - đòn - chũm + tê phần bên chẩm và mặt trong loa tai → thần kinh chẩm nhỏ."
+  },
+  {
+   "q": "Hai bệnh nhân nam cùng bị chấn thương vùng cổ - vai dẫn đến liệt nhóm cơ chi phối bởi C5 và C6 (liệt cơ delta, cơ trên gai, dưới gai, tròn bé, cơ nhị đầu, cơ cánh tay và cơ cánh tay quay). Bệnh nhân A bị tai nạn xe máy giật mạnh làm bứt cả rễ trước và rễ sau C5–C6 ngay tại chỗ bám vào tủy sống; còn bệnh nhân B bị dao đâm cắt đứt thân trên đám rối cánh tay ở vùng tam giác cổ sau. Dấu hiệu lâm sàng nào xuất hiện ở bệnh nhân A (bứt rễ tại tủy sống) nhưng KHÔNG xuất hiện ở bệnh nhân B (đứt thân trên ở cổ)?",
+   "options": {
+    "A": "Mất khả năng giạng và xoay ngoài cánh tay tại khớp vai.",
+    "B": "Mất khả năng gấp cẳng tay tại khớp khuỷu.",
+    "C": "Bảo tồn hoàn toàn vận động các cơ nội tại bàn tay.",
+    "D": "Liệt các cơ sâu vùng lưng - cổ cạnh cột sống và mất cảm giác da ở vùng chi phối bởi ngành sau (rễ sau) của C5–C6 (đồng thời liệt cơ trám và cơ răng trước do tổn thương trước chỗ tách thần kinh lưng vai và ngực dài)."
+   },
+   "answer": "D",
+   "explain": {
+    "A": "Sai. Mất giạng và xoay ngoài vai xuất hiện ở cả hai bệnh nhân.",
+    "B": "Sai. Mất gấp cẳng tay xuất hiện ở cả hai bệnh nhân.",
+    "C": "Sai. Các cơ nội tại bàn tay (C8, N1) đều được bảo tồn ở cả hai bệnh nhân.",
+    "D": "Đúng hoàn toàn theo mục 1 (trang 3), mục 3.3.1 (trang 10) và mục 3.4 (trang 14)."
+   },
+   "general": "Theo mục 1 (trang 3) và mục 3.4 (trang 14): khi các rễ trước và rễ sau của C5–C6 bị bứt khỏi tủy sống (trước khi tách ngành sau và trước khi tách thần kinh lưng vai C5, thần kinh ngực dài C5–7), bệnh nhân sẽ có MẤT CẢM GIÁC Ở VÙNG CỦA CÁC RỄ SAU / NGÀNH SAU (vùng cổ sau – lưng trên) và liệt các cơ sâu vùng cổ - lưng cùng các cơ vai (cơ trám, cơ răng trước) đi kèm với liệt chi trên. Ngược lại, đứt thân trên ở tam giác cổ sau nằm ở phía xa ngành sau và xa nơi tách thần kinh lưng vai, ngực dài nên bảo tồn các vùng này.",
+   "key": "Bứt rễ C5–C6 khỏi tủy sống (trước lỗ gian đốt sống) gây mất cảm giác và liệt cả vùng ngành SAU (cổ - lưng sau) + liệt cơ trám (TK lưng vai) và cơ răng trước (TK ngực dài), khác với đứt thân trên ở cổ.",
+   "note": "Kiến thức từ file: Ngành sau chi phối cơ sâu và da mặt sau cổ - lưng (Mục 1, trang 3); TK lưng vai và ngực dài tách từ rễ (Mục 3.3.1, trang 10); phân biệt bứt rễ trước/sau C5–C6 khỏi tủy sống (có mất cảm giác vùng rễ sau và liệt cơ vai) với tổn thương thân trên ở cổ do dao đâm (Mục 3.4, trang 14). Kiến thức bổ sung ngoài file: Ý nghĩa định khu trước hạch/tại rễ vs sau hạch/tại thân trong tiên lượng phẫu thuật đám rối cánh tay. Suy luận: Bứt rễ tại tủy sống tổn thương cả ngành sau và các nhánh từ rễ."
+  },
+  {
+   "q": "Một bệnh nhân nam 50 tuổi sau phẫu thuật rạch da ngang vùng cổ bên trái (đi sâu qua cơ bám da cổ ngang điểm giữa cơ ức - đòn - chũm) đến tái khám vì mất cảm giác hoàn toàn trên vùng da mặt trước và mặt bên cổ trái, trải dài từ bờ dưới thân xương hàm dưới xuống tới ngang mức xương ức; nhưng cảm giác loa tai, vùng chẩm và vùng trên xương đòn vẫn hoàn toàn bình thường. Nhánh nông nào của đám rối cổ đã bị cắt đứt?",
+   "options": {
+    "A": "Thần kinh tai lớn (C2, C3).",
+    "B": "Thần kinh chẩm nhỏ (C2).",
+    "C": "Thần kinh ngang cổ (C2, C3).",
+    "D": "Các thần kinh trên đòn (C3, C4)."
+   },
+   "answer": "C",
+   "explain": {
+    "A": "Sai. Thần kinh tai lớn đi lên phía tuyến mang tai và loa tai (cảm giác loa tai ở bệnh nhân này vẫn bình thường).",
+    "B": "Sai. Thần kinh chẩm nhỏ đi lên vùng chẩm và mặt trong loa tai.",
+    "C": "Đúng hoàn toàn theo mục 2.2 (trang 7).",
+    "D": "Sai. Các thần kinh trên đòn đi xuống vùng da trên xương đòn, ngực trên và vai."
+   },
+   "general": "Theo mục 2.2 (trang 7), THẦN KINH NGANG CỔ (C2, 3) uốn quanh gần điểm giữa bờ sau cơ ức - đòn - chũm và chạy ra trước ngang qua cơ ức - đòn - chũm ở DƯỚI CƠ BÁM DA CỔ, rồi chia thành các nhánh trên và nhánh dưới phân phối vào da phủ các MẶT TRƯỚC VÀ BÊN CỦA CỔ, TỪ THÂN XƯƠNG HÀM DƯỚI TỚI XƯƠNG ỨC.",
+   "key": "Thần kinh ngang cổ (C2, C3) chạy ngang qua mặt nông cơ ức - đòn - chũm dưới cơ bám da cổ → cảm giác mặt trước và bên cổ từ thân xương hàm dưới tới xương ức.",
+   "note": "Kiến thức từ file: Đường đi ngang qua cơ ức - đòn - chũm dưới cơ bám da cổ và vùng phân phối (da mặt trước và bên cổ từ thân xương hàm dưới tới xương ức) của thần kinh ngang cổ (Mục 2.2, trang 7). Kiến thức bổ sung ngoài file: Biến chứng tê da cổ trước - bên sau đường mổ ngang vùng cổ qua cơ bám da cổ. Suy luận: Đường mổ dưới cơ bám da cổ + tê da mặt trước và bên cổ từ xương hàm dưới tới xương ức → thần kinh ngang cổ."
+  }
+ ]
+}
